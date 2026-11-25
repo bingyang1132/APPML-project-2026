@@ -1,0 +1,98 @@
+{
+ "games": 100000,
+ "aborted": 0,
+ "endings": {
+  "defcon": 62125,
+  "victory_points": 33711,
+  "final_scoring": 2193,
+  "cuban_missile_crisis": 961,
+  "wargames": 820,
+  "europe_control": 68,
+  "held_scoring_card": 65,
+  "draw": 57
+ },
+ "endings_pct": {
+  "defcon": 62.1,
+  "victory_points": 33.7,
+  "final_scoring": 2.2,
+  "cuban_missile_crisis": 1.0,
+  "wargames": 0.8,
+  "europe_control": 0.1,
+  "held_scoring_card": 0.1,
+  "draw": 0.1
+ },
+ "defcon_end_pct": 62.1,
+ "self_inflicted_pct": 63.2,
+ "suicide_pct": 63.1,
+ "defcon_loser_seat": {
+  "greedy": 26198,
+  "eps10": 17132,
+  "eps30": 13564,
+  "safe_random": 5231
+ },
+ "self_loser_seat": {
+  "greedy": 26627,
+  "eps10": 17403,
+  "eps30": 13797,
+  "safe_random": 5324
+ },
+ "seat_count": {
+  "greedy": 79727,
+  "eps10": 50291,
+  "eps30": 40022,
+  "safe_random": 29960
+ },
+ "ussr_win_pct": 49.0,
+ "draw_pct": 0.1,
+ "mean_end_turn": 4.49,
+ "mean_steps": 228.7,
+ "positions": 2030280,
+ "terminal_positions": 200000,
+ "positions_per_game": 20.3,
+ "nonterminal_positions_per_game_quantiles": {
+  "p10": 6.0,
+  "p50": 16.0,
+  "p90": 36.0
+ },
+ "end_turn_hist_pct": {
+  "1": 5.3,
+  "2": 18.1,
+  "3": 18.2,
+  "4": 15.8,
+  "5": 12.0,
+  "6": 9.2,
+  "7": 8.6,
+  "8": 5.3,
+  "9": 3.3,
+  "10": 4.2
+ },
+ "position_turn_hist_pct": {
+  "1": 28.0,
+  "2": 21.4,
+  "3": 15.0,
+  "4": 11.9,
+  "5": 8.4,
+  "6": 6.1,
+  "7": 4.0,
+  "8": 2.7,
+  "9": 1.5,
+  "10": 0.8
+ },
+ "position_turn_bands_pct": {
+  "t1-3": 64.5,
+  "t4-7": 30.5,
+  "t8-10": 5.0
+ },
+ "games_per_core_second": 2.537,
+ "cpu_seconds_per_game": 0.394,
+ "bytes_per_position_npz": 420.8,
+ "bytes_per_game": 8543.4,
+ "extrapolation": {
+  "target_games": 100000,
+  "core_hours": 10.95,
+  "wall_hours_12_workers": 0.91,
+  "disk_gb_npz": 0.85,
+  "positions": 2030280,
+  "ram_gb_float32_in_training": 25.0
+ }
+}

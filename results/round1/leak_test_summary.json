@@ -1,0 +1,49 @@
+{
+ "summary": {
+  "positions": 320,
+  "rerand_each": 5,
+  "value": "V3",
+  "categories": {
+   "choose_option": 14,
+   "other": 57,
+   "opp_effect": 38,
+   "headline_hidden": 48,
+   "defcon2": 57,
+   "revealed": 19,
+   "headline_first": 19,
+   "mieo": 11,
+   "pass": 14,
+   "late": 29,
+   "cmc": 10,
+   "turn_end": 4
+  },
+  "fair_fail": 0,
+  "feat_fail": 0,
+  "peek_differs": 209,
+  "peek_differs_by_cat": {
+   "choose_option": 8,
+   "other": 37,
+   "headline_hidden": 48,
+   "defcon2": 33,
+   "opp_effect": 25,
+   "revealed": 15,
+   "mieo": 4,
+   "pass": 7,
+   "late": 19,
+   "cmc": 9,
+   "turn_end": 4
+  },
+  "peek_dice_differs": 191,
+  "peek_hidden_differs": 88,
+  "no_pin_differs": 0,
+  "ablation_errors": {},
+  "sanity_positions": 56,
+  "sanity_detected": 50,
+  "full_eval_positions": 263,
+  "minutes": 20.7,
+  "engine": "dd93090f1ff29630d98bbd9c3ace11ebbf7066d5",
+  "sg_dir": "pipeline/safe_greedy",
+  "failures": []
+ },
+ "note": "2026-11-25 acceptance run (pytest: 7 passed in 1240.99 s); per-position rows omitted"
+}
