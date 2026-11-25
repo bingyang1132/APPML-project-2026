@@ -182,6 +182,34 @@ def main():
                '| source varied | models | scores | sd | range | game-noise sd |', '|---|---|---|---|---|---|']
         for cls, r in vd.items():
             md.append(f"| {cls} | {len(r['models'])} | {', '.join(fmt(x) for x in r['scores'])} | {fmt(r['sd'])} | {fmt(r['range'])} | {fmt(r['game_noise_sd'])} |")
+    # ---- seed heterogeneity: is the spread across trained models larger than game noise? (Cochran's Q)
+    fam = {}
+    for (c, cfg), names in cfg_models.items():
+        if len(names) >= 2:
+            fam[f'{c}: V_{cfg} s0-4'] = names
+    nfam = [n for n in ['a_N_s0', 'a_N_s1', 'a_N_s2', 'a_N_s3', 'a_N_s4'] if n in by] + \
+        [n for n in sorted(by) if n.startswith('e_N_init') or n.startswith('e_N_order')]
+    if len(nfam) > 5:
+        fam['a/e: V_N recipe, full Nm (s0-4 + init / order variants)'] = nfam
+    sfam = [n for n in sorted(by) if n.startswith('e_N_sub')]
+    if len(sfam) >= 2:
+        fam['e: N_sub (0.8 of Nm, subset seed varies)'] = sfam
+    het = {}
+    if fam:
+        from scipy import stats as _st
+        md += ['', '## Training-seed spread vs game noise', '',
+               "Cochran's Q over the models of a family (each model's score with its own seed-paired standard error); excess sd = sqrt(max(0, sd^2 - mean se^2)), the spread attributable to training seeds.", '',
+               '| family | models | games / model | sd of scores | game-noise sd | excess (seed) sd | Q | df | p (heterogeneity) |', '|---|---|---|---|---|---|---|---|---|']
+        for lab, names in fam.items():
+            x = np.array([seed_scores(G[n]).mean() * 100 for n in names])
+            se = np.array([seed_scores(G[n]).std(ddof=1) / math.sqrt(len(seed_scores(G[n]))) * 100 for n in names])
+            w = 1 / se ** 2; xb = (w * x).sum() / w.sum(); Q = float((w * (x - xb) ** 2).sum()); df = len(x) - 1
+            p = float(1 - _st.chi2.cdf(Q, df)); sd = float(x.std(ddof=1)); noise = float(np.sqrt(np.mean(se ** 2)))
+            exc = math.sqrt(max(0.0, sd ** 2 - noise ** 2))
+            het[lab] = {'models': names, 'sd': sd, 'noise': noise, 'excess': exc, 'Q': Q, 'df': df, 'p': p}
+            ng = sorted({by[n]['n'] for n in names})
+            md.append(f"| {lab} | {len(names)} | {'/'.join(map(str, ng))} | {fmt(sd)} | {fmt(noise)} | {fmt(exc)} | {Q:.1f} | {df} | {p:.3f} |")
+        json.dump(het, open(out / 'heterogeneity.json', 'w'), indent=1)
     # ---- f: V vs V (score of the first-named model)
     fg = [n for n in sorted(by) if n.startswith('f_')]
     if fg:
@@ -250,30 +278,42 @@ def main():
         cand = [(m, s, c) for m, s, c in cand if m in O]
         for m in O:  # own training pool (S for V_S, Nm for V_N / V_Na / decomposition models)
             O[m]['own'] = O[m]['S' if m.split('_')[1] == 'S' else 'Nm']
-        def cfg_of(m):
-            return m.split('_')[1]
+        def cfg_of(m):  # recipe: S, N (full Nm; also the init / order variants), Na, Nsub (0.8 of Nm)
+            return 'Nsub' if m.split('_')[2].startswith('sub') else m.split('_')[1]
         metrics = [(f'{k}@{p}', p, k) for p in ('S', 'Nm', 'own') for k in ('auc', 'logloss', 'ece', 'brier', 'auc_t1-3', 'auc_t4-7', 'auc_t8-10')]
         md += [f'{len(cand)} models (main seeds a + d; e = variance-decomposition models where played).', '',
-               '| metric | all models rho | n | within-config rho (mean of configs; config-demeaned pooled) | config means rho (n configs) |', '|---|---|---|---|---|']
+               '| metric | all models rho | n | within-config rho per recipe (configs with >= 4 models); pooled over recipes after removing each recipe mean, permutation p | config means rho (n configs) |', '|---|---|---|---|---|']
         q1 = []
         for lab, p, k in metrics:
             xs = np.array([float(O[m][p][k]) for m, _, _ in cand]); ys = np.array([s for _, s, _ in cand])
             rho = spearman(xs, ys) if len(cand) > 3 else float('nan')
             cfgs = defaultdict(list)
             for (m, s, c), x in zip(cand, xs):
-                if c in ('a', 'd'):
-                    cfgs[cfg_of(m)].append((x, s))
-            wr = [spearman([a for a, _ in v], [b for _, b in v]) for v in cfgs.values() if len(v) >= 4]
+                cfgs[cfg_of(m)].append((x, s))
+            wr = {k: spearman([a for a, _ in v], [b for _, b in v]) for k, v in sorted(cfgs.items()) if len(v) >= 4}
             dx, dy = [], []
             for v in cfgs.values():
                 a = np.array(v)
                 if len(a) >= 2:
                     dx += list(a[:, 0] - a[:, 0].mean()); dy += list(a[:, 1] - a[:, 1].mean())
             pooled = spearman(dx, dy) if len(dx) > 3 else float('nan')
+            # permutation p (two-sided): shuffle the scores inside each config, recompute the pooled within rho
+            perm_p = float('nan')
+            if len(dx) > 3:
+                groups = [np.array(v) for v in cfgs.values() if len(v) >= 2]
+                hits = 0
+                for _ in range(2000):
+                    px, py = [], []
+                    for a in groups:
+                        ys_ = RNG.permutation(a[:, 1])
+                        px += list(a[:, 0] - a[:, 0].mean()); py += list(ys_ - ys_.mean())
+                    hits += abs(spearman(px, py)) >= abs(pooled) - 1e-12
+                perm_p = hits / 2000
             cm = [(np.mean([a for a, _ in v]), np.mean([b for _, b in v])) for v in cfgs.values()]
             crho = spearman([a for a, _ in cm], [b for _, b in cm]) if len(cm) >= 3 else float('nan')
-            q1.append({'metric': lab, 'rho_all': rho, 'n': len(cand), 'within': wr, 'pooled_within': pooled, 'config_rho': crho})
-            md.append(f"| {lab} | {fmt(rho, 2)} | {len(cand)} | {', '.join(fmt(x, 2) for x in wr)}; pooled {fmt(pooled, 2)} | {fmt(crho, 2)} ({len(cm)}) |")
+            q1.append({'metric': lab, 'rho_all': rho, 'n': len(cand), 'within': wr, 'pooled_within': pooled,
+                       'pooled_within_perm_p': perm_p, 'config_rho': crho})
+            md.append(f"| {lab} | {fmt(rho, 2)} | {len(cand)} | {', '.join(f'{k} {fmt(x, 2)}' for k, x in wr.items())}; pooled {fmt(pooled, 2)} (perm p {fmt(perm_p, 3)}) | {fmt(crho, 2)} ({len(cm)}) |")
         md += ['', '| model | score% | ' + ' | '.join(l for l, _, _ in metrics[:4] + metrics[7:11]) + ' |', '|---' * 10 + '|']
         for m, s, c in sorted(cand):
             md.append(f'| {m} | {fmt(s)} | ' + ' | '.join(fmt(float(O[m][p][k]), 4) for _, p, k in metrics[:4] + metrics[7:11]) + ' |')

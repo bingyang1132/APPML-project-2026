@@ -34,6 +34,21 @@
 | c_S_s2 | 400 | 88.2 | 84.7-91.0 | 80.5 | 96.0 | 0 | 47 | 253 | 3.3 | 66 | 0 | defcon 251, victory_points 97, cuban_missile_crisis 2, wargames 2, final_scoring 1 | held_scoring_card 42, defcon 5 |
 | c_S_s3 | 400 | 94.0 | 91.2-95.9 | 92.5 | 95.5 | 0 | 20 | 253 | 3.3 | 62 | 0 | defcon 253, victory_points 122, wargames 1 | held_scoring_card 15, defcon 5, victory_points 4 |
 | c_S_s4 | 400 | 89.5 | 86.1-92.1 | 84.0 | 95.0 | 0 | 42 | 249 | 3.2 | 62 | 0 | defcon 248, victory_points 108, cuban_missile_crisis 1, wargames 1 | held_scoring_card 37, defcon 5 |
+| d_Na_s0 | 400 | 64.2 | 59.4-68.8 | 63.5 | 65.0 | 0 | 136 | 26 | 5.7 | 197 | 0 | victory_points 187, final_scoring 28, held_scoring_card 22, wargames 13, defcon 4, europe_control 3 | defcon 100, held_scoring_card 36, victory_points 5, wargames 1, final_scoring 1 |
+| d_Na_s1 | 400 | 67.0 | 62.2-71.4 | 67.0 | 67.0 | 0 | 123 | 31 | 5.9 | 221 | 0 | victory_points 189, final_scoring 28, held_scoring_card 27, wargames 16, defcon 4, europe_control 4 | defcon 87, held_scoring_card 36, victory_points 5, final_scoring 2, europe_control 1, wargames 1 |
+| d_Na_s2 | 400 | 67.9 | 63.1-72.3 | 67.8 | 68.0 | 1 | 121 | 25 | 6.1 | 231 | 0 | victory_points 192, final_scoring 36, held_scoring_card 22, wargames 14, europe_control 4, defcon 3 | defcon 89, held_scoring_card 32, victory_points 7 |
+| d_Na_s3 | 400 | 64.2 | 59.4-68.8 | 65.0 | 63.5 | 0 | 137 | 30 | 5.8 | 209 | 0 | victory_points 173, final_scoring 32, held_scoring_card 25, wargames 18, defcon 5, europe_control 4 | defcon 104, held_scoring_card 33, victory_points 4, final_scoring 1, wargames 1 |
+| d_Na_s4 | 400 | 68.2 | 63.5-72.6 | 66.5 | 70.0 | 0 | 123 | 39 | 6.0 | 219 | 0 | victory_points 196, held_scoring_card 32, final_scoring 18, wargames 15, defcon 7, europe_control 5 | defcon 103, held_scoring_card 20, victory_points 3, wargames 1 |
+| e_N_init1 | 400 | 68.5 | 63.8-72.9 | 72.5 | 64.5 | 0 | 124 | 36 | 5.6 | 195 | 0 | victory_points 205, held_scoring_card 30, wargames 18, final_scoring 14, defcon 6, europe_control 1 | defcon 81, held_scoring_card 43, victory_points 2 |
+| e_N_init2 | 200 | 73.0 | 66.5-78.7 | 69.5 | 76.5 | 2 | 53 | 23 | 5.9 | 183 | 0 | victory_points 97, held_scoring_card 18, wargames 12, final_scoring 10, defcon 5, europe_control 3 | defcon 38, held_scoring_card 15 |
+| e_N_order1 | 400 | 71.0 | 66.4-75.2 | 69.0 | 73.0 | 0 | 113 | 34 | 6.1 | 231 | 0 | victory_points 190, final_scoring 34, held_scoring_card 28, wargames 24, defcon 6, europe_control 2 | defcon 91, held_scoring_card 22, victory_points 2, wargames 1 |
+| e_N_sub0 | 400 | 65.4 | 60.6-69.9 | 64.0 | 66.8 | 1 | 128 | 35 | 5.8 | 211 | 0 | victory_points 175, held_scoring_card 32, wargames 26, final_scoring 24, defcon 3, europe_control 1 | defcon 92, held_scoring_card 36, victory_points 8, final_scoring 1, wargames 1 |
+| e_N_sub1 | 375 | 70.9 | 66.1-75.3 | 70.3 | 71.7 | 0 | 102 | 26 | 6.0 | 211 | 0 | victory_points 202, final_scoring 24, held_scoring_card 23, wargames 12, defcon 3, europe_control 2 | defcon 84, held_scoring_card 18, victory_points 5, final_scoring 1, europe_control 1 |
+| f_S_s0_vs_N_s0 | 200 | 46.5 | 39.7-53.4 | 37.0 | 56.0 | 0 | 96 | 77 | 3.9 | 213 | 0 | defcon 58, held_scoring_card 19, victory_points 14, final_scoring 2 | defcon 49, held_scoring_card 47, victory_points 9, wargames 1, europe_control 1 |
+| f_S_s1_vs_N_s1 | 200 | 43.0 | 36.3-49.9 | 29.0 | 57.0 | 0 | 99 | 76 | 4.0 | 265 | 0 | defcon 62, held_scoring_card 14, victory_points 8, final_scoring 1, wargames 1 | defcon 63, held_scoring_card 36, victory_points 12, europe_control 1, wargames 1, final_scoring 1 |
+| f_S_s2_vs_N_s2 | 200 | 38.5 | 32.0-45.4 | 28.0 | 49.0 | 0 | 99 | 67 | 4.2 | 329 | 0 | defcon 51, held_scoring_card 16, victory_points 7, wargames 2, europe_control 1 | defcon 54, held_scoring_card 45, victory_points 16, wargames 6, final_scoring 1, europe_control 1 |
+| f_S_s3_vs_N_s3 | 200 | 42.0 | 35.4-48.9 | 30.0 | 54.0 | 0 | 90 | 78 | 4.2 | 324 | 0 | defcon 58, held_scoring_card 20, victory_points 5, final_scoring 1 | defcon 47, held_scoring_card 43, victory_points 21, final_scoring 5 |
+| f_S_s4_vs_N_s4 | 200 | 42.0 | 35.4-48.9 | 34.0 | 50.0 | 0 | 105 | 77 | 3.9 | 245 | 0 | defcon 55, held_scoring_card 22, victory_points 6, wargames 1 | defcon 60, held_scoring_card 45, victory_points 8, wargames 2, final_scoring 1 |
 
 ## Configurations, 5 training seeds each (unit = trained model)
 
@@ -47,6 +62,7 @@ game-noise sd = mean standard error of one model's score from its own games (see
 | b (rules safe vs safe_greedy_static) | V_N | 5 | 94.9 | 1.2 | 93.2 | 96.1 | 2.9 | 1.1 | 95.2, 95.8, 93.2, 96.1, 94.2 |
 | c (rules none vs greedy) | V_S | 5 | 91.0 | 2.3 | 88.2 | 94.0 | 5.8 | 1.4 | 90.8, 92.8, 88.2, 94.0, 89.5 |
 | c (rules none vs greedy) | V_N | 5 | 95.5 | 1.5 | 94.0 | 97.2 | 3.2 | 1.0 | 94.5, 95.0, 97.0, 94.0, 97.2 |
+| d (rules none vs safe_greedy_static) | V_Na | 5 | 66.3 | 1.9 | 64.2 | 68.2 | 4.0 | 2.3 | 64.2, 67.0, 67.9, 64.2, 68.2 |
 
 ## V_N - V_S (and V_Na - V_S, V_Na - V_N), score points
 
@@ -55,12 +71,52 @@ Two-level bootstrap: resample the 5 models of each config, then the game seeds (
 | condition | comparison | models | diff | 2-level bootstrap 95% | Welch 95% | Welch p | conclusive? |
 |---|---|---|---|---|---|---|---|
 | a | V_N - V_S | 5 vs 5 | 15.5 | 10.3 .. 20.5 | 9.7 .. 21.3 | 0.001 | yes |
-| b | V_N - V_S | 5 vs 5 | 9.7 | 6.2 .. 12.9 | 5.6 .. 13.8 | 0.002 | yes |
-| c | V_N - V_S | 5 vs 5 | 4.5 | 1.8 .. 7.2 | 1.5 .. 7.5 | 0.009 | yes |
+| a | V_Na - V_S | 5 vs 5 | 13.1 | 7.9 .. 18.0 | 7.3 .. 18.8 | 0.002 | yes |
+| a | V_Na - V_N | 5 vs 5 | -2.4 | -6.2 .. 1.3 | -5.7 .. 0.8 | 0.123 | no |
+| b | V_N - V_S | 5 vs 5 | 9.7 | 6.3 .. 12.9 | 5.6 .. 13.8 | 0.002 | yes |
+| c | V_N - V_S | 5 vs 5 | 4.5 | 1.9 .. 7.1 | 1.5 .. 7.5 | 0.009 | yes |
+
+## Variance decomposition (rules none vs safe_greedy_static; pool Nm; one seed source varied at a time)
+
+Base for init / order = V_N s0 (a_N_s0, full data); base for sub = N_sub0 (0.8 of the training games, subset seed 0). game-noise sd = mean over models of the standard error of a model's score from its own games (what the sd would be if all models were equally strong).
+
+| source varied | models | scores | sd | range | game-noise sd |
+|---|---|---|---|---|---|
+| init | 3 | 68.5, 68.5, 73.0 | 2.6 | 4.5 | 2.7 |
+| order | 2 | 68.5, 71.0 | 1.8 | 2.5 | 2.2 |
+| sub | 2 | 65.4, 70.9 | 3.9 | 5.6 | 2.4 |
+
+## Training-seed spread vs game noise
+
+Cochran's Q over the models of a family (each model's score with its own seed-paired standard error); excess sd = sqrt(max(0, sd^2 - mean se^2)), the spread attributable to training seeds.
+
+| family | models | games / model | sd of scores | game-noise sd | excess (seed) sd | Q | df | p (heterogeneity) |
+|---|---|---|---|---|---|---|---|---|
+| a: V_S s0-4 | 5 | 400 | 4.7 | 2.5 | 4.0 | 15.2 | 4 | 0.004 |
+| a: V_N s0-4 | 5 | 400 | 2.4 | 2.3 | 0.9 | 4.6 | 4 | 0.328 |
+| b: V_S s0-4 | 5 | 400 | 3.3 | 1.7 | 2.8 | 17.3 | 4 | 0.002 |
+| b: V_N s0-4 | 5 | 400 | 1.2 | 1.1 | 0.5 | 4.4 | 4 | 0.360 |
+| c: V_S s0-4 | 5 | 400 | 2.3 | 1.4 | 1.9 | 11.8 | 4 | 0.019 |
+| c: V_N s0-4 | 5 | 400 | 1.5 | 1.0 | 1.1 | 9.2 | 4 | 0.056 |
+| d: V_Na s0-4 | 5 | 400 | 1.9 | 2.3 | 0.0 | 2.7 | 4 | 0.601 |
+| a/e: V_N recipe, full Nm (s0-4 + init / order variants) | 8 | 200/400 | 2.5 | 2.4 | 0.3 | 6.8 | 7 | 0.449 |
+| e: N_sub (0.8 of Nm, subset seed varies) | 2 | 375/400 | 3.8 | 2.4 | 3.0 | 2.5 | 1 | 0.111 |
+
+## f: value player vs value player (both rules none; score of the first-named model)
+
+5 pairings, mean 42.4; two-level bootstrap (pairings, then seeds) 95% 38.9 .. 46.1.
+
+| pairing | n | score% of first | Wilson 95% |
+|---|---|---|---|
+| S_s0_vs_N_s0 | 200 | 46.5 | 39.7-53.4 |
+| S_s1_vs_N_s1 | 200 | 43.0 | 36.3-49.9 |
+| S_s2_vs_N_s2 | 200 | 38.5 | 32.0-45.4 |
+| S_s3_vs_N_s3 | 200 | 42.0 | 35.4-48.9 |
+| S_s4_vs_N_s4 | 200 | 42.0 | 35.4-48.9 |
 
 ## Q2: does the ranking depend on the opponent? (rules none: vs safe_greedy_static (a) vs greedy (c))
 
-10 models. Spearman rho = 0.61; bootstrap over games inside models 95% 0.24 .. 0.78; over models and games -0.15 .. 0.92.
+10 models. Spearman rho = 0.61; bootstrap over games inside models 95% 0.22 .. 0.79; over models and games -0.21 .. 0.92.
 
 | model | vs safe_greedy_static (a) | vs greedy (c) | rank a | rank c |
 |---|---|---|---|---|
@@ -87,39 +143,49 @@ Rank agreement between conditions, all 10 models and within each config (5 model
 
 ## Q1: offline metrics vs playing strength (score% in condition a / d / e: rules none vs safe_greedy_static)
 
-10 models (main seeds a + d; e = variance-decomposition models where played).
+20 models (main seeds a + d; e = variance-decomposition models where played).
 
-| metric | all models rho | n | within-config rho (mean of configs; config-demeaned pooled) | config means rho (n configs) |
+| metric | all models rho | n | within-config rho per recipe (configs with >= 4 models); pooled over recipes after removing each recipe mean, permutation p | config means rho (n configs) |
 |---|---|---|---|---|
-| auc@S | -0.76 | 10 | 0.90, -0.90; pooled -0.21 | - (2) |
-| logloss@S | 0.84 | 10 | 0.10, 0.60; pooled 0.38 | - (2) |
-| ece@S | 0.66 | 10 | -0.90, 0.10; pooled -0.30 | - (2) |
-| brier@S | 0.81 | 10 | -0.50, 0.90; pooled 0.08 | - (2) |
-| auc_t1-3@S | -0.76 | 10 | 1.00, -1.00; pooled -0.22 | - (2) |
-| auc_t4-7@S | -0.72 | 10 | -0.10, 0.40; pooled 0.21 | - (2) |
-| auc_t8-10@S | 0.76 | 10 | -0.30, 0.30; pooled 0.18 | - (2) |
-| auc@Nm | 0.65 | 10 | -0.40, -0.50; pooled -0.27 | - (2) |
-| logloss@Nm | -0.84 | 10 | 0.20, -0.90; pooled -0.67 | - (2) |
-| ece@Nm | -0.89 | 10 | -0.50, -0.60; pooled -0.65 | - (2) |
-| brier@Nm | -0.87 | 10 | -0.10, -0.80; pooled -0.68 | - (2) |
-| auc_t1-3@Nm | 0.70 | 10 | -0.21, -0.30; pooled -0.45 | - (2) |
-| auc_t4-7@Nm | 0.89 | 10 | 0.20, 0.90; pooled 0.75 | - (2) |
-| auc_t8-10@Nm | 0.70 | 10 | -0.20, -0.30; pooled -0.16 | - (2) |
-| auc@own | 0.60 | 10 | -0.40, -0.90; pooled -0.78 | - (2) |
-| logloss@own | -0.66 | 10 | 0.20, 0.60; pooled 0.42 | - (2) |
-| ece@own | -0.64 | 10 | -0.50, 0.10; pooled -0.14 | - (2) |
-| brier@own | -0.66 | 10 | -0.10, 0.90; pooled 0.52 | - (2) |
-| auc_t1-3@own | 0.61 | 10 | -0.21, -1.00; pooled -0.75 | - (2) |
-| auc_t4-7@own | 0.83 | 10 | 0.20, 0.40; pooled 0.30 | - (2) |
-| auc_t8-10@own | 0.77 | 10 | -0.20, 0.30; pooled 0.42 | - (2) |
+| auc@S | -0.39 | 20 | N 0.13, Na -0.56, S -0.90; pooled -0.11 (perm p 0.695) | -0.20 (4) |
+| logloss@S | 0.59 | 20 | N -0.07, Na -0.15, S 0.60; pooled -0.10 (perm p 0.715) | 1.00 (4) |
+| ece@S | 0.44 | 20 | N -0.46, Na 0.31, S 0.10; pooled -0.20 (perm p 0.457) | 0.80 (4) |
+| brier@S | 0.46 | 20 | N -0.35, Na 0.31, S 0.90; pooled -0.12 (perm p 0.667) | 0.40 (4) |
+| auc_t1-3@S | -0.42 | 20 | N 0.24, Na -0.87, S -1.00; pooled -0.15 (perm p 0.593) | -0.20 (4) |
+| auc_t4-7@S | -0.39 | 20 | N -0.52, Na 0.41, S 0.40; pooled -0.09 (perm p 0.729) | -0.20 (4) |
+| auc_t8-10@S | 0.49 | 20 | N -0.31, Na -0.67, S 0.30; pooled -0.10 (perm p 0.679) | 1.00 (4) |
+| auc@Nm | 0.76 | 20 | N -0.30, Na 0.36, S -0.50; pooled -0.09 (perm p 0.760) | 1.00 (4) |
+| logloss@Nm | -0.79 | 20 | N 0.31, Na -0.56, S -0.90; pooled -0.47 (perm p 0.060) | -1.00 (4) |
+| ece@Nm | -0.56 | 20 | N -0.06, Na -0.15, S -0.60; pooled -0.28 (perm p 0.272) | -0.40 (4) |
+| brier@Nm | -0.81 | 20 | N 0.10, Na -0.72, S -0.80; pooled -0.43 (perm p 0.077) | -1.00 (4) |
+| auc_t1-3@Nm | 0.79 | 20 | N -0.03, Na 0.15, S -0.30; pooled -0.17 (perm p 0.537) | 1.00 (4) |
+| auc_t4-7@Nm | 0.79 | 20 | N -0.46, Na 0.82, S 0.90; pooled 0.42 (perm p 0.059) | 1.00 (4) |
+| auc_t8-10@Nm | 0.79 | 20 | N 0.17, Na 0.15, S -0.30; pooled -0.14 (perm p 0.639) | 1.00 (4) |
+| auc@own | 0.76 | 20 | N -0.30, Na 0.36, S -0.90; pooled -0.28 (perm p 0.215) | 1.00 (4) |
+| logloss@own | -0.77 | 20 | N 0.31, Na -0.56, S 0.60; pooled 0.04 (perm p 0.858) | -1.00 (4) |
+| ece@own | -0.23 | 20 | N -0.06, Na -0.15, S 0.10; pooled 0.14 (perm p 0.538) | -0.40 (4) |
+| brier@own | -0.79 | 20 | N 0.10, Na -0.72, S 0.90; pooled 0.10 (perm p 0.669) | -1.00 (4) |
+| auc_t1-3@own | 0.78 | 20 | N -0.03, Na 0.15, S -1.00; pooled -0.17 (perm p 0.493) | 1.00 (4) |
+| auc_t4-7@own | 0.78 | 20 | N -0.46, Na 0.82, S 0.40; pooled 0.24 (perm p 0.300) | 1.00 (4) |
+| auc_t8-10@own | 0.80 | 20 | N 0.17, Na 0.15, S 0.30; pooled 0.20 (perm p 0.467) | 1.00 (4) |
 
 | model | score% | auc@S | logloss@S | ece@S | brier@S | auc@Nm | logloss@Nm | ece@Nm | brier@Nm |
 |---|---|---|---|---|---|---|---|---|---|
+| r1_N_init1 | 68.5 | 0.7261 | 0.8227 | 0.1302 | 0.2316 | 0.9044 | 0.3910 | 0.0143 | 0.1259 |
+| r1_N_init2 | 73.0 | 0.7252 | 0.8180 | 0.1309 | 0.2321 | 0.9042 | 0.3910 | 0.0144 | 0.1260 |
+| r1_N_order1 | 71.0 | 0.7246 | 0.8237 | 0.1334 | 0.2326 | 0.9039 | 0.3905 | 0.0148 | 0.1262 |
 | r1_N_s0 | 68.5 | 0.7256 | 0.8203 | 0.1285 | 0.2316 | 0.9041 | 0.3919 | 0.0128 | 0.1260 |
 | r1_N_s1 | 67.0 | 0.7249 | 0.8201 | 0.1341 | 0.2327 | 0.9041 | 0.3909 | 0.0171 | 0.1262 |
 | r1_N_s2 | 67.2 | 0.7253 | 0.8093 | 0.1295 | 0.2315 | 0.9045 | 0.3893 | 0.0097 | 0.1256 |
 | r1_N_s3 | 73.0 | 0.7261 | 0.8195 | 0.1264 | 0.2308 | 0.9040 | 0.3902 | 0.0091 | 0.1259 |
 | r1_N_s4 | 68.0 | 0.7256 | 0.8299 | 0.1341 | 0.2328 | 0.9042 | 0.3898 | 0.0088 | 0.1258 |
+| r1_N_sub0 | 65.4 | 0.7226 | 0.8299 | 0.1402 | 0.2355 | 0.9023 | 0.3947 | 0.0101 | 0.1271 |
+| r1_N_sub1 | 70.9 | 0.7247 | 0.8066 | 0.1287 | 0.2314 | 0.9024 | 0.3942 | 0.0106 | 0.1270 |
+| r1_Na_s0 | 64.2 | 0.7249 | 0.7607 | 0.1147 | 0.2283 | 0.8973 | 0.4022 | 0.0106 | 0.1303 |
+| r1_Na_s1 | 67.0 | 0.7218 | 0.8268 | 0.1353 | 0.2346 | 0.8990 | 0.4039 | 0.0204 | 0.1298 |
+| r1_Na_s2 | 67.9 | 0.7219 | 0.8182 | 0.1381 | 0.2347 | 0.9008 | 0.3982 | 0.0138 | 0.1281 |
+| r1_Na_s3 | 64.2 | 0.7237 | 0.8073 | 0.1312 | 0.2324 | 0.8995 | 0.4007 | 0.0119 | 0.1290 |
+| r1_Na_s4 | 68.2 | 0.7231 | 0.7547 | 0.1215 | 0.2302 | 0.8994 | 0.3983 | 0.0060 | 0.1289 |
 | r1_S_s0 | 60.4 | 0.7362 | 0.6007 | 0.0173 | 0.2072 | 0.8582 | 0.4873 | 0.0674 | 0.1588 |
 | r1_S_s1 | 47.9 | 0.7375 | 0.5994 | 0.0146 | 0.2067 | 0.8614 | 0.4943 | 0.0872 | 0.1607 |
 | r1_S_s2 | 55.0 | 0.7360 | 0.6009 | 0.0140 | 0.2073 | 0.8611 | 0.4881 | 0.0772 | 0.1588 |

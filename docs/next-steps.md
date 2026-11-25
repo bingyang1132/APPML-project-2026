@@ -48,7 +48,7 @@ cost about 73 core-hours per model.
 |---|---|---|---|---|---|
 | M0 | Regenerate the round-1 pools | support | open | — | 35 core-h |
 | M1 | Round 2: pool V1, second-generation V, head to head | main | running | — | pool + ~1,100 core-h of games + GPU minutes |
-| M2 | Mechanisms: label noise, coverage; data volume (V_Na) | main | running (V_Na: round-1 wrap-up) | M0 for re-runs | ~115 to 185 core-h per hypothesis |
+| M2 | Mechanisms: label noise, coverage; data volume (V_Na) | main | running (data volume: answered in round 1) | M0 for re-runs | ~115 to 185 core-h per hypothesis |
 | M3 | Round 3: pool V2, V3, saturation | main | planned | M1 | as M1, or less |
 | M4 | Offline metrics of every main-line model ("why it is hard to see") | main | open once M1 / M2 models exist | M1, M2 | GPU minutes |
 | S1 | Ranking losses (decision sets, then pointwise vs RankNet / ListNet / LambdaRank) | secondary | not started | M0 | ~170 + ~460 core-h |
@@ -100,13 +100,16 @@ Tests the **Iteration** hypothesis: does a better generator, now a value player,
 
 ### M2. Mechanism hypotheses: why pool S makes a weaker V (running)
 
-Round 1 shows that the generator matters, not why. Two mechanisms and one control:
+Round 1 shows that the generator matters and has already answered the control: the gap is not a data-volume
+effect (below). It also shows where the gap appears in the games: in condition a about 13 of the 15.5 points are
+fewer self-inflicted immediate losses (42.8% → 29.8% of games), and with the safety mask (b) V_N is still 9.7
+points ahead (README, conclusion 3). Two mechanisms remain open:
 
 | Hypothesis | Intervention | Prediction if it holds |
 |---|---|---|
 | Label noise | train on pool S without the games that end in a self-inflicted loss (63.1% of pool S, almost all DEFCON 1) | much of the V_N − V_S gap closes |
 | Coverage | train on pool Nm positions from turns 1 to 4 only (pool S: mean final turn 4.5, 64.5% of positions in turns 1 to 3) | V_N loses much of its advantage |
-| Data volume (control) | V_Na: Nm subsampled to pool S's 1.65 M positions (round-1 group d, `run_round1_train.sh`) | V_Na stays close to V_N |
+| Data volume (control, **done in round 1**) | V_Na: Nm subsampled to pool S's 1.65 M positions (round-1 group d, `run_round1_train.sh`) | V_Na stays close to V_N. Held: V_Na 66.3 ± 1.9, V_Na − V_S = +13.1 (7.9 .. 18.0), V_Na − V_N = −2.4 (−6.2 .. 1.3, not significant); volume explains at most about 6 points |
 
 - **Input:** M0 shards (or the existing ones on the lab server); `train_value2.py` (`--train-frac` for size
   matching; the turn and ending filters are not in this repository's `train_value2.py` yet); the per-game endings
@@ -139,8 +142,11 @@ give a direction.
 ### M4. Offline metrics of the main-line models: why the problem is hard to see
 
 Round 1 found that V_S looks healthy on its own held-out games (AUC 0.736 to 0.738, ECE 0.014 to 0.017) and
-plays worst, and that offline metrics do not separate seeds. M4 checks whether that still holds for the round-2
-and round-3 models.
+plays worst. Across the four round-1 recipes (V_N, N_sub, V_Na, V_S), AUC, log-loss and Brier on pool-Nm held-out
+positions rank the recipes correctly, while the same metrics on pool-S held-out positions rank them backwards
+(log-loss) or not at all (AUC). Inside a recipe no offline metric predicts playing strength (20 models, smallest
+permutation p = 0.06). M4 checks whether that still holds for the round-2 and round-3 models, and which held-out
+pool ranks them correctly.
 
 - **Input:** all M1 to M3 checkpoints and the round-1 ones; `train/eval_offline_r1.py`; the held-out games of
   pools S, Nm, V1 (and V2).
@@ -209,13 +215,14 @@ bit for bit. No runs are planned; the round-1 a / b numbers are the only evidenc
 ### R1. Report and slides
 
 - **Input:** README, the guide, `results/`. The proposal and the project intro for background.
-- **Slides for 2026-12-03** (10 to 12 minutes): the loop and the question; round-1 evidence for Transfer; V
-  beats its generator; seed spread as a symptom; why offline metrics hide it; measurement (why SafeGreedy, then
+- **Slides for 2026-12-03** (10 to 12 minutes): the loop and the question; round-1 evidence for Transfer
+  (including V_S vs V_N head to head); not data volume (V_Na); where the gap comes from; V beats its generator; seed spread as a symptom; why offline metrics hide it; measurement (why SafeGreedy, then
   head to head); round 2 (and 3) for Iteration; mechanisms; limitations; proposed optimisations (hybrid, ranking
   losses if not done).
 - **Report for 2026-12-07** (course template), same structure.
-- **Figures:** a / b / c bars with model dots (5 per configuration); seed sd against game noise per configuration;
-  AUC vs score scatter; head-to-head score per generation (V_N → V2 → V3) with intervals; mechanism bars against
+- **Figures:** a / b / c bars with model dots (5 per configuration), with V_Na next to a; seed sd against game
+  noise per configuration; the a / b ending decomposition (`results/round1/endings.md`); the V_S vs V_N head-to-head
+  scores (f); AUC vs score scatter; head-to-head score per generation (V_N → V2 → V3) with intervals; mechanism bars against
   their size references.
 - **Must state:** engine `dd93090` and what the rules fix changed; that older numbers (proposal, ts-eval) are on
   the old engine; fair look-ahead and the leak test; 5 training seeds and the two-level bootstrap, and the four
@@ -240,5 +247,5 @@ bit for bit. No runs are planned; the round-1 a / b numbers are the only evidenc
 | WP3 | Model zoo and the offline-metric study (Q1) | M4 for the main-line models; the zoo itself is S2, optional |
 | WP4 | Decision sets and decision-level metrics | first step of S1 |
 | WP5 | On-policy data, round 2 | replaced by M1 (self-play of the value player instead of games against SafeGreedy) |
-| WP6 | V vs V and opponent dependence (Q2) | head to head is M1's main measure; the opponent question is the measurement section of the README; no round-robin planned |
+| WP6 | V vs V and opponent dependence (Q2) | round 1 played V_S vs V_N head to head (f, done); head to head is M1's main measure; the opponent question is the measurement section of the README; no round-robin planned |
 | WP7 | Report and slides | R1 |

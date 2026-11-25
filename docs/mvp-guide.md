@@ -49,21 +49,27 @@ question, state hypotheses, test them. The MVP stops when the hypotheses are tes
 | | Round 1 (done) | Round 2 (running) | Round 3 (planned) |
 |---|---|---|---|
 | Generator | greedy family (pool S); SafeGreedy family (pool Nm) | V_N s0 with the safety mask, playing itself (pool V1) | a second-generation V (pool V2) |
-| V trained | V_S, V_N (5 seeds each) | second generation: on V1 only, on Nm + V1, and on an Nm subset as large as V1 (control) | V3 |
-| Main measure | conditions a / b / c (vs SafeGreedy / greedy) | head to head against V_N s0 with the mask (SafeGreedy is nearly beaten: b is 93 to 96%) | head to head against the previous generation |
+| V trained | V_S, V_N, V_Na (5 seeds each) | second generation: on V1 only, on Nm + V1, and on an Nm subset as large as V1 (control) | V3 |
+| Main measure | conditions a / b / c (vs SafeGreedy / greedy); d (V_Na) and f (V_S vs V_N head to head) | head to head against V_N s0 with the mask (SafeGreedy is nearly beaten: b is 93 to 96%) | head to head against the previous generation |
 
-Round 2 also tests two mechanisms for why pool S makes a weaker V, plus one control:
+Round 2 also tests two mechanisms for why pool S makes a weaker V; the control for data volume was already run in
+round 1 (group d):
 
 | Hypothesis | Intervention | If it holds |
 |---|---|---|
 | Label noise | train on pool S without the games that end in a suicide (63.1% of its games, almost all DEFCON 1; `suicide_pct` in `S_stats.json`) | much of the gap to V_N closes |
 | Coverage | train on pool Nm positions from turns 1 to 4 only (pool S's games end on turn 4.5 on average; 64.5% of its positions are from turns 1 to 3) | much of V_N's advantage is lost |
-| Data volume (control) | V_Na: pool Nm subsampled to pool S's number of positions (1.65 M) | V_Na stays close to V_N (round-1 wrap-up) |
+| Data volume (control) | V_Na: pool Nm subsampled to pool S's number of positions (1.65 M) | V_Na stays close to V_N. **Held (round 1):** V_Na 66.3, V_Na − V_N = −2.4 (−6.2 .. 1.3); volume explains at most about 6 points |
 
-What round 1 found (numbers in the README): the stronger generator gave the stronger V in all three conditions;
-V already beats its generator by a wide margin; the large training-seed spread appears only on pool S, so it is a
+What round 1 found (numbers in the README): the stronger generator gave the stronger V in all three conditions,
+and V_S loses to V_N head to head (42.4%); the gap is not a data-volume effect (V_Na, trained on as many positions
+as V_S, is within noise of V_N), so it comes from what pool S contains; in condition a most of it (about 13 of
+15.5 points) is fewer self-inflicted immediate losses, but with the safety mask V_N is still 9.7 points ahead; V
+already beats its generator by a wide margin; the large training-seed spread appears only on pool S, so it is a
 symptom of bad data rather than a separate problem; and V_S looks like a normal classifier offline (AUC 0.736 to
 0.738, ECE 0.014 to 0.017 on its own held-out games) while playing worst, which is why the problem is easy to miss.
+Offline metrics computed on pool-Nm held-out positions do rank the four training recipes correctly; on pool-S
+held-out positions they rank them backwards; inside a recipe no offline metric predicts strength.
 
 Secondary and out of scope: ranking losses (pointwise vs RankNet / ListNet / LambdaRank, the advisor's "time
 permitting" suggestion) are an add-on if time is left; hybrid rules + V players are an optimisation and outside the
@@ -194,11 +200,16 @@ A100.
 |---|---|---|---|
 | **Game seed** | the deal, the deck order and the real dice of one game (the opponent's own tie-breaks use game seed + 9999) | 200 seeds (7000 to 7199) × both sides = 400 games per model; the same seeds for every model, so model comparisons are paired | together with the next row: the "game noise", sd 2.3 to 2.5 points per model in condition a |
 | **Look-ahead samples** | inside the value player's simulations: the re-dealt hidden cards (opponent's hand, deck order, a hidden headline) and the reseeded dice; an option is evaluated on k = 4 samples and averaged, an estimate of the expectation over cards and dice (section 4) | derived from (salt `a`, game seed, step, sample), so fixed by the game seed; not a separate source in the analysis | counted in the game noise above |
-| **Training seed** | weight initialisation (`--init-seed`) and minibatch order plus dropout (`--order-seed`); when subsampling, also which training games (`--subset-seed`). `--seed s` sets all three | 5 per configuration (s0 to s4) | pool S: sd 4.7 against 2.5 game noise (condition a); pool Nm: 2.4 against 2.3 |
-| **Data set** | which games are in the pool | each pool was generated once (seeds 5,000,000 to 5,099,999, section 6); partly probed by 5 models trained on random 80% subsets of pool Nm (`N_sub0` to `N_sub4`, only the subset seed varies) | offline only so far: AUC on Nm 0.9021 to 0.9028 against 0.9040 to 0.9045 for the full pool; their games are part of the variance decomposition (e), still running |
+| **Training seed** | weight initialisation (`--init-seed`) and minibatch order plus dropout (`--order-seed`); when subsampling, also which training games (`--subset-seed`). `--seed s` sets all three | 5 per configuration (s0 to s4) | pool S: sd 4.7 against 2.5 game noise (condition a), significant in a, b and c; pool Nm: V_N 2.4 and V_Na 1.9 against 2.3, not significant (section below) |
+| **Data set** | which games are in the pool | each pool was generated once (seeds 5,000,000 to 5,099,999, section 6); partly probed by 5 models trained on random 80% subsets of pool Nm (`N_sub0` to `N_sub4`, only the subset seed varies) | AUC on Nm 0.9021 to 0.9028 against 0.9040 to 0.9045 for the full pool; only `N_sub0` and `N_sub1` were played (65.4 and 70.9 in condition a, 400 and 375 games): a 5.5-point difference, not conclusive (p = 0.11) |
 
 The variance decomposition (e) also trains models that vary only the init seed (`N_init1` to `N_init4`) or only
-the order seed (`N_order1` to `N_order4`); their offline metrics are in `results/round1/offline_r1.md`.
+the order seed (`N_order1` to `N_order4`); their offline metrics are in `results/round1/offline_r1.md`. e was
+stopped after 5 of its 13 groups (1,775 games): of the init and order models only `N_init1` (68.5, 400 games), `N_init2` (73.0,
+200 games) and `N_order1` (71.0, 400 games) were played, next to V_N s0 (68.5). Together with V_N s0 to s4 they
+make 8 models of the V_N recipe whose spread (sd 2.5) matches game noise (2.4; Cochran's Q p = 0.45), so inside
+this recipe the init and order seeds have no measurable effect. How much each of the three training-seed sources
+contributes was not answered (README, conclusion 8).
 
 ### Why 5 training seeds, and what the spread means
 
@@ -209,10 +220,15 @@ with the model as the unit (two-level bootstrap: resample models, then game seed
 `analysis/analyze_r1.py`).
 
 The five V_N models, by contrast, spread no more than game noise (sd 2.4 against 2.3 in a; 1.2 against 1.1 in b).
-So the large seed-to-seed spread is not a general property of training V; it appears with the bad pool and is
-one more symptom of that pool's data. Five seeds stay the rule, because a new pool can behave like either.
+Cochran's Q test of "all models equally strong" (`results/round1/heterogeneity.json`) rejects it for V_S in all
+three conditions (p = 0.004, 0.002, 0.019) and not for V_N (p = 0.33, 0.36, 0.056) or V_Na (p = 0.60). So the
+large seed-to-seed spread is not a general property of training V; it appears with the bad pool and is one more
+symptom of that pool's data. Five seeds stay the rule, because a new pool can behave like either. For a recipe
+like V_N, at 400 games per model, more games help more than more seeds.
 
-Offline metrics do not see this spread: the five seeds of a configuration agree on held-out AUC to 0.0015.
+Offline metrics do not see this spread: the five seeds of a configuration agree on held-out AUC to 0.0015, and
+over the 20 round-1 models that were played in condition a, d or e, after removing each recipe's mean, no offline
+metric correlates significantly with the score (smallest permutation p = 0.06).
 
 ---
 
@@ -285,7 +301,8 @@ remaining known deviations are listed in `third_party/ts-env/docs/known_gaps.md`
 | `pipeline/datagen/gen_decisions2.py`, `merge2.py`, `check_replay2.py`, `rules_audit.py` | Decision sets with every sibling option's after-state and V values (input for the ranking-loss add-on and decision-level metrics); replay consistency checks. Written and dry-run tested, not yet run at full size |
 | `pipeline/train/train_value2.py`, `eval_offline_r1.py` | Training; offline metrics of many checkpoints on held-out pools (overall and by turn band) |
 | `pipeline/tests/test_no_leak.py` | The leak test (section 8) |
-| `pipeline/analysis/analyze_r1.py` | Game tables, configuration comparisons (two-level bootstrap, Welch), offline-metric and cross-opponent correlations (labelled Q1 / Q2 in its output, the old numbering) |
+| `pipeline/analysis/analyze_r1.py` | Game tables, configuration comparisons (two-level bootstrap, Welch), seed spread against game noise (Cochran's Q), the e and f tables, offline-metric and cross-opponent correlations (labelled Q1 / Q2 in its output, the old numbering) |
+| `pipeline/analysis/endings_r1.py` | How the games end per configuration (own and opponent immediate losses, other losses, wins by VP); `results/round1/endings.md` |
 | `pipeline/run_full.sh`, `run_round1_train.sh` | Full-scale commands (pools, 5-seed training, decision sets, replay gates, games) |
 
 Environment variables: `TS_ENV_DIR` (engine, default `third_party/ts-env`), `APPML_CKPT` (where bare checkpoint
@@ -326,8 +343,8 @@ Measured on 2026-11-25 from a fresh clone (submodule initialised from GitHub), P
 
 | Term | Meaning |
 |---|---|
-| Condition a / b / c | a: rules none vs SafeGreedy; b: rules safe vs SafeGreedy; c: rules none vs greedy |
-| Configuration | a training recipe + pool; V_S (pool S), V_N (pool Nm), V_Na (pool Nm subsampled to S's size) |
+| Condition a / b / c | a: rules none vs SafeGreedy; b: rules safe vs SafeGreedy; c: rules none vs greedy. Round-1 groups d (V_Na) and e (variance decomposition) use condition a; f is V_S vs V_N, both rules none |
+| Configuration | a training recipe + pool; V_S (pool S), V_N (pool Nm), V_Na (pool Nm subsampled to S's size), N_sub (80% of pool Nm's games) |
 | Fair look-ahead | simulations that re-deal hidden cards and reseed dice (section 8) |
 | Game noise | the standard error of one model's score from its own 400 games (seed pairs as units), averaged over models; the sd across models expected if all were equally strong |
 | Generator | the player (seat mix) whose games make a training pool; greedy family for S, SafeGreedy family for Nm, V_N s0 with the safety mask for V1 |
