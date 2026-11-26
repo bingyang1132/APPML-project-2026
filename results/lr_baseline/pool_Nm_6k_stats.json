@@ -1,0 +1,21 @@
+{
+ "pool": "Nm",
+ "seeds": [
+  5000000,
+  5005999
+ ],
+ "games": 6000,
+ "aborted": 0,
+ "positions_incl_terminal": 203924,
+ "mean_final_turn": 7.46,
+ "endings": {
+  "held_scoring_card": 478,
+  "victory_points": 3028,
+  "wargames": 388,
+  "final_scoring": 1867,
+  "defcon": 169,
+  "draw": 34,
+  "europe_control": 36
+ },
+ "record_prob_per_decision": 0.04
+}
