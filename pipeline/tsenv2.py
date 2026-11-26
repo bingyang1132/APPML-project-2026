@@ -6,8 +6,8 @@ Import this module before anything that imports `twilight`:
     import tsenv2                      # puts $TS_ENV_DIR first on sys.path, registers the extra agents
 
 Engine: `$TS_ENV_DIR` (default `<repo>/third_party/ts-env`). It must be ts-env main with the rules fix merged
-(`dd93090` or a descendant): `require()` refuses an older engine (set APPML_ALLOW_ANY_ENGINE=1 to override, e.g. for
-a checkout without .git). The checkout root goes first on sys.path, so its `twilight` wins over any installed copy;
+(`dd93090` or a descendant; the repository pins `544e59a`, the fast engine, whose games are identical step for step):
+`require()` refuses an older engine (set APPML_ALLOW_ANY_ENGINE=1 to override, e.g. for a checkout without .git). The checkout root goes first on sys.path, so its `twilight` wins over any installed copy;
 `require()` prints `twilight.__file__` and the commit and refuses to run if `twilight` was imported from anywhere
 else.
 
@@ -28,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 DEFAULT_ENGINE = str(REPO / 'third_party' / 'ts-env')
-REQUIRED_ENGINE = 'dd93090f1ff29630d98bbd9c3ace11ebbf7066d5'  # ts-env main, rules fix merged (2026-11-25)
+REQUIRED_ENGINE = 'dd93090f1ff29630d98bbd9c3ace11ebbf7066d5'  # rules fix merged (2026-11-25); 544e59a (pinned) descends from it
 os.environ.setdefault('TS_ENV_DIR', DEFAULT_ENGINE)  # inherited by spawn workers
 ENGINE = Path(os.environ['TS_ENV_DIR']).expanduser().resolve()
 if not (ENGINE / 'twilight' / '__init__.py').exists():

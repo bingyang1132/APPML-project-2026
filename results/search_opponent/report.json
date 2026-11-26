@@ -1,0 +1,1168 @@
+{
+ "groups": {
+  "A vs vsafe (sweep)": {
+   "n": 100,
+   "wins": 59,
+   "draws": 0,
+   "win_rate": 0.59,
+   "wilson": [
+    0.4920125056109662,
+    0.6813284290433533
+   ],
+   "score": 0.59,
+   "by_side": {
+    "USSR": {
+     "n": 50,
+     "win_rate": 0.52
+    },
+    "USA": {
+     "n": 50,
+     "win_rate": 0.66
+    }
+   },
+   "self_end": 5,
+   "self_end_own_move": 0,
+   "opp_self_end": 3,
+   "endings": {
+    "victory_points": 49,
+    "final_scoring": 35,
+    "defcon": 8,
+    "wargames": 6,
+    "europe_control": 2
+   },
+   "endings_lost": {
+    "victory_points": 21,
+    "final_scoring": 12,
+    "defcon": 5,
+    "wargames": 3
+   },
+   "mean_final_turn": 7.93,
+   "game_seconds": 1166.2939999999999,
+   "p_seconds": 699.569,
+   "o_seconds": 466.534,
+   "search_dec_per_game": 48.03,
+   "search_s_per_dec": 6.3083697688944405,
+   "clones_per_dec": 66.0722465125963,
+   "leaves_per_dec": 65.48178221944617,
+   "seeds": 50,
+   "score_ci": [
+    0.5,
+    0.68
+   ],
+   "win_ci": [
+    0.5,
+    0.68
+   ],
+   "p_score_le_half": 0.0358,
+   "cost": {
+    "dd93090": {
+     "n": 100,
+     "wall_mean": 1166.2939999999999,
+     "wall_median": 1178.25,
+     "p_mean": 699.569,
+     "o_mean": 466.534,
+     "steps_mean": 470.15,
+     "search_dec_per_game": 48.03,
+     "s_per_search_dec": 6.3083697688944405,
+     "clones_per_search_dec": 66.0722465125963
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 5
+   },
+   "opp_self_end_reasons": {
+    "defcon": 3
+   },
+   "seed_range": [
+    7000,
+    7049
+   ]
+  },
+  "A2 vs vsafe (sweep)": {
+   "n": 100,
+   "wins": 59,
+   "draws": 0,
+   "win_rate": 0.59,
+   "wilson": [
+    0.4920125056109662,
+    0.6813284290433533
+   ],
+   "score": 0.59,
+   "by_side": {
+    "USSR": {
+     "n": 50,
+     "win_rate": 0.5
+    },
+    "USA": {
+     "n": 50,
+     "win_rate": 0.68
+    }
+   },
+   "self_end": 5,
+   "self_end_own_move": 0,
+   "opp_self_end": 6,
+   "endings": {
+    "victory_points": 37,
+    "final_scoring": 33,
+    "wargames": 12,
+    "defcon": 11,
+    "europe_control": 7
+   },
+   "endings_lost": {
+    "final_scoring": 15,
+    "victory_points": 14,
+    "wargames": 5,
+    "defcon": 5,
+    "europe_control": 2
+   },
+   "mean_final_turn": 7.96,
+   "game_seconds": 1231.333,
+   "p_seconds": 740.77,
+   "o_seconds": 490.361,
+   "search_dec_per_game": 48.89,
+   "search_s_per_dec": 6.5332174268766625,
+   "clones_per_dec": 66.0222949478421,
+   "leaves_per_dec": 65.42830844753529,
+   "seeds": 50,
+   "score_ci": [
+    0.5,
+    0.69
+   ],
+   "win_ci": [
+    0.5,
+    0.69
+   ],
+   "p_score_le_half": 0.0388,
+   "cost": {
+    "dd93090": {
+     "n": 100,
+     "wall_mean": 1231.333,
+     "wall_median": 1380.45,
+     "p_mean": 740.77,
+     "o_mean": 490.361,
+     "steps_mean": 477.22,
+     "search_dec_per_game": 48.89,
+     "s_per_search_dec": 6.5332174268766625,
+     "clones_per_search_dec": 66.0222949478421
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 5
+   },
+   "opp_self_end_reasons": {
+    "defcon": 6
+   },
+   "seed_range": [
+    7000,
+    7049
+   ]
+  },
+  "L vs vsafe (sweep)": {
+   "n": 100,
+   "wins": 56,
+   "draws": 1,
+   "win_rate": 0.56,
+   "wilson": [
+    0.4622792771125631,
+    0.6532813459903167
+   ],
+   "score": 0.565,
+   "by_side": {
+    "USSR": {
+     "n": 50,
+     "win_rate": 0.56
+    },
+    "USA": {
+     "n": 50,
+     "win_rate": 0.56
+    }
+   },
+   "self_end": 11,
+   "self_end_own_move": 5,
+   "opp_self_end": 6,
+   "endings": {
+    "victory_points": 42,
+    "final_scoring": 31,
+    "defcon": 17,
+    "wargames": 6,
+    "europe_control": 3,
+    "draw": 1
+   },
+   "endings_lost": {
+    "final_scoring": 17,
+    "defcon": 11,
+    "victory_points": 10,
+    "europe_control": 3,
+    "wargames": 2
+   },
+   "mean_final_turn": 7.75,
+   "game_seconds": 976.558,
+   "p_seconds": 553.375,
+   "o_seconds": 423.009,
+   "search_dec_per_game": 47.89,
+   "search_s_per_dec": 5.691355188974734,
+   "clones_per_dec": 65.17916057632074,
+   "leaves_per_dec": 64.28064314053039,
+   "seeds": 50,
+   "score_ci": [
+    0.47,
+    0.655
+   ],
+   "win_ci": [
+    0.47,
+    0.65
+   ],
+   "p_score_le_half": 0.0921,
+   "cost": {
+    "dd93090": {
+     "n": 100,
+     "wall_mean": 976.558,
+     "wall_median": 949.4000000000001,
+     "p_mean": 553.375,
+     "o_mean": 423.009,
+     "steps_mean": 452.53,
+     "search_dec_per_game": 47.89,
+     "s_per_search_dec": 5.691355188974734,
+     "clones_per_search_dec": 65.17916057632074
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 11
+   },
+   "opp_self_end_reasons": {
+    "defcon": 6
+   },
+   "seed_range": [
+    7000,
+    7049
+   ]
+  },
+  "C vs vsafe (sweep)": {
+   "n": 100,
+   "wins": 46,
+   "draws": 2,
+   "win_rate": 0.46,
+   "wilson": [
+    0.36560643853331865,
+    0.5573531460647615
+   ],
+   "score": 0.47,
+   "by_side": {
+    "USSR": {
+     "n": 50,
+     "win_rate": 0.54
+    },
+    "USA": {
+     "n": 50,
+     "win_rate": 0.38
+    }
+   },
+   "self_end": 5,
+   "self_end_own_move": 1,
+   "opp_self_end": 2,
+   "endings": {
+    "final_scoring": 42,
+    "victory_points": 37,
+    "wargames": 12,
+    "defcon": 7,
+    "draw": 2
+   },
+   "endings_lost": {
+    "final_scoring": 23,
+    "victory_points": 20,
+    "defcon": 5,
+    "wargames": 4
+   },
+   "mean_final_turn": 8.41,
+   "game_seconds": 975.076,
+   "p_seconds": 798.705,
+   "o_seconds": 176.197,
+   "search_dec_per_game": 51.64,
+   "search_s_per_dec": 12.609062742060418,
+   "clones_per_dec": 189.38013168086755,
+   "leaves_per_dec": 187.9506196746708,
+   "seeds": 50,
+   "score_ci": [
+    0.375,
+    0.56
+   ],
+   "win_ci": [
+    0.37,
+    0.55
+   ],
+   "p_score_le_half": 0.7505,
+   "cost": {
+    "dd93090": {
+     "n": 34,
+     "wall_mean": 1689.8735294117646,
+     "wall_median": 1893.55,
+     "p_mean": 1239.020588235294,
+     "o_mean": 450.6529411764706,
+     "steps_mean": 471.02941176470586,
+     "search_dec_per_game": 48.294117647058826,
+     "s_per_search_dec": 17.832095006090135,
+     "clones_per_search_dec": 188.91047503045067
+    },
+    "544e59a": {
+     "n": 66,
+     "wall_mean": 606.8469696969697,
+     "wall_median": 686.65,
+     "p_mean": 571.8757575757576,
+     "o_mean": 34.81060606060606,
+     "steps_mean": 514.6515151515151,
+     "search_dec_per_game": 53.36363636363637,
+     "s_per_search_dec": 10.174020442930154,
+     "clones_per_search_dec": 189.59909142532652
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 5
+   },
+   "opp_self_end_reasons": {
+    "defcon": 2
+   },
+   "seed_range": [
+    7000,
+    7049
+   ]
+  },
+  "B vs vsafe (sweep)": {
+   "n": 17,
+   "wins": 5,
+   "draws": 0,
+   "win_rate": 0.29411764705882354,
+   "wilson": [
+    0.13279793865556402,
+    0.5313353332621391
+   ],
+   "score": 0.29411764705882354,
+   "by_side": {
+    "USSR": {
+     "n": 9,
+     "win_rate": 0.3333333333333333
+    },
+    "USA": {
+     "n": 8,
+     "win_rate": 0.25
+    }
+   },
+   "self_end": 3,
+   "self_end_own_move": 2,
+   "opp_self_end": 0,
+   "endings": {
+    "victory_points": 10,
+    "final_scoring": 4,
+    "defcon": 3
+   },
+   "endings_lost": {
+    "victory_points": 5,
+    "final_scoring": 4,
+    "defcon": 3
+   },
+   "mean_final_turn": 7.882352941176471,
+   "game_seconds": 1216.4882352941177,
+   "p_seconds": 780.435294117647,
+   "o_seconds": 435.8470588235294,
+   "search_dec_per_game": 96.41176470588235,
+   "search_s_per_dec": 5.1377059182428315,
+   "clones_per_dec": 57.29103111653447,
+   "leaves_per_dec": 56.35692495424039,
+   "seeds": 9,
+   "score_ci": [
+    0.05555555555555555,
+    0.5
+   ],
+   "win_ci": [
+    0.05555555555555555,
+    0.5
+   ],
+   "p_score_le_half": 0.9832,
+   "cost": {
+    "dd93090": {
+     "n": 17,
+     "wall_mean": 1216.4882352941177,
+     "wall_median": 1341.7,
+     "p_mean": 780.435294117647,
+     "o_mean": 435.8470588235294,
+     "steps_mean": 455.8235294117647,
+     "search_dec_per_game": 96.41176470588235,
+     "s_per_search_dec": 5.1377059182428315,
+     "clones_per_search_dec": 57.29103111653447
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 3
+   },
+   "opp_self_end_reasons": {},
+   "seed_range": [
+    7000,
+    7008
+   ]
+  },
+  "D vs vsafe (sweep)": {
+   "n": 100,
+   "wins": 42,
+   "draws": 3,
+   "win_rate": 0.42,
+   "wilson": [
+    0.327982249185113,
+    0.5179369200110473
+   ],
+   "score": 0.435,
+   "by_side": {
+    "USSR": {
+     "n": 50,
+     "win_rate": 0.44
+    },
+    "USA": {
+     "n": 50,
+     "win_rate": 0.4
+    }
+   },
+   "self_end": 8,
+   "self_end_own_move": 4,
+   "opp_self_end": 5,
+   "endings": {
+    "victory_points": 38,
+    "final_scoring": 35,
+    "defcon": 13,
+    "wargames": 9,
+    "draw": 3,
+    "europe_control": 2
+   },
+   "endings_lost": {
+    "final_scoring": 20,
+    "victory_points": 19,
+    "defcon": 8,
+    "wargames": 6,
+    "europe_control": 2
+   },
+   "mean_final_turn": 8.22,
+   "game_seconds": 475.333,
+   "p_seconds": 324.61400000000003,
+   "o_seconds": 150.515,
+   "search_dec_per_game": 50.38,
+   "search_s_per_dec": 3.968658197697499,
+   "clones_per_dec": 65.93826915442637,
+   "leaves_per_dec": 128.11631599841206,
+   "seeds": 50,
+   "score_ci": [
+    0.335,
+    0.535
+   ],
+   "win_ci": [
+    0.32,
+    0.52
+   ],
+   "p_score_le_half": 0.9064,
+   "cost": {
+    "dd93090": {
+     "n": 23,
+     "wall_mean": 1347.1521739130435,
+     "wall_median": 1124.3,
+     "p_mean": 804.1913043478262,
+     "o_mean": 542.6695652173913,
+     "steps_mean": 453.5217391304348,
+     "search_dec_per_game": 46.0,
+     "s_per_search_dec": 7.724669187145557,
+     "clones_per_search_dec": 65.57088846880907
+    },
+    "544e59a": {
+     "n": 77,
+     "wall_mean": 214.91948051948052,
+     "wall_median": 242.7,
+     "p_mean": 181.36363636363637,
+     "o_mean": 33.37792207792208,
+     "steps_mean": 502.5064935064935,
+     "search_dec_per_game": 51.688311688311686,
+     "s_per_search_dec": 2.9702010050251255,
+     "clones_per_search_dec": 66.03592964824121
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 8
+   },
+   "opp_self_end_reasons": {
+    "defcon": 5
+   },
+   "seed_range": [
+    7000,
+    7049
+   ]
+  },
+  "A2 vs vsafe (final)": {
+   "n": 400,
+   "wins": 208,
+   "draws": 4,
+   "win_rate": 0.52,
+   "wilson": [
+    0.4710820210989227,
+    0.5685374732770901
+   ],
+   "score": 0.525,
+   "by_side": {
+    "USSR": {
+     "n": 200,
+     "win_rate": 0.455
+    },
+    "USA": {
+     "n": 200,
+     "win_rate": 0.585
+    }
+   },
+   "self_end": 21,
+   "self_end_own_move": 0,
+   "opp_self_end": 14,
+   "endings": {
+    "victory_points": 161,
+    "final_scoring": 148,
+    "wargames": 37,
+    "defcon": 35,
+    "europe_control": 15,
+    "draw": 4
+   },
+   "endings_lost": {
+    "victory_points": 76,
+    "final_scoring": 66,
+    "defcon": 21,
+    "wargames": 19,
+    "europe_control": 6
+   },
+   "mean_final_turn": 8.3675,
+   "game_seconds": 338.61575,
+   "p_seconds": 244.63475,
+   "o_seconds": 93.81200000000001,
+   "search_dec_per_game": 51.3425,
+   "search_s_per_dec": 3.235954618493451,
+   "clones_per_dec": 65.81672104007401,
+   "leaves_per_dec": 65.18011394069241,
+   "seeds": 200,
+   "score_ci": [
+    0.4775,
+    0.57125
+   ],
+   "win_ci": [
+    0.4725,
+    0.5675
+   ],
+   "p_score_le_half": 0.1478,
+   "cost": {
+    "dd93090": {
+     "n": 51,
+     "wall_mean": 1276.9313725490197,
+     "wall_median": 1475.0,
+     "p_mean": 759.8176470588235,
+     "o_mean": 516.8882352941176,
+     "steps_mean": 509.078431372549,
+     "search_dec_per_game": 52.470588235294116,
+     "s_per_search_dec": 6.295553064275038,
+     "clones_per_search_dec": 65.89088191330343
+    },
+    "544e59a": {
+     "n": 349,
+     "wall_mean": 201.49799426934098,
+     "wall_median": 221.7,
+     "p_mean": 169.35014326647564,
+     "o_mean": 31.987106017191977,
+     "steps_mean": 496.7936962750716,
+     "search_dec_per_game": 51.17765042979943,
+     "s_per_search_dec": 2.7775544482391803,
+     "clones_per_search_dec": 65.80560998824254
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 21
+   },
+   "opp_self_end_reasons": {
+    "defcon": 14
+   },
+   "seed_range": [
+    9000,
+    9199
+   ]
+  },
+  "L vs vsafe (final)": {
+   "n": 400,
+   "wins": 210,
+   "draws": 0,
+   "win_rate": 0.525,
+   "wilson": [
+    0.4760562161165593,
+    0.5734681518534566
+   ],
+   "score": 0.525,
+   "by_side": {
+    "USSR": {
+     "n": 200,
+     "win_rate": 0.575
+    },
+    "USA": {
+     "n": 200,
+     "win_rate": 0.475
+    }
+   },
+   "self_end": 42,
+   "self_end_own_move": 12,
+   "opp_self_end": 22,
+   "endings": {
+    "victory_points": 159,
+    "final_scoring": 136,
+    "defcon": 63,
+    "wargames": 28,
+    "europe_control": 13,
+    "cuban_missile_crisis": 1
+   },
+   "endings_lost": {
+    "final_scoring": 79,
+    "victory_points": 44,
+    "defcon": 42,
+    "europe_control": 13,
+    "wargames": 12
+   },
+   "mean_final_turn": 7.98,
+   "game_seconds": 162.74375,
+   "p_seconds": 133.41275,
+   "o_seconds": 29.20525,
+   "search_dec_per_game": 49.1625,
+   "search_s_per_dec": 2.3753012967200613,
+   "clones_per_dec": 65.11868802440885,
+   "leaves_per_dec": 64.34060513602847,
+   "seeds": 200,
+   "score_ci": [
+    0.4775,
+    0.5725
+   ],
+   "win_ci": [
+    0.4775,
+    0.5725
+   ],
+   "p_score_le_half": 0.1663,
+   "cost": {
+    "dd93090": {
+     "n": 1,
+     "wall_mean": 116.1,
+     "wall_median": 116.1,
+     "p_mean": 70.4,
+     "o_mean": 45.6,
+     "steps_mean": 156.0,
+     "search_dec_per_game": 17.0,
+     "s_per_search_dec": 2.2588235294117647,
+     "clones_per_search_dec": 62.23529411764706
+    },
+    "544e59a": {
+     "n": 399,
+     "wall_mean": 162.8606516290727,
+     "wall_median": 173.6,
+     "p_mean": 133.57067669172932,
+     "o_mean": 29.164160401002505,
+     "steps_mean": 465.3107769423559,
+     "search_dec_per_game": 49.24310776942356,
+     "s_per_search_dec": 2.3754020765472315,
+     "clones_per_search_dec": 65.12118281758957
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 42
+   },
+   "opp_self_end_reasons": {
+    "defcon": 21,
+    "cuban_missile_crisis": 1
+   },
+   "seed_range": [
+    9000,
+    9199
+   ]
+  },
+  "A2 vs sg": {
+   "n": 400,
+   "wins": 377,
+   "draws": 0,
+   "win_rate": 0.9425,
+   "wilson": [
+    0.9151985747985072,
+    0.9613827382707756
+   ],
+   "score": 0.9425,
+   "by_side": {
+    "USSR": {
+     "n": 200,
+     "win_rate": 0.945
+    },
+    "USA": {
+     "n": 200,
+     "win_rate": 0.94
+    }
+   },
+   "self_end": 15,
+   "self_end_own_move": 2,
+   "opp_self_end": 54,
+   "endings": {
+    "victory_points": 255,
+    "final_scoring": 50,
+    "held_scoring_card": 49,
+    "wargames": 21,
+    "defcon": 20,
+    "europe_control": 5
+   },
+   "endings_lost": {
+    "defcon": 15,
+    "victory_points": 4,
+    "final_scoring": 3,
+    "wargames": 1
+   },
+   "mean_final_turn": 7.07,
+   "game_seconds": 149.01625,
+   "p_seconds": 148.7265,
+   "o_seconds": 0.17725000000000002,
+   "search_dec_per_game": 40.7225,
+   "search_s_per_dec": 2.441260973663208,
+   "clones_per_dec": 65.54447786850021,
+   "leaves_per_dec": 65.15820492356805,
+   "seeds": 200,
+   "score_ci": [
+    0.9175,
+    0.965
+   ],
+   "win_ci": [
+    0.9175,
+    0.965
+   ],
+   "p_score_le_half": 0.0,
+   "cost": {
+    "dd93090": {
+     "n": 58,
+     "wall_mean": 371.99310344827586,
+     "wall_median": 254.95,
+     "p_mean": 371.51206896551724,
+     "o_mean": 0.34310344827586203,
+     "steps_mean": 370.7931034482759,
+     "search_dec_per_game": 38.96551724137931,
+     "s_per_search_dec": 4.200044247787611,
+     "clones_per_search_dec": 65.93274336283186
+    },
+    "544e59a": {
+     "n": 342,
+     "wall_mean": 111.2014619883041,
+     "wall_median": 98.55,
+     "p_mean": 110.94415204678363,
+     "o_mean": 0.14912280701754385,
+     "steps_mean": 390.187134502924,
+     "search_dec_per_game": 41.02046783625731,
+     "s_per_search_dec": 2.1579300021384276,
+     "clones_per_search_dec": 65.4819302872621
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 15
+   },
+   "opp_self_end_reasons": {
+    "held_scoring_card": 49,
+    "defcon": 5
+   },
+   "seed_range": [
+    7000,
+    7199
+   ]
+  },
+  "L vs sg": {
+   "n": 200,
+   "wins": 189,
+   "draws": 0,
+   "win_rate": 0.945,
+   "wilson": [
+    0.9042120755340645,
+    0.9690149791986299
+   ],
+   "score": 0.945,
+   "by_side": {
+    "USSR": {
+     "n": 100,
+     "win_rate": 0.93
+    },
+    "USA": {
+     "n": 100,
+     "win_rate": 0.96
+    }
+   },
+   "self_end": 9,
+   "self_end_own_move": 2,
+   "opp_self_end": 17,
+   "endings": {
+    "victory_points": 150,
+    "final_scoring": 19,
+    "defcon": 13,
+    "held_scoring_card": 13,
+    "wargames": 4,
+    "europe_control": 1
+   },
+   "endings_lost": {
+    "defcon": 9,
+    "victory_points": 1,
+    "europe_control": 1
+   },
+   "mean_final_turn": 6.28,
+   "game_seconds": 77.8725,
+   "p_seconds": 77.6785,
+   "o_seconds": 0.124,
+   "search_dec_per_game": 35.445,
+   "search_s_per_dec": 1.782084920299055,
+   "clones_per_dec": 64.81323176752716,
+   "leaves_per_dec": 64.20129778530116,
+   "seeds": 100,
+   "score_ci": [
+    0.915,
+    0.975
+   ],
+   "win_ci": [
+    0.915,
+    0.975
+   ],
+   "p_score_le_half": 0.0,
+   "cost": {
+    "dd93090": {
+     "n": 4,
+     "wall_mean": 185.725,
+     "wall_median": 175.3,
+     "p_mean": 185.4,
+     "o_mean": 0.275,
+     "steps_mean": 260.25,
+     "search_dec_per_game": 27.5,
+     "s_per_search_dec": 3.4272727272727272,
+     "clones_per_search_dec": 67.0909090909091
+    },
+    "544e59a": {
+     "n": 196,
+     "wall_mean": 75.67142857142858,
+     "wall_median": 59.1,
+     "p_mean": 75.48010204081633,
+     "o_mean": 0.1209183673469388,
+     "steps_mean": 325.94897959183675,
+     "search_dec_per_game": 35.607142857142854,
+     "s_per_search_dec": 1.7561541768161628,
+     "clones_per_search_dec": 64.77733199598796
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 9
+   },
+   "opp_self_end_reasons": {
+    "held_scoring_card": 13,
+    "defcon": 4
+   },
+   "seed_range": [
+    7000,
+    7099
+   ]
+  },
+  "A vs sg (partial)": {
+   "n": 68,
+   "wins": 65,
+   "draws": 0,
+   "win_rate": 0.9558823529411765,
+   "wilson": [
+    0.8781260781761931,
+    0.984883654346468
+   ],
+   "score": 0.9558823529411765,
+   "by_side": {
+    "USSR": {
+     "n": 36,
+     "win_rate": 0.9722222222222222
+    },
+    "USA": {
+     "n": 32,
+     "win_rate": 0.9375
+    }
+   },
+   "self_end": 1,
+   "self_end_own_move": 0,
+   "opp_self_end": 10,
+   "endings": {
+    "victory_points": 42,
+    "held_scoring_card": 9,
+    "final_scoring": 9,
+    "wargames": 6,
+    "defcon": 2
+   },
+   "endings_lost": {
+    "victory_points": 1,
+    "wargames": 1,
+    "defcon": 1
+   },
+   "mean_final_turn": 6.970588235294118,
+   "game_seconds": 422.52941176470586,
+   "p_seconds": 421.9970588235294,
+   "o_seconds": 0.39558823529411763,
+   "search_dec_per_game": 40.0,
+   "search_s_per_dec": 4.542941176470588,
+   "clones_per_dec": 65.7360294117647,
+   "leaves_per_dec": 65.41985294117647,
+   "seeds": 36,
+   "score_ci": [
+    0.9027777777777778,
+    1.0
+   ],
+   "win_ci": [
+    0.9027777777777778,
+    1.0
+   ],
+   "p_score_le_half": 0.0,
+   "cost": {
+    "dd93090": {
+     "n": 68,
+     "wall_mean": 422.52941176470586,
+     "wall_median": 349.4,
+     "p_mean": 421.9970588235294,
+     "o_mean": 0.39558823529411763,
+     "steps_mean": 381.4117647058824,
+     "search_dec_per_game": 40.0,
+     "s_per_search_dec": 4.542941176470588,
+     "clones_per_search_dec": 65.7360294117647
+    }
+   },
+   "self_end_reasons": {
+    "defcon": 1
+   },
+   "opp_self_end_reasons": {
+    "held_scoring_card": 9,
+    "defcon": 1
+   },
+   "seed_range": [
+    7000,
+    7035
+   ]
+  },
+  "vsafe vs sg (round 1 b_N_s0)": {
+   "n": 400,
+   "wins": 380,
+   "draws": 2,
+   "win_rate": 0.95,
+   "wilson": [
+    0.9240357990869275,
+    0.9674028243733599
+   ],
+   "score": 0.9525,
+   "by_side": {
+    "USSR": {
+     "n": 200,
+     "win_rate": 0.935
+    },
+    "USA": {
+     "n": 200,
+     "win_rate": 0.965
+    }
+   },
+   "self_end": 9,
+   "self_end_own_move": 2,
+   "opp_self_end": 43,
+   "endings": {
+    "victory_points": 261,
+    "final_scoring": 56,
+    "held_scoring_card": 35,
+    "wargames": 26,
+    "defcon": 17,
+    "europe_control": 3,
+    "draw": 2
+   },
+   "endings_lost": {
+    "defcon": 9,
+    "final_scoring": 6,
+    "victory_points": 3
+   },
+   "mean_final_turn": 7.045,
+   "game_seconds": 320.18125,
+   "seeds": 200,
+   "score_ci": [
+    0.93125,
+    0.97125
+   ],
+   "win_ci": [
+    0.9275,
+    0.97
+   ],
+   "p_score_le_half": 0.0,
+   "cost": {},
+   "self_end_reasons": {
+    "defcon": 9
+   },
+   "opp_self_end_reasons": {
+    "defcon": 8,
+    "held_scoring_card": 35
+   },
+   "seed_range": [
+    7000,
+    7199
+   ]
+  }
+ },
+ "pairs": {
+  "D vs vsafe (sweep) - A vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.435,
+   "mean_b": 0.59,
+   "diff": -0.155,
+   "ci": [
+    -0.29,
+    -0.015
+   ],
+   "a_better_games": 17,
+   "b_better_games": 32,
+   "sign_p": 0.04438416098714981
+  },
+  "C vs vsafe (sweep) - A vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.47,
+   "mean_b": 0.59,
+   "diff": -0.12,
+   "ci": [
+    -0.245,
+    0.005
+   ],
+   "a_better_games": 18,
+   "b_better_games": 31,
+   "sign_p": 0.08543313315739454
+  },
+  "C vs vsafe (sweep) - A2 vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.47,
+   "mean_b": 0.59,
+   "diff": -0.12,
+   "ci": [
+    -0.245,
+    0.005
+   ],
+   "a_better_games": 17,
+   "b_better_games": 30,
+   "sign_p": 0.07894069368148848
+  },
+  "A vs vsafe (sweep) - A2 vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.59,
+   "mean_b": 0.59,
+   "diff": 0.0,
+   "ci": [
+    -0.12,
+    0.12
+   ],
+   "a_better_games": 19,
+   "b_better_games": 19,
+   "sign_p": 1.0
+  },
+  "A vs vsafe (sweep) - L vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.59,
+   "mean_b": 0.565,
+   "diff": 0.025,
+   "ci": [
+    -0.115,
+    0.165
+   ],
+   "a_better_games": 28,
+   "b_better_games": 26,
+   "sign_p": 0.8919231511047494
+  },
+  "B vs vsafe (sweep) - A vs vsafe (sweep)": {
+   "games": 17,
+   "seeds": 9,
+   "mean_a": 0.29411764705882354,
+   "mean_b": 0.5882352941176471,
+   "diff": -0.2777777777777778,
+   "ci": [
+    -0.5555555555555556,
+    0.0
+   ],
+   "a_better_games": 2,
+   "b_better_games": 7,
+   "sign_p": 0.1796875
+  },
+  "D vs vsafe (sweep) - A2 vs vsafe (sweep)": {
+   "games": 100,
+   "seeds": 50,
+   "mean_a": 0.435,
+   "mean_b": 0.59,
+   "diff": -0.155,
+   "ci": [
+    -0.27,
+    -0.04
+   ],
+   "a_better_games": 14,
+   "b_better_games": 30,
+   "sign_p": 0.022628841205914796
+  },
+  "A2 vs vsafe (final) - L vs vsafe (final)": {
+   "games": 400,
+   "seeds": 200,
+   "mean_a": 0.525,
+   "mean_b": 0.525,
+   "diff": 0.0,
+   "ci": [
+    -0.0625,
+    0.06375
+   ],
+   "a_better_games": 88,
+   "b_better_games": 87,
+   "sign_p": 1.0
+  },
+  "A2 vs sg - vsafe vs sg (round 1 b_N_s0)": {
+   "games": 400,
+   "seeds": 200,
+   "mean_a": 0.9425,
+   "mean_b": 0.9525,
+   "diff": -0.01,
+   "ci": [
+    -0.04,
+    0.02
+   ],
+   "a_better_games": 17,
+   "b_better_games": 20,
+   "sign_p": 0.7428293587290682
+  },
+  "L vs sg - vsafe vs sg (round 1 b_N_s0)": {
+   "games": 200,
+   "seeds": 100,
+   "mean_a": 0.945,
+   "mean_b": 0.95,
+   "diff": -0.005,
+   "ci": [
+    -0.04,
+    0.03
+   ],
+   "a_better_games": 6,
+   "b_better_games": 7,
+   "sign_p": 1.0
+  },
+  "A2 vs sg - L vs sg": {
+   "games": 200,
+   "seeds": 100,
+   "mean_a": 0.94,
+   "mean_b": 0.945,
+   "diff": -0.005,
+   "ci": [
+    -0.05,
+    0.04
+   ],
+   "a_better_games": 11,
+   "b_better_games": 12,
+   "sign_p": 1.0
+  },
+  "A vs sg (partial) - vsafe vs sg (round 1 b_N_s0)": {
+   "games": 68,
+   "seeds": 36,
+   "mean_a": 0.9558823529411765,
+   "mean_b": 0.9558823529411765,
+   "diff": 0.013888888888888888,
+   "ci": [
+    -0.05555555555555555,
+    0.09722222222222222
+   ],
+   "a_better_games": 2,
+   "b_better_games": 2,
+   "sign_p": 1.0
+  }
+ }
+}

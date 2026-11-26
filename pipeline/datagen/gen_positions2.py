@@ -17,6 +17,9 @@ Pools (agent/players.py POOLS): S = round-1b mixture (greedy .40, eps10 .25, eps
 2026-10-04 round-1b generator); N = the same with greedy -> safe_greedy, eps -> SafeGreedy-eps (random part
 unrestricted; SafeGreedy = safe_greedy_static); Nm = N with the random part (eps moves, safe_random seat) restricted by SafeGreedy's safety judgement.
 onpolicy: the value seat is USSR on even seeds, USA on odd (seat index 4), opponent seeded seed + 9999.
+selfplay (round 2): --value plays both seats; --mix Vm = Nm's seat draw and weights with the value player as the base
+(value_greedy .40, v_eps10_m .25, v_eps30_m .20, safe_random_m .15; seat indices 4, 15, 16, 10), --mix pure = value
+on both seats; agent seeds as the scripted pools, value salt <--salt>/<side>.
 
 Each job also writes `pos_<first>.games.jsonl` (seats, result, win reason, the loser's seat, steps, CPU seconds,
 history) and `pos_<first>.done`; --resume skips finished jobs. `run.json` holds argv + provenance.
@@ -44,10 +47,50 @@ from value_agent2 import check_not_over, outcome  # noqa: E402
 _CFG: dict = {}
 
 
+#: round 2 (2026-11-25): self-play of a value-greedy v2 player with the Nm exploration convention (same seat weights;
+#: eps moves and the random seat restricted by SafeGreedy's safety judgement, players.MaskedSafeRandom);
+#: --mix pure = both seats the value player
+SELFPLAY_MIX = {
+    'Vm': {'value_greedy': 0.40, 'v_eps10_m': 0.25, 'v_eps30_m': 0.20, 'safe_random_m': 0.15},
+    'pure': {'value_greedy': 1.0},
+}
+
+
+class ValueEps:
+    """players.EpsAgent with a value-greedy v2 base: with probability eps a decision is answered by MaskedSafeRandom
+    (SafeGreedy-safe options, judge safe_greedy_static), otherwise by the value player; coin random.Random(seed),
+    base seed seed + 1, random part seed + 2 (EpsAgent's seeding)."""
+
+    def __init__(self, make_value, seed: int, eps: float):
+        self.rng = random.Random(seed)
+        self.eps = eps
+        self.base = make_value(seed + 1) if eps < 1 else None
+        self.safe = players.MaskedSafeRandom(seed=seed + 2)
+
+    def act(self, game, decision):
+        if self.eps >= 1 or self.rng.random() < self.eps:
+            return self.safe.act(game, decision)
+        r = self.base.act(game, decision)
+        return r[0] if isinstance(r, tuple) else r
+
+
+def _selfplay_agent(name, seed, side, cfg):
+    import value_agent2 as va
+
+    def make_value(s):
+        return va.ValueGreedyAgent2(cfg['_model'], seed=s, rules=cfg['rules'], prune=cfg['prune'], k=cfg['k'],
+                                    salt=f"{cfg['salt']}/{side.label}", completer=cfg['completer'],
+                                    scorer=cfg['scorer'], mask_opponent=cfg['mask_opponent'])
+    eps = {'value_greedy': 0.0, 'v_eps10_m': 0.10, 'v_eps30_m': 0.30, 'safe_random_m': 1.0}[name]
+    if eps == 0.0:
+        return make_value(seed)
+    return ValueEps(make_value, seed, eps)
+
+
 def _init(cfg):
     global _CFG
     _CFG = cfg
-    if cfg['pool'] == 'onpolicy':
+    if cfg['pool'] in ('onpolicy', 'selfplay'):
         import torch
         torch.set_num_threads(1)
         import value_agent2 as va
@@ -65,9 +108,12 @@ def seat_agents(seed, cfg):
         agents = {ref: v, ref.opponent: AGENTS[cfg['opponent']](seed=seed + 9999)}
         names = ('value_greedy', cfg['opponent']) if ref is Side.USSR else (cfg['opponent'], 'value_greedy')
         return rng, names, agents
-    pool = players.POOLS[cfg['pool']]
+    pool = SELFPLAY_MIX[cfg['mix']] if cfg['pool'] == 'selfplay' else players.POOLS[cfg['pool']]
     names = list(pool); w = [pool[n] for n in names]
     pa, pb = rng.choices(names, w)[0], rng.choices(names, w)[0]
+    if cfg['pool'] == 'selfplay':
+        return rng, (pa, pb), {Side.USSR: _selfplay_agent(pa, seed * 7 + 1, Side.USSR, cfg),
+                               Side.USA: _selfplay_agent(pb, seed * 7 + 2, Side.USA, cfg)}
     return rng, (pa, pb), {Side.USSR: AGENTS[pa](seed=seed * 7 + 1), Side.USA: AGENTS[pb](seed=seed * 7 + 2)}
 
 
@@ -132,7 +178,8 @@ def run_job(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--pool', required=True, choices=sorted(players.POOLS) + ['onpolicy'])
+    ap.add_argument('--pool', required=True, choices=sorted(players.POOLS) + ['onpolicy', 'selfplay'])
+    ap.add_argument('--mix', default='Vm', choices=sorted(SELFPLAY_MIX), help='selfplay: seat mixture')
     ap.add_argument('--seed', type=int, required=True)
     ap.add_argument('--games', type=int, required=True)
     ap.add_argument('--p', type=float, default=0.04)
@@ -149,18 +196,21 @@ def main():
     from value_agent2 import add_agent_args
     add_agent_args(ap)
     args = ap.parse_args()
-    if args.pool == 'onpolicy' and not args.value:
-        ap.error('--pool onpolicy needs --value')
+    if args.pool in ('onpolicy', 'selfplay') and not args.value:
+        ap.error('--pool onpolicy / selfplay needs --value')
     prov = tsenv2.require()
     out = Path(args.out_dir); out.mkdir(parents=True, exist_ok=True)
     cfg = dict(pool=args.pool, p=args.p, out_dir=str(out), max_steps=args.max_steps, compress=not args.no_compress,
                history=not args.no_history, value=args.value, opponent=args.opponent, rules=args.rules,
                prune=args.prune or None, k=args.k, salt=args.salt, completer=args.completer, scorer=args.scorer,
-               mask_opponent=args.mask_opponent)
+               mask_opponent=args.mask_opponent, mix=args.mix)
     if args.oracle_peek:
         ap.error('--oracle-peek is not allowed for data generation')
-    json.dump({'argv': sys.argv, 'args': vars(args), 'pool': players.POOLS.get(args.pool), 'provenance': prov,
-               'started': time.strftime('%F %T')}, open(out / 'run.json', 'w'), indent=1, default=str)
+    json.dump({'argv': sys.argv, 'args': vars(args),
+               'pool': SELFPLAY_MIX[args.mix] if args.pool == 'selfplay' else players.POOLS.get(args.pool), 'provenance': prov,
+               'started': time.strftime('%F %T')},
+              open(out / ('run.json' if not (out / 'run.json').exists() else f"run_{time.strftime('%Y%m%d_%H%M%S')}.json"), 'w'),
+              indent=1, default=str)  # a restart / second range keeps the first run.json
     jobs = [(s, min(args.games_per_job, args.seed + args.games - s)) for s in range(args.seed, args.seed + args.games, args.games_per_job)]
     if args.resume:
         jobs = [j for j in jobs if not (out / f'pos_{j[0]:07d}.done').exists()]

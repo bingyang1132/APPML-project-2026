@@ -61,13 +61,22 @@ def metrics(y, p):
             'base_rate': round(float(y.mean()), 3)}
 
 
-def load_shards(files, keep_terminal):
+def _keep(m, keep_terminal, include=None, max_turn=None):
+    keep = np.ones(len(m), bool) if keep_terminal else (m[:, 7] == 0)
+    if include is not None:
+        keep &= np.isin(m[:, 0], include)
+    if max_turn is not None:
+        keep &= m[:, 2] <= max_turn
+    return keep
+
+
+def load_shards(files, keep_terminal, include=None, max_turn=None):
     """One pass for sizes (meta / y only), one pass filling a preallocated float32 X."""
     sizes, metas, ys = [], [], []
     for f in files:
         with np.load(f) as z:
             m = z['meta']; y = z['y']
-        keep = np.ones(len(y), bool) if keep_terminal else (m[:, 7] == 0)
+        keep = _keep(m, keep_terminal, include, max_turn)
         sizes.append(int(keep.sum())); metas.append(m[keep]); ys.append(y[keep])
     n = sum(sizes)
     with np.load(files[0]) as z:
@@ -77,7 +86,7 @@ def load_shards(files, keep_terminal):
     for f, s in zip(files, sizes):
         with np.load(f) as z:
             m = z['meta']
-            keep = np.ones(len(m), bool) if keep_terminal else (m[:, 7] == 0)
+            keep = _keep(m, keep_terminal, include, max_turn)
             X[i:i + s] = z['X'][keep]
         i += s
         print(f'loaded {f} {s}', flush=True)
@@ -86,7 +95,9 @@ def load_shards(files, keep_terminal):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--shards', nargs='+', required=True)
+    ap.add_argument('--shards', nargs='+', default=[])
+    ap.add_argument('--shard-list', action='append', default=[],
+                    help='text file, one shard path per line (a frozen snapshot of a growing pool); repeatable')
     ap.add_argument('--out', required=True)
     ap.add_argument('--epochs', type=int, default=3)
     ap.add_argument('--bs', type=int, default=2048)
@@ -103,14 +114,23 @@ def main():
     ap.add_argument('--order-seed', type=int, default=None)
     ap.add_argument('--train-games', type=int, default=None, help='use this many training games (subset-seed draws them)')
     ap.add_argument('--train-frac', type=float, default=None, help='or this fraction of the training games')
+    ap.add_argument('--train-positions', type=int, default=None,
+                    help='or: training games in a --subset-seed random order until this many training positions')
+    ap.add_argument('--include-seeds', default=None,
+                    help='.npy of game seeds: keep only these games (training AND held-out; round 2 S_nosui)')
+    ap.add_argument('--max-turn', type=int, default=None,
+                    help='keep only positions of turn <= this (training AND held-out; label unchanged; round 2 N_early)')
     ap.add_argument('--device', default=None)
     args = ap.parse_args()
     seeds = {k: (getattr(args, f'{k}_seed') if getattr(args, f'{k}_seed') is not None else args.seed)
              for k in ('subset', 'init', 'order')}
-    files = sorted(sum([glob.glob(s) for s in args.shards], []))
+    files = sorted(sum([glob.glob(s) for s in args.shards], []) +
+                   [l.strip() for f in args.shard_list for l in open(f) if l.strip()])
+    files = [f for f in files if not f.endswith('.tmp.npz')]
     if not files:
         raise SystemExit('no shard matches')
-    X, y, M = load_shards(files, args.keep_terminal)
+    include = np.load(args.include_seeds) if args.include_seeds else None
+    X, y, M = load_shards(files, args.keep_terminal, include, args.max_turn)
     seeds_g = M[:, 0]; held = (seeds_g % args.holdout_mod) == 0
     train_games = np.unique(seeds_g[~held])
     if args.train_games or args.train_frac:
@@ -118,6 +138,13 @@ def main():
         rs = np.random.default_rng(seeds['subset'])
         use = np.sort(rs.choice(train_games, size=min(k, len(train_games)), replace=False))
         tr = (~held) & np.isin(seeds_g, use)
+    elif args.train_positions:
+        rs = np.random.default_rng(seeds['subset'])
+        perm = rs.permutation(train_games)
+        cnt = dict(zip(*np.unique(seeds_g[~held], return_counts=True)))
+        cum = np.cumsum([cnt[g] for g in perm])
+        k = min(int(np.searchsorted(cum, args.train_positions)) + 1, len(perm))
+        use = np.sort(perm[:k]); tr = (~held) & np.isin(seeds_g, use)
     else:
         use = train_games; tr = ~held
     print(f'{len(y)} positions, train {tr.sum()} ({len(use)} games), held out {held.sum()} '
@@ -168,7 +195,8 @@ def main():
     here = Path(__file__).resolve()
     extra = {'seeds': seeds, 'recipe': {k: getattr(args, k) for k in ('epochs', 'bs', 'lr', 'hidden', 'depth', 'dropout',
                                                                      'wd', 'holdout_mod', 'keep_terminal',
-                                                                     'train_games', 'train_frac')},
+                                                                     'train_games', 'train_frac', 'train_positions',
+                                                                     'include_seeds', 'max_turn')},
              'files': [{'path': f, 'bytes': os.path.getsize(f)} for f in files], 'train_games': int(len(use)),
              'train_game_seeds_sha256': hashlib.sha256(np.asarray(use, np.int64).tobytes()).hexdigest(),
              'script_sha256': hashlib.sha256(here.read_bytes()).hexdigest(),

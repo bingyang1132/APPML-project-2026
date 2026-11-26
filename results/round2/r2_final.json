@@ -1,0 +1,3311 @@
+{
+ "summary": {
+  "h:V2mix": {
+   "models": [
+    "h_V2mix_s0",
+    "h_V2mix_s1",
+    "h_V2mix_s2",
+    "h_V2mix_s3",
+    "h_V2mix_s4"
+   ],
+   "scores": [
+    54.75,
+    54.625,
+    52.125,
+    53.375,
+    50.5
+   ],
+   "mean": 53.075,
+   "boot": [
+    50.45,
+    55.675
+   ],
+   "sd": 1.7910367109582093,
+   "noise": 2.4745977034600695,
+   "excess": 0.0,
+   "Q": 2.1417754719869535,
+   "p": 0.7097018244775082,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "h:Nplus": {
+   "models": [
+    "h_Nplus_s0",
+    "h_Nplus_s1",
+    "h_Nplus_s2",
+    "h_Nplus_s3",
+    "h_Nplus_s4"
+   ],
+   "scores": [
+    55.0,
+    59.0,
+    55.0,
+    56.25,
+    56.25
+   ],
+   "mean": 56.3,
+   "boot": [
+    53.875,
+    58.775
+   ],
+   "sd": 1.633630925270454,
+   "noise": 2.371761214009835,
+   "excess": 0.0,
+   "Q": 1.9415918009083837,
+   "p": 0.7465009205031603,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "h:V2mixf": {
+   "models": [
+    "h_V2mixf_s0",
+    "h_V2mixf_s1",
+    "h_V2mixf_s2",
+    "h_V2mixf_s3",
+    "h_V2mixf_s4"
+   ],
+   "scores": [
+    53.5,
+    47.25,
+    51.625,
+    51.375,
+    44.5
+   ],
+   "mean": 49.65,
+   "boot": [
+    45.925,
+    53.125
+   ],
+   "sd": 3.673596670839084,
+   "noise": 2.4276788032726437,
+   "excess": 2.757115907636222,
+   "Q": 8.98492678078262,
+   "p": 0.06147734595297427,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "h:V2only": {
+   "models": [
+    "h_V2only_s0",
+    "h_V2only_s1",
+    "h_V2only_s2",
+    "h_V2only_s3",
+    "h_V2only_s4"
+   ],
+   "scores": [
+    43.75,
+    35.375,
+    38.25,
+    30.0,
+    36.875
+   ],
+   "mean": 36.85,
+   "boot": [
+    32.474375,
+    41.325
+   ],
+   "sd": 4.966607242373812,
+   "noise": 2.354930410050561,
+   "excess": 4.372812626195993,
+   "Q": 17.1890287990256,
+   "p": 0.0017761221101205704,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "h:Nmatch": {
+   "models": [
+    "h_Nmatch_s0",
+    "h_Nmatch_s1",
+    "h_Nmatch_s2",
+    "h_Nmatch_s3",
+    "h_Nmatch_s4"
+   ],
+   "scores": [
+    40.375,
+    44.375,
+    42.125,
+    47.375,
+    47.375
+   ],
+   "mean": 44.325,
+   "boot": [
+    41.15,
+    47.425
+   ],
+   "sd": 3.1244999599935985,
+   "noise": 2.365061193127184,
+   "excess": 2.041809382083406,
+   "Q": 7.17965561611415,
+   "p": 0.1266933981368321,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "h:N_base": {
+   "models": [
+    "h_N_s1",
+    "h_N_s2",
+    "h_N_s3",
+    "h_N_s4"
+   ],
+   "scores": [
+    53.75,
+    54.25,
+    53.875,
+    49.5
+   ],
+   "mean": 52.84375,
+   "boot": [
+    49.78125,
+    55.75
+   ],
+   "sd": 2.2392683887079428,
+   "noise": 2.405431034358557,
+   "excess": 0.0,
+   "Q": 2.622464090872084,
+   "p": 0.4535649051969587,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:V_S": {
+   "models": [
+    "r1:a_S_s0",
+    "r1:a_S_s1",
+    "r1:a_S_s2",
+    "r1:a_S_s3",
+    "r1:a_S_s4"
+   ],
+   "scores": [
+    60.375,
+    47.875,
+    55.0,
+    52.0,
+    51.0
+   ],
+   "mean": 53.25,
+   "boot": [
+    49.2,
+    57.65
+   ],
+   "sd": 4.726091143852391,
+   "noise": 2.453403696600391,
+   "excess": 4.039399435746302,
+   "Q": 15.224992550506776,
+   "p": 0.0042566105906060026,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:V_N": {
+   "models": [
+    "r1:a_N_s0",
+    "r1:a_N_s1",
+    "r1:a_N_s2",
+    "r1:a_N_s3",
+    "r1:a_N_s4"
+   ],
+   "scores": [
+    68.5,
+    67.0,
+    67.25,
+    73.0,
+    68.0
+   ],
+   "mean": 68.75,
+   "boot": [
+    66.15,
+    71.65
+   ],
+   "sd": 2.449489742783178,
+   "noise": 2.276311814621831,
+   "excess": 0.9046571298636107,
+   "Q": 4.625965553972916,
+   "p": 0.32787138962342,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:Snosui": {
+   "models": [
+    "a_Snosui_s0",
+    "a_Snosui_s1",
+    "a_Snosui_s2",
+    "a_Snosui_s3",
+    "a_Snosui_s4"
+   ],
+   "scores": [
+    54.625,
+    63.5,
+    55.0,
+    52.0,
+    49.625
+   ],
+   "mean": 54.95,
+   "boot": [
+    50.65,
+    59.85
+   ],
+   "sd": 5.250446409592236,
+   "noise": 2.40491931978463,
+   "excess": 4.667285138635375,
+   "Q": 20.749262811189524,
+   "p": 0.0003550521616041413,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:Nearly": {
+   "models": [
+    "a_Nearly_s0",
+    "a_Nearly_s1",
+    "a_Nearly_s2",
+    "a_Nearly_s3",
+    "a_Nearly_s4"
+   ],
+   "scores": [
+    54.125,
+    59.875,
+    57.125,
+    60.0,
+    54.25
+   ],
+   "mean": 57.075,
+   "boot": [
+    54.0,
+    60.125
+   ],
+   "sd": 2.8758151018450406,
+   "noise": 2.4532852806678864,
+   "excess": 1.5005678364067019,
+   "Q": 5.607109004543428,
+   "p": 0.23047371046905651,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:V2mix": {
+   "models": [
+    "a_V2mix_s0",
+    "a_V2mix_s1",
+    "a_V2mix_s2",
+    "a_V2mix_s3",
+    "a_V2mix_s4"
+   ],
+   "scores": [
+    75.75,
+    69.5,
+    73.75,
+    73.0,
+    77.5
+   ],
+   "mean": 73.9,
+   "boot": [
+    70.7,
+    76.8
+   ],
+   "sd": 3.0238634228417127,
+   "noise": 2.163510779837337,
+   "excess": 2.1125745207039768,
+   "Q": 7.876360424880632,
+   "p": 0.09621371853564564,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:Nplus": {
+   "models": [
+    "a_Nplus_s0",
+    "a_Nplus_s1",
+    "a_Nplus_s2",
+    "a_Nplus_s3",
+    "a_Nplus_s4"
+   ],
+   "scores": [
+    71.75,
+    76.0,
+    70.5,
+    74.0,
+    71.25
+   ],
+   "mean": 72.7,
+   "boot": [
+    70.1,
+    75.3
+   ],
+   "sd": 2.259701307695334,
+   "noise": 2.208509126721932,
+   "excess": 0.47826502818618427,
+   "Q": 4.523119467181772,
+   "p": 0.3398149049743102,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "a:V2mixf": {
+   "models": [
+    "a_V2mixf_s0",
+    "a_V2mixf_s1",
+    "a_V2mixf_s2",
+    "a_V2mixf_s3",
+    "a_V2mixf_s4"
+   ],
+   "scores": [
+    79.375,
+    75.25,
+    74.0,
+    76.625,
+    77.5
+   ],
+   "mean": 76.55,
+   "boot": [
+    74.075,
+    79.025
+   ],
+   "sd": 2.066473445268533,
+   "noise": 2.1271530623708697,
+   "excess": 0.0,
+   "Q": 3.7261482818268363,
+   "p": 0.44433423469605804,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:V_S": {
+   "models": [
+    "r1:b_S_s0",
+    "r1:b_S_s1",
+    "r1:b_S_s2",
+    "r1:b_S_s3",
+    "r1:b_S_s4"
+   ],
+   "scores": [
+    90.5,
+    82.25,
+    85.0,
+    82.5,
+    85.875
+   ],
+   "mean": 85.225,
+   "boot": [
+    82.35,
+    88.325
+   ],
+   "sd": 3.338225576560098,
+   "noise": 1.74852324626056,
+   "excess": 2.8436625076275193,
+   "Q": 17.291122529612213,
+   "p": 0.0016967113052878124,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:V_N": {
+   "models": [
+    "r1:b_N_s0",
+    "r1:b_N_s1",
+    "r1:b_N_s2",
+    "r1:b_N_s3",
+    "r1:b_N_s4"
+   ],
+   "scores": [
+    95.25,
+    95.75,
+    93.25,
+    96.125,
+    94.25
+   ],
+   "mean": 94.925,
+   "boot": [
+    93.55,
+    96.2
+   ],
+   "sd": 1.171270677512248,
+   "noise": 1.0751226995536265,
+   "excess": 0.46474313432747205,
+   "Q": 4.353896354976232,
+   "p": 0.3602247509597971,
+   "hosts": [
+    "eda03"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:Snosui": {
+   "models": [
+    "b_Snosui_s0",
+    "b_Snosui_s1",
+    "b_Snosui_s2",
+    "b_Snosui_s3",
+    "b_Snosui_s4"
+   ],
+   "scores": [
+    84.875,
+    89.0,
+    88.75,
+    86.5,
+    85.875
+   ],
+   "mean": 87.0,
+   "boot": [
+    85.025,
+    89.0
+   ],
+   "sd": 1.809264353266266,
+   "noise": 1.6486346566646533,
+   "excess": 0.7452793227000333,
+   "Q": 4.860519889197986,
+   "p": 0.3019107301918704,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:Nearly": {
+   "models": [
+    "b_Nearly_s0",
+    "b_Nearly_s1",
+    "b_Nearly_s2",
+    "b_Nearly_s3",
+    "b_Nearly_s4"
+   ],
+   "scores": [
+    79.875,
+    84.625,
+    82.25,
+    81.625,
+    87.5
+   ],
+   "mean": 83.175,
+   "boot": [
+    80.35,
+    86.075
+   ],
+   "sd": 2.956190538514052,
+   "noise": 1.8862809717861795,
+   "excess": 2.276182460937037,
+   "Q": 10.59846363129013,
+   "p": 0.03146737060879745,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:V2mix": {
+   "models": [
+    "b_V2mix_s0",
+    "b_V2mix_s1",
+    "b_V2mix_s2",
+    "b_V2mix_s3",
+    "b_V2mix_s4"
+   ],
+   "scores": [
+    97.0,
+    95.0,
+    96.75,
+    96.125,
+    95.0
+   ],
+   "mean": 95.975,
+   "boot": [
+    94.825,
+    97.05
+   ],
+   "sd": 0.9453835200594519,
+   "noise": 0.9705704042199816,
+   "excess": 0.0,
+   "Q": 3.7339227360350637,
+   "p": 0.44321129626416633,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:Nplus": {
+   "models": [
+    "b_Nplus_s0",
+    "b_Nplus_s1",
+    "b_Nplus_s2",
+    "b_Nplus_s3",
+    "b_Nplus_s4"
+   ],
+   "scores": [
+    95.75,
+    97.5,
+    94.5,
+    96.75,
+    96.75
+   ],
+   "mean": 96.25,
+   "boot": [
+    95.0,
+    97.4
+   ],
+   "sd": 1.159202311936963,
+   "noise": 0.9440703597831601,
+   "excess": 0.6726671954086171,
+   "Q": 5.601818744872523,
+   "p": 0.23092344604293757,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  },
+  "b:V2mixf": {
+   "models": [
+    "b_V2mixf_s0",
+    "b_V2mixf_s1",
+    "b_V2mixf_s2",
+    "b_V2mixf_s3",
+    "b_V2mixf_s4"
+   ],
+   "scores": [
+    95.0,
+    95.5,
+    95.5,
+    96.125,
+    96.0
+   ],
+   "mean": 95.625,
+   "boot": [
+    94.65,
+    96.55
+   ],
+   "sd": 0.45069390943299864,
+   "noise": 1.0058169383977578,
+   "excess": 0.0,
+   "Q": 0.8040021384568214,
+   "p": 0.9379107179097632,
+   "hosts": [
+    "eda01",
+    "eda02"
+   ],
+   "games": [
+    400
+   ]
+  }
+ },
+ "comparisons": [
+  {
+   "cond": "h",
+   "cmp": "V2mix - Nplus",
+   "diff": -3.2249999999999943,
+   "boot": [
+    -6.75,
+    0.25
+   ],
+   "welch": [
+    -5.728647674270709,
+    -0.7213523257292795,
+    0.017909371806970498
+   ],
+   "paired_t": [
+    -3.225,
+    -5.769180591528257,
+    -0.6808194084717432,
+    0.024462894206835006
+   ],
+   "paired_boot": [
+    -3.225,
+    -6.65,
+    0.3
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2mixf - Nplus",
+   "diff": -6.649999999999999,
+   "boot": [
+    -11.024999999999999,
+    -2.3000000000000043
+   ],
+   "welch": [
+    -11.143432636376598,
+    -2.156567363623398,
+    0.01172910816510453
+   ],
+   "paired_t": [
+    -6.65,
+    -12.618348008236033,
+    -0.6816519917639665,
+    0.036448611814074106
+   ],
+   "paired_boot": [
+    -6.65,
+    -11.4,
+    -1.975
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2mixf - V2mix",
+   "diff": -3.4250000000000043,
+   "boot": [
+    -7.899999999999999,
+    0.9250000000000043
+   ],
+   "welch": [
+    -7.934984377737546,
+    1.0849843777375376,
+    0.111766217175576
+   ],
+   "paired_t": [
+    -3.425,
+    -7.229337726219494,
+    0.37933772621949435,
+    0.06679505653057305
+   ],
+   "paired_boot": [
+    -3.425,
+    -7.175,
+    0.35
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2mixf - N_base",
+   "diff": -3.1937500000000014,
+   "boot": [
+    -7.806562499999998,
+    1.393906249999995
+   ],
+   "welch": [
+    -7.943665618502304,
+    1.556165618502301,
+    0.1543829142728197
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "V2mixf - Nplus",
+   "diff": 3.8499999999999943,
+   "boot": [
+    0.125,
+    7.400000000000006
+   ],
+   "welch": [
+    0.6877365041106533,
+    7.012263495889336,
+    0.022973332385243017
+   ],
+   "paired_t": [
+    3.85,
+    -0.21129247052448585,
+    7.9112924705244865,
+    0.05806457582261548
+   ],
+   "paired_boot": [
+    3.85,
+    0.2743750000000006,
+    7.425
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "V2mixf - V2mix",
+   "diff": 2.6499999999999915,
+   "boot": [
+    -1.25,
+    6.6499999999999915
+   ],
+   "welch": [
+    -1.2156360693616928,
+    6.515636069361676,
+    0.14931082627672
+   ],
+   "paired_t": [
+    2.65,
+    -0.40999961856621203,
+    5.709999618566211,
+    0.07399938715632026
+   ],
+   "paired_boot": [
+    2.65,
+    -0.6,
+    5.8
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "V2mixf - Nplus",
+   "diff": -0.625,
+   "boot": [
+    -2.125,
+    0.9506249999999935
+   ],
+   "welch": [
+    -2.0398004889638215,
+    0.7898004889638215,
+    0.31049443714428726
+   ],
+   "paired_t": [
+    -0.625,
+    -1.9510977313848623,
+    0.7010977313848623,
+    0.26080449229154423
+   ],
+   "paired_boot": [
+    -0.625,
+    -2.05,
+    0.8
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "V2mixf - V2mix",
+   "diff": -0.3499999999999943,
+   "boot": [
+    -1.8250000000000028,
+    1.1749999999999972
+   ],
+   "welch": [
+    -1.5093486863745857,
+    0.8093486863745971,
+    0.4844319773098531
+   ],
+   "paired_t": [
+    -0.35,
+    -1.8958592112074122,
+    1.1958592112074125,
+    0.5637087793375342
+   ],
+   "paired_boot": [
+    -0.35,
+    -1.875,
+    1.15
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "V2mixf - V_N",
+   "diff": 7.799999999999997,
+   "boot": [
+    4.025000000000006,
+    11.449999999999989
+   ],
+   "welch": [
+    4.4786462612952125,
+    11.121353738704782,
+    0.0006755835915908115
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "V2mixf - V_N",
+   "diff": 0.7000000000000028,
+   "boot": [
+    -0.875,
+    2.3256249999999934
+   ],
+   "welch": [
+    -0.7294554614911379,
+    2.1294554614911436,
+    0.26594424655357307
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2mix - N_base",
+   "diff": 0.23125000000000284,
+   "boot": [
+    -3.668750000000003,
+    4.125
+   ],
+   "welch": [
+    -3.1760147974169652,
+    3.638514797416971,
+    0.8723685408578692
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "Nplus - N_base",
+   "diff": 3.456249999999997,
+   "boot": [
+    -0.36249999999999716,
+    7.38765625
+   ],
+   "welch": [
+    0.08938237053189413,
+    6.823117629468101,
+    0.04593887708069966
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2only - Nmatch",
+   "diff": -7.475000000000001,
+   "boot": [
+    -12.750625,
+    -2.124375000000009
+   ],
+   "welch": [
+    -13.729395610943019,
+    -1.2206043890569847,
+    0.025769354760678098
+   ],
+   "paired_t": [
+    -7.475,
+    -17.09626866783929,
+    2.1462686678392906,
+    0.09720578533114543
+   ],
+   "paired_boot": [
+    -7.475,
+    -14.075624999999999,
+    -0.6993750000000091
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2only - N_base",
+   "diff": -15.993749999999999,
+   "boot": [
+    -21.275,
+    -10.59375
+   ],
+   "welch": [
+    -22.133399890584805,
+    -9.854100109415192,
+    0.0007687246285073002
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "Nmatch - N_base",
+   "diff": -8.518749999999997,
+   "boot": [
+    -12.9378125,
+    -4.062343750000002
+   ],
+   "welch": [
+    -12.757687607218212,
+    -4.279812392781783,
+    0.00209784066044727
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "V2mix - V2only",
+   "diff": 16.225,
+   "boot": [
+    11.149999999999999,
+    21.300624999999997
+   ],
+   "welch": [
+    10.16385382805225,
+    22.286146171947752,
+    0.0009798414292141455
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "h",
+   "cmp": "Nplus - Nmatch",
+   "diff": 11.974999999999994,
+   "boot": [
+    8.0,
+    16.025624999999998
+   ],
+   "welch": [
+    8.12214497890643,
+    15.827855021093558,
+    0.00026379623706640487
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "Snosui - V_S",
+   "diff": 1.7000000000000028,
+   "boot": [
+    -4.599999999999994,
+    8.150624999999996
+   ],
+   "welch": [
+    -5.5991159839929665,
+    8.999115983992972,
+    0.605302232781213
+   ],
+   "paired_t": [
+    1.7,
+    -8.399617223520648,
+    11.799617223520647,
+    0.6645795489948607
+   ],
+   "paired_boot": [
+    1.7,
+    -4.425,
+    9.45
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "Nearly - V_N",
+   "diff": -11.674999999999997,
+   "boot": [
+    -15.774999999999999,
+    -7.549999999999997
+   ],
+   "welch": [
+    -15.587986994708645,
+    -7.762013005291349,
+    0.00013862299559463942
+   ],
+   "paired_t": [
+    -11.675,
+    -15.423522226056107,
+    -7.926477773943895,
+    0.0009836666873519473
+   ],
+   "paired_boot": [
+    -11.675,
+    -15.25,
+    -7.9
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "Snosui - V_S",
+   "diff": 1.7750000000000057,
+   "boot": [
+    -2.0250000000000057,
+    5.25
+   ],
+   "welch": [
+    -2.353482831337491,
+    5.903482831337502,
+    0.3351356193599224
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "Nearly - V_N",
+   "diff": -11.75,
+   "boot": [
+    -14.825625000000002,
+    -8.599999999999994
+   ],
+   "welch": [
+    -15.358490134256936,
+    -8.141509865743064,
+    0.000341835146926428
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "V2mix - Nplus",
+   "diff": 1.2000000000000028,
+   "boot": [
+    -2.8499999999999943,
+    5.150000000000006
+   ],
+   "welch": [
+    -2.748058219496886,
+    5.148058219496892,
+    0.4989669504272092
+   ],
+   "paired_t": [
+    1.2,
+    -5.060098747822693,
+    7.460098747822693,
+    0.6227641973466009
+   ],
+   "paired_boot": [
+    1.2,
+    -3.75,
+    5.55
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "V2mix - Nplus",
+   "diff": -0.2750000000000057,
+   "boot": [
+    -1.9000000000000057,
+    1.4000000000000057
+   ],
+   "welch": [
+    -1.828540253105643,
+    1.2785402531056316,
+    0.6922249438675552
+   ],
+   "paired_t": [
+    -0.275,
+    -2.7544447602610522,
+    2.2044447602610524,
+    0.7734962785058332
+   ],
+   "paired_boot": [
+    -0.275,
+    -2.2,
+    1.65
+   ],
+   "machines": "same",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "V2mix - V_N",
+   "diff": 5.150000000000006,
+   "boot": [
+    1.0,
+    9.200000000000003
+   ],
+   "welch": [
+    1.106486280890473,
+    9.19351371910954,
+    0.019044453498315628
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "a",
+   "cmp": "Nplus - V_N",
+   "diff": 3.950000000000003,
+   "boot": [
+    0.04999999999999716,
+    7.75
+   ],
+   "welch": [
+    0.5092861610021489,
+    7.390713838997857,
+    0.02940567545726469
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "V2mix - V_N",
+   "diff": 1.0499999999999972,
+   "boot": [
+    -0.6500000000000057,
+    2.799999999999997
+   ],
+   "welch": [
+    -0.5143925400086555,
+    2.61439254000865,
+    0.15908895574567494
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  },
+  {
+   "cond": "b",
+   "cmp": "Nplus - V_N",
+   "diff": 1.3250000000000028,
+   "boot": [
+    -0.4749999999999943,
+    3.0999999999999943
+   ],
+   "welch": [
+    -0.37448794030988597,
+    3.024487940309892,
+    0.10990886645999542
+   ],
+   "paired_t": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "paired_boot": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "machines": "cross-machine (unpaired)",
+   "games": 400
+  }
+ ],
+ "endings": {
+  "h:V2mix": {
+   "win": 52.45,
+   "own": 3.35,
+   "defcon": 3.3,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.05,
+   "other": 42.95,
+   "draw": 1.25,
+   "opp": 5.6,
+   "vp": 37.8,
+   "turn": 8.252500000000001
+  },
+  "h:Nplus": {
+   "win": 55.75,
+   "own": 4.85,
+   "defcon": 4.75,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.1,
+   "other": 38.3,
+   "draw": 1.1,
+   "opp": 4.75,
+   "vp": 42.7,
+   "turn": 8.1045
+  },
+  "h:V2mixf": {
+   "win": 49.3,
+   "own": 2.95,
+   "defcon": 2.9,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.05,
+   "other": 47.05,
+   "draw": 0.7,
+   "opp": 6.3,
+   "vp": 35.0,
+   "turn": 8.104499999999998
+  },
+  "h:V2only": {
+   "win": 36.4,
+   "own": 2.5,
+   "defcon": 2.5,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 60.2,
+   "draw": 0.9,
+   "opp": 5.7,
+   "vp": 25.8,
+   "turn": 7.938
+  },
+  "h:Nmatch": {
+   "win": 44.0,
+   "own": 6.15,
+   "defcon": 6.15,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 49.2,
+   "draw": 0.65,
+   "opp": 5.2,
+   "vp": 34.25,
+   "turn": 7.848999999999999
+  },
+  "h:N_base": {
+   "win": 52.3125,
+   "own": 4.5,
+   "defcon": 4.5,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 42.125,
+   "draw": 1.0625,
+   "opp": 5.125,
+   "vp": 39.9375,
+   "turn": 8.0525
+  },
+  "a:V_S": {
+   "win": 53.2,
+   "own": 42.75,
+   "defcon": 25.6,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 17.15,
+   "other": 3.95,
+   "draw": 0.1,
+   "opp": 3.6,
+   "vp": 46.7,
+   "turn": 5.936000000000001
+  },
+  "a:V_N": {
+   "win": 68.75,
+   "own": 29.8,
+   "defcon": 21.8,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 8.0,
+   "other": 1.45,
+   "draw": 0.0,
+   "opp": 8.55,
+   "vp": 56.0,
+   "turn": 5.9079999999999995
+  },
+  "a:Snosui": {
+   "win": 54.85,
+   "own": 42.2,
+   "defcon": 32.3,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 9.9,
+   "other": 2.75,
+   "draw": 0.2,
+   "opp": 6.1,
+   "vp": 48.35,
+   "turn": 5.7395000000000005
+  },
+  "a:Nearly": {
+   "win": 56.9,
+   "own": 36.85,
+   "defcon": 26.6,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 10.25,
+   "other": 5.9,
+   "draw": 0.35,
+   "opp": 6.7,
+   "vp": 47.45,
+   "turn": 6.218999999999999
+  },
+  "a:V2mix": {
+   "win": 73.9,
+   "own": 24.65,
+   "defcon": 18.75,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 5.9,
+   "other": 1.45,
+   "draw": 0.0,
+   "opp": 7.85,
+   "vp": 58.75,
+   "turn": 6.0875
+  },
+  "a:Nplus": {
+   "win": 72.7,
+   "own": 25.8,
+   "defcon": 19.5,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 6.3,
+   "other": 1.5,
+   "draw": 0.0,
+   "opp": 8.1,
+   "vp": 59.0,
+   "turn": 5.978
+  },
+  "a:V2mixf": {
+   "win": 76.5,
+   "own": 21.9,
+   "defcon": 16.1,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 5.8,
+   "other": 1.5,
+   "draw": 0.1,
+   "opp": 8.65,
+   "vp": 60.75,
+   "turn": 6.266500000000001
+  },
+  "b:V_S": {
+   "win": 84.9,
+   "own": 4.95,
+   "defcon": 4.95,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 9.5,
+   "draw": 0.65,
+   "opp": 6.15,
+   "vp": 73.85,
+   "turn": 7.5565
+  },
+  "b:V_N": {
+   "win": 94.85,
+   "own": 2.75,
+   "defcon": 2.75,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 2.25,
+   "draw": 0.15,
+   "opp": 10.95,
+   "vp": 76.55,
+   "turn": 6.932
+  },
+  "b:Snosui": {
+   "win": 86.8,
+   "own": 7.65,
+   "defcon": 7.65,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 5.15,
+   "draw": 0.4,
+   "opp": 9.3,
+   "vp": 76.45,
+   "turn": 7.099500000000001
+  },
+  "b:Nearly": {
+   "win": 82.85,
+   "own": 4.7,
+   "defcon": 4.7,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 11.8,
+   "draw": 0.65,
+   "opp": 8.85,
+   "vp": 69.35,
+   "turn": 7.6205
+  },
+  "b:V2mix": {
+   "win": 95.9,
+   "own": 1.4,
+   "defcon": 1.35,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.05,
+   "other": 2.55,
+   "draw": 0.15,
+   "opp": 10.7,
+   "vp": 74.85,
+   "turn": 6.979000000000001
+  },
+  "b:Nplus": {
+   "win": 96.25,
+   "own": 2.0,
+   "defcon": 2.0,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 1.75,
+   "draw": 0.0,
+   "opp": 10.7,
+   "vp": 76.8,
+   "turn": 6.894
+  },
+  "b:V2mixf": {
+   "win": 95.5,
+   "own": 1.6,
+   "defcon": 1.6,
+   "cuban_missile_crisis": 0.0,
+   "held_scoring_card": 0.0,
+   "other": 2.65,
+   "draw": 0.25,
+   "opp": 10.85,
+   "vp": 75.5,
+   "turn": 7.0515
+  }
+ },
+ "groups": {
+  "a_Nearly_s0": {
+   "group": "a_Nearly_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 216,
+   "draws": 1,
+   "score_pct": 54.125,
+   "wilson_lo": 49.2255877552889,
+   "wilson_hi": 58.945932959763724,
+   "ussr_pct": 62.5,
+   "usa_pct": 45.75,
+   "self_end": 144,
+   "opp_self_end": 21,
+   "mean_turn": 6.4575,
+   "sec_per_game": 142.7875
+  },
+  "a_Nearly_s1": {
+   "group": "a_Nearly_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 238,
+   "draws": 3,
+   "score_pct": 59.875,
+   "wilson_lo": 54.9995571970422,
+   "wilson_hi": 64.5625681511141,
+   "ussr_pct": 64.25,
+   "usa_pct": 55.50000000000001,
+   "self_end": 136,
+   "opp_self_end": 33,
+   "mean_turn": 6.085,
+   "sec_per_game": 128.41
+  },
+  "a_Nearly_s2": {
+   "group": "a_Nearly_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 228,
+   "draws": 1,
+   "score_pct": 57.125,
+   "wilson_lo": 52.22987532245925,
+   "wilson_hi": 61.884569548995316,
+   "ussr_pct": 60.0,
+   "usa_pct": 54.25,
+   "self_end": 156,
+   "opp_self_end": 26,
+   "mean_turn": 6.325,
+   "sec_per_game": 135.877
+  },
+  "a_Nearly_s3": {
+   "group": "a_Nearly_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 239,
+   "draws": 2,
+   "score_pct": 60.0,
+   "wilson_lo": 55.125816524627325,
+   "wilson_hi": 64.68393066337906,
+   "ussr_pct": 60.0,
+   "usa_pct": 60.0,
+   "self_end": 137,
+   "opp_self_end": 28,
+   "mean_turn": 6.2275,
+   "sec_per_game": 133.48275
+  },
+  "a_Nearly_s4": {
+   "group": "a_Nearly_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 217,
+   "draws": 0,
+   "score_pct": 54.25,
+   "wilson_lo": 49.35041354076726,
+   "wilson_hi": 59.06872901413544,
+   "ussr_pct": 58.5,
+   "usa_pct": 50.0,
+   "self_end": 164,
+   "opp_self_end": 26,
+   "mean_turn": 6.0,
+   "sec_per_game": 122.2715
+  },
+  "a_Nplus_s0": {
+   "group": "a_Nplus_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 287,
+   "draws": 0,
+   "score_pct": 71.75,
+   "wilson_lo": 67.14715471495262,
+   "wilson_hi": 75.93904541896127,
+   "ussr_pct": 66.0,
+   "usa_pct": 77.5,
+   "self_end": 105,
+   "opp_self_end": 36,
+   "mean_turn": 6.06,
+   "sec_per_game": 11.97025
+  },
+  "a_Nplus_s1": {
+   "group": "a_Nplus_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 304,
+   "draws": 0,
+   "score_pct": 76.0,
+   "wilson_lo": 71.57987516945627,
+   "wilson_hi": 79.92546751936034,
+   "ussr_pct": 71.5,
+   "usa_pct": 80.5,
+   "self_end": 95,
+   "opp_self_end": 35,
+   "mean_turn": 6.09,
+   "sec_per_game": 12.150250000000002
+  },
+  "a_Nplus_s2": {
+   "group": "a_Nplus_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 282,
+   "draws": 0,
+   "score_pct": 70.5,
+   "wilson_lo": 65.85280681391184,
+   "wilson_hi": 74.75717492150123,
+   "ussr_pct": 72.0,
+   "usa_pct": 69.0,
+   "self_end": 112,
+   "opp_self_end": 28,
+   "mean_turn": 5.825,
+   "sec_per_game": 11.39075
+  },
+  "a_Nplus_s3": {
+   "group": "a_Nplus_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 296,
+   "draws": 0,
+   "score_pct": 74.0,
+   "wilson_lo": 69.4874880703965,
+   "wilson_hi": 78.05590518081883,
+   "ussr_pct": 74.5,
+   "usa_pct": 73.5,
+   "self_end": 95,
+   "opp_self_end": 34,
+   "mean_turn": 6.0125,
+   "sec_per_game": 12.00875
+  },
+  "a_Nplus_s4": {
+   "group": "a_Nplus_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 285,
+   "draws": 0,
+   "score_pct": 71.25,
+   "wilson_lo": 66.62892984695526,
+   "wilson_hi": 75.46678292755831,
+   "ussr_pct": 70.5,
+   "usa_pct": 72.0,
+   "self_end": 109,
+   "opp_self_end": 29,
+   "mean_turn": 5.9025,
+   "sec_per_game": 11.565500000000002
+  },
+  "a_Snosui_s0": {
+   "group": "a_Snosui_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 218,
+   "draws": 1,
+   "score_pct": 54.625,
+   "wilson_lo": 49.72507407313984,
+   "wilson_hi": 59.43693400131311,
+   "ussr_pct": 51.0,
+   "usa_pct": 58.25,
+   "self_end": 166,
+   "opp_self_end": 25,
+   "mean_turn": 5.905,
+   "sec_per_game": 118.04725000000002
+  },
+  "a_Snosui_s1": {
+   "group": "a_Snosui_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 253,
+   "draws": 2,
+   "score_pct": 63.5,
+   "wilson_lo": 58.67430199020135,
+   "wilson_hi": 68.06885671360729,
+   "ussr_pct": 56.00000000000001,
+   "usa_pct": 71.0,
+   "self_end": 133,
+   "opp_self_end": 24,
+   "mean_turn": 6.025,
+   "sec_per_game": 118.57575000000001
+  },
+  "a_Snosui_s2": {
+   "group": "a_Snosui_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 220,
+   "draws": 0,
+   "score_pct": 55.0,
+   "wilson_lo": 50.10000980193108,
+   "wilson_hi": 59.804863792072126,
+   "ussr_pct": 55.00000000000001,
+   "usa_pct": 55.00000000000001,
+   "self_end": 175,
+   "opp_self_end": 32,
+   "mean_turn": 5.485,
+   "sec_per_game": 90.39125
+  },
+  "a_Snosui_s3": {
+   "group": "a_Snosui_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 208,
+   "draws": 0,
+   "score_pct": 52.0,
+   "wilson_lo": 47.108202109892275,
+   "wilson_hi": 56.853747327709016,
+   "ussr_pct": 51.0,
+   "usa_pct": 53.0,
+   "self_end": 180,
+   "opp_self_end": 20,
+   "mean_turn": 5.6625,
+   "sec_per_game": 108.25049999999999
+  },
+  "a_Snosui_s4": {
+   "group": "a_Snosui_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 198,
+   "draws": 1,
+   "score_pct": 49.625,
+   "wilson_lo": 44.75206475285546,
+   "wilson_hi": 54.505069727594304,
+   "ussr_pct": 48.5,
+   "usa_pct": 50.74999999999999,
+   "self_end": 190,
+   "opp_self_end": 21,
+   "mean_turn": 5.62,
+   "sec_per_game": 100.91550000000001
+  },
+  "a_V2mix_s0": {
+   "group": "a_V2mix_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 303,
+   "draws": 0,
+   "score_pct": 75.75,
+   "wilson_lo": 71.31767240346103,
+   "wilson_hi": 79.69242660565541,
+   "ussr_pct": 74.5,
+   "usa_pct": 77.0,
+   "self_end": 95,
+   "opp_self_end": 28,
+   "mean_turn": 6.135,
+   "sec_per_game": 11.9875
+  },
+  "a_V2mix_s1": {
+   "group": "a_V2mix_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 278,
+   "draws": 0,
+   "score_pct": 69.5,
+   "wilson_lo": 64.82019278700493,
+   "wilson_hi": 73.80881422960752,
+   "ussr_pct": 68.0,
+   "usa_pct": 71.0,
+   "self_end": 117,
+   "opp_self_end": 29,
+   "mean_turn": 5.9825,
+   "sec_per_game": 11.31875
+  },
+  "a_V2mix_s2": {
+   "group": "a_V2mix_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 295,
+   "draws": 0,
+   "score_pct": 73.75,
+   "wilson_lo": 69.22675936059099,
+   "wilson_hi": 77.82139021092418,
+   "ussr_pct": 74.5,
+   "usa_pct": 73.0,
+   "self_end": 98,
+   "opp_self_end": 32,
+   "mean_turn": 6.2225,
+   "sec_per_game": 12.054
+  },
+  "a_V2mix_s3": {
+   "group": "a_V2mix_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 292,
+   "draws": 0,
+   "score_pct": 73.0,
+   "wilson_lo": 68.44562579830315,
+   "wilson_hi": 77.11679273411154,
+   "ussr_pct": 73.0,
+   "usa_pct": 73.0,
+   "self_end": 102,
+   "opp_self_end": 28,
+   "mean_turn": 5.8575,
+   "sec_per_game": 11.114250000000002
+  },
+  "a_V2mix_s4": {
+   "group": "a_V2mix_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 310,
+   "draws": 0,
+   "score_pct": 77.5,
+   "wilson_lo": 73.15721378719925,
+   "wilson_hi": 81.31959097981833,
+   "ussr_pct": 80.5,
+   "usa_pct": 74.5,
+   "self_end": 81,
+   "opp_self_end": 40,
+   "mean_turn": 6.24,
+   "sec_per_game": 12.1235
+  },
+  "a_V2mixf_s0": {
+   "group": "a_V2mixf_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 317,
+   "draws": 1,
+   "score_pct": 79.375,
+   "wilson_lo": 75.13939172147268,
+   "wilson_hi": 83.05174064329609,
+   "ussr_pct": 80.0,
+   "usa_pct": 78.75,
+   "self_end": 77,
+   "opp_self_end": 35,
+   "mean_turn": 6.3425,
+   "sec_per_game": 12.441749999999999
+  },
+  "a_V2mixf_s1": {
+   "group": "a_V2mixf_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 301,
+   "draws": 0,
+   "score_pct": 75.25,
+   "wilson_lo": 70.79383715578093,
+   "wilson_hi": 79.22577449393518,
+   "ussr_pct": 75.5,
+   "usa_pct": 75.0,
+   "self_end": 92,
+   "opp_self_end": 29,
+   "mean_turn": 6.475,
+   "sec_per_game": 12.803000000000003
+  },
+  "a_V2mixf_s2": {
+   "group": "a_V2mixf_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 296,
+   "draws": 0,
+   "score_pct": 74.0,
+   "wilson_lo": 69.4874880703965,
+   "wilson_hi": 78.05590518081883,
+   "ussr_pct": 72.5,
+   "usa_pct": 75.5,
+   "self_end": 98,
+   "opp_self_end": 38,
+   "mean_turn": 6.015,
+   "sec_per_game": 11.68375
+  },
+  "a_V2mixf_s3": {
+   "group": "a_V2mixf_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 306,
+   "draws": 1,
+   "score_pct": 76.625,
+   "wilson_lo": 72.23622990286512,
+   "wilson_hi": 80.50722198520188,
+   "ussr_pct": 77.0,
+   "usa_pct": 76.25,
+   "self_end": 86,
+   "opp_self_end": 48,
+   "mean_turn": 6.135,
+   "sec_per_game": 12.15925
+  },
+  "a_V2mixf_s4": {
+   "group": "a_V2mixf_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 310,
+   "draws": 0,
+   "score_pct": 77.5,
+   "wilson_lo": 73.15721378719925,
+   "wilson_hi": 81.31959097981833,
+   "ussr_pct": 81.5,
+   "usa_pct": 73.5,
+   "self_end": 85,
+   "opp_self_end": 23,
+   "mean_turn": 6.365,
+   "sec_per_game": 12.167749999999998
+  },
+  "b_Nearly_s0": {
+   "group": "b_Nearly_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 319,
+   "draws": 1,
+   "score_pct": 79.875,
+   "wilson_lo": 75.67007202801992,
+   "wilson_hi": 83.51154769614915,
+   "ussr_pct": 89.5,
+   "usa_pct": 70.25,
+   "self_end": 20,
+   "opp_self_end": 33,
+   "mean_turn": 7.675,
+   "sec_per_game": 21.101750000000003
+  },
+  "b_Nearly_s1": {
+   "group": "b_Nearly_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 338,
+   "draws": 1,
+   "score_pct": 84.625,
+   "wilson_lo": 80.76214581477693,
+   "wilson_hi": 87.82910382369516,
+   "ussr_pct": 89.5,
+   "usa_pct": 79.75,
+   "self_end": 17,
+   "opp_self_end": 30,
+   "mean_turn": 7.455,
+   "sec_per_game": 20.52925
+  },
+  "b_Nearly_s2": {
+   "group": "b_Nearly_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 328,
+   "draws": 2,
+   "score_pct": 82.25,
+   "wilson_lo": 78.20396924303856,
+   "wilson_hi": 85.68246543828204,
+   "ussr_pct": 86.5,
+   "usa_pct": 78.0,
+   "self_end": 23,
+   "opp_self_end": 30,
+   "mean_turn": 7.835,
+   "sec_per_game": 21.4235
+  },
+  "b_Nearly_s3": {
+   "group": "b_Nearly_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 324,
+   "draws": 5,
+   "score_pct": 81.625,
+   "wilson_lo": 77.53495091786947,
+   "wilson_hi": 85.11337456420073,
+   "ussr_pct": 85.0,
+   "usa_pct": 78.25,
+   "self_end": 25,
+   "opp_self_end": 47,
+   "mean_turn": 7.49,
+   "sec_per_game": 20.6265
+  },
+  "b_Nearly_s4": {
+   "group": "b_Nearly_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 348,
+   "draws": 4,
+   "score_pct": 87.5,
+   "wilson_lo": 83.89801748486138,
+   "wilson_hi": 90.38853447016257,
+   "ussr_pct": 92.25,
+   "usa_pct": 82.75,
+   "self_end": 9,
+   "opp_self_end": 37,
+   "mean_turn": 7.6475,
+   "sec_per_game": 20.987
+  },
+  "b_Nplus_s0": {
+   "group": "b_Nplus_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 383,
+   "draws": 0,
+   "score_pct": 95.75,
+   "wilson_lo": 93.29974034029175,
+   "wilson_hi": 97.32985304483749,
+   "ussr_pct": 96.0,
+   "usa_pct": 95.5,
+   "self_end": 7,
+   "opp_self_end": 41,
+   "mean_turn": 7.03,
+   "sec_per_game": 18.72875
+  },
+  "b_Nplus_s1": {
+   "group": "b_Nplus_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 390,
+   "draws": 0,
+   "score_pct": 97.5,
+   "wilson_lo": 95.45979351700657,
+   "wilson_hi": 98.63650562602375,
+   "ussr_pct": 96.5,
+   "usa_pct": 98.5,
+   "self_end": 7,
+   "opp_self_end": 44,
+   "mean_turn": 6.8975,
+   "sec_per_game": 18.48625
+  },
+  "b_Nplus_s2": {
+   "group": "b_Nplus_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 378,
+   "draws": 0,
+   "score_pct": 94.5,
+   "wilson_lo": 91.81319717303434,
+   "wilson_hi": 96.34017781359407,
+   "ussr_pct": 95.0,
+   "usa_pct": 94.0,
+   "self_end": 12,
+   "opp_self_end": 40,
+   "mean_turn": 6.795,
+   "sec_per_game": 18.06375
+  },
+  "b_Nplus_s3": {
+   "group": "b_Nplus_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 387,
+   "draws": 0,
+   "score_pct": 96.75,
+   "wilson_lo": 94.51953401262605,
+   "wilson_hi": 98.09103409130383,
+   "ussr_pct": 95.5,
+   "usa_pct": 98.0,
+   "self_end": 8,
+   "opp_self_end": 41,
+   "mean_turn": 6.8925,
+   "sec_per_game": 18.54075
+  },
+  "b_Nplus_s4": {
+   "group": "b_Nplus_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 387,
+   "draws": 0,
+   "score_pct": 96.75,
+   "wilson_lo": 94.51953401262605,
+   "wilson_hi": 98.09103409130383,
+   "ussr_pct": 97.5,
+   "usa_pct": 96.0,
+   "self_end": 6,
+   "opp_self_end": 48,
+   "mean_turn": 6.855,
+   "sec_per_game": 18.206000000000003
+  },
+  "b_Snosui_s0": {
+   "group": "b_Snosui_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 339,
+   "draws": 1,
+   "score_pct": 84.875,
+   "wilson_lo": 81.03300962805274,
+   "wilson_hi": 88.05348369011953,
+   "ussr_pct": 86.0,
+   "usa_pct": 83.75,
+   "self_end": 28,
+   "opp_self_end": 36,
+   "mean_turn": 7.325,
+   "sec_per_game": 19.715999999999998
+  },
+  "b_Snosui_s1": {
+   "group": "b_Snosui_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 355,
+   "draws": 2,
+   "score_pct": 89.0,
+   "wilson_lo": 85.5548386834189,
+   "wilson_hi": 91.70317534980603,
+   "ussr_pct": 88.5,
+   "usa_pct": 89.5,
+   "self_end": 27,
+   "opp_self_end": 34,
+   "mean_turn": 6.9525,
+   "sec_per_game": 18.693
+  },
+  "b_Snosui_s2": {
+   "group": "b_Snosui_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 355,
+   "draws": 0,
+   "score_pct": 88.75,
+   "wilson_lo": 85.27757236239128,
+   "wilson_hi": 91.48519799113346,
+   "ussr_pct": 88.5,
+   "usa_pct": 89.0,
+   "self_end": 34,
+   "opp_self_end": 51,
+   "mean_turn": 6.695,
+   "sec_per_game": 17.632250000000003
+  },
+  "b_Snosui_s3": {
+   "group": "b_Snosui_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 344,
+   "draws": 4,
+   "score_pct": 86.5,
+   "wilson_lo": 82.80182729276187,
+   "wilson_hi": 89.50374994346143,
+   "ussr_pct": 86.25,
+   "usa_pct": 86.75,
+   "self_end": 35,
+   "opp_self_end": 29,
+   "mean_turn": 7.2775,
+   "sec_per_game": 19.18
+  },
+  "b_Snosui_s4": {
+   "group": "b_Snosui_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 343,
+   "draws": 1,
+   "score_pct": 85.875,
+   "wilson_lo": 82.11977050337069,
+   "wilson_hi": 88.94769753360224,
+   "ussr_pct": 90.0,
+   "usa_pct": 81.75,
+   "self_end": 29,
+   "opp_self_end": 36,
+   "mean_turn": 7.2475,
+   "sec_per_game": 19.499250000000004
+  },
+  "b_V2mix_s0": {
+   "group": "b_V2mix_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 388,
+   "draws": 0,
+   "score_pct": 97.0,
+   "wilson_lo": 94.83009668703323,
+   "wilson_hi": 98.27571509659678,
+   "ussr_pct": 96.5,
+   "usa_pct": 97.5,
+   "self_end": 5,
+   "opp_self_end": 49,
+   "mean_turn": 7.08,
+   "sec_per_game": 18.7835
+  },
+  "b_V2mix_s1": {
+   "group": "b_V2mix_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 380,
+   "draws": 0,
+   "score_pct": 95.0,
+   "wilson_lo": 92.40357990869275,
+   "wilson_hi": 96.74028243733599,
+   "ussr_pct": 97.5,
+   "usa_pct": 92.5,
+   "self_end": 5,
+   "opp_self_end": 34,
+   "mean_turn": 7.0525,
+   "sec_per_game": 18.30925
+  },
+  "b_V2mix_s2": {
+   "group": "b_V2mix_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 386,
+   "draws": 2,
+   "score_pct": 96.75,
+   "wilson_lo": 94.51953401262605,
+   "wilson_hi": 98.09103409130383,
+   "ussr_pct": 97.75,
+   "usa_pct": 95.75,
+   "self_end": 2,
+   "opp_self_end": 35,
+   "mean_turn": 7.05,
+   "sec_per_game": 18.65075
+  },
+  "b_V2mix_s3": {
+   "group": "b_V2mix_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 384,
+   "draws": 1,
+   "score_pct": 96.125,
+   "wilson_lo": 93.75340002844693,
+   "wilson_hi": 97.61905887623253,
+   "ussr_pct": 98.0,
+   "usa_pct": 94.25,
+   "self_end": 7,
+   "opp_self_end": 45,
+   "mean_turn": 6.7,
+   "sec_per_game": 17.349
+  },
+  "b_V2mix_s4": {
+   "group": "b_V2mix_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 380,
+   "draws": 0,
+   "score_pct": 95.0,
+   "wilson_lo": 92.40357990869275,
+   "wilson_hi": 96.74028243733599,
+   "ussr_pct": 95.0,
+   "usa_pct": 95.0,
+   "self_end": 9,
+   "opp_self_end": 51,
+   "mean_turn": 7.0125,
+   "sec_per_game": 18.5865
+  },
+  "b_V2mixf_s0": {
+   "group": "b_V2mixf_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 379,
+   "draws": 2,
+   "score_pct": 95.0,
+   "wilson_lo": 92.40357990869275,
+   "wilson_hi": 96.74028243733599,
+   "ussr_pct": 95.75,
+   "usa_pct": 94.25,
+   "self_end": 8,
+   "opp_self_end": 42,
+   "mean_turn": 6.9475,
+   "sec_per_game": 18.432750000000002
+  },
+  "b_V2mixf_s1": {
+   "group": "b_V2mixf_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 382,
+   "draws": 0,
+   "score_pct": 95.5,
+   "wilson_lo": 92.99947204383811,
+   "wilson_hi": 97.13487766159096,
+   "ussr_pct": 96.5,
+   "usa_pct": 94.5,
+   "self_end": 8,
+   "opp_self_end": 43,
+   "mean_turn": 7.255,
+   "sec_per_game": 19.25425
+  },
+  "b_V2mixf_s2": {
+   "group": "b_V2mixf_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 382,
+   "draws": 0,
+   "score_pct": 95.5,
+   "wilson_lo": 92.99947204383811,
+   "wilson_hi": 97.13487766159096,
+   "ussr_pct": 97.0,
+   "usa_pct": 94.0,
+   "self_end": 6,
+   "opp_self_end": 50,
+   "mean_turn": 6.86,
+   "sec_per_game": 18.153000000000002
+  },
+  "b_V2mixf_s3": {
+   "group": "b_V2mixf_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 384,
+   "draws": 1,
+   "score_pct": 96.125,
+   "wilson_lo": 93.75340002844693,
+   "wilson_hi": 97.61905887623253,
+   "ussr_pct": 97.5,
+   "usa_pct": 94.75,
+   "self_end": 6,
+   "opp_self_end": 54,
+   "mean_turn": 6.995,
+   "sec_per_game": 18.7505
+  },
+  "b_V2mixf_s4": {
+   "group": "b_V2mixf_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 383,
+   "draws": 2,
+   "score_pct": 96.0,
+   "wilson_lo": 93.60172183709143,
+   "wilson_hi": 97.52311522773793,
+   "ussr_pct": 97.25,
+   "usa_pct": 94.75,
+   "self_end": 4,
+   "opp_self_end": 28,
+   "mean_turn": 7.2,
+   "sec_per_game": 18.81725
+  },
+  "h_N_s1": {
+   "group": "h_N_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 213,
+   "draws": 4,
+   "score_pct": 53.75,
+   "wilson_lo": 48.85129330720267,
+   "wilson_hi": 58.57736188829973,
+   "ussr_pct": 56.75,
+   "usa_pct": 50.74999999999999,
+   "self_end": 20,
+   "opp_self_end": 25,
+   "mean_turn": 8.0675,
+   "sec_per_game": 44.88975000000001
+  },
+  "h_N_s2": {
+   "group": "h_N_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 215,
+   "draws": 4,
+   "score_pct": 54.25,
+   "wilson_lo": 49.35041354076726,
+   "wilson_hi": 59.06872901413544,
+   "ussr_pct": 56.25,
+   "usa_pct": 52.25,
+   "self_end": 21,
+   "opp_self_end": 21,
+   "mean_turn": 8.1525,
+   "sec_per_game": 45.31575
+  },
+  "h_N_s3": {
+   "group": "h_N_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 214,
+   "draws": 3,
+   "score_pct": 53.875,
+   "wilson_lo": 48.976027656735674,
+   "wilson_hi": 58.700249378616796,
+   "ussr_pct": 55.25,
+   "usa_pct": 52.5,
+   "self_end": 15,
+   "opp_self_end": 16,
+   "mean_turn": 8.2275,
+   "sec_per_game": 46.14125
+  },
+  "h_N_s4": {
+   "group": "h_N_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 195,
+   "draws": 6,
+   "score_pct": 49.5,
+   "wilson_lo": 44.62835949870764,
+   "wilson_hi": 54.38115314189205,
+   "ussr_pct": 56.75,
+   "usa_pct": 42.25,
+   "self_end": 16,
+   "opp_self_end": 20,
+   "mean_turn": 7.7625,
+   "sec_per_game": 42.71525
+  },
+  "h_Nmatch_s0": {
+   "group": "h_Nmatch_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 159,
+   "draws": 5,
+   "score_pct": 40.375,
+   "wilson_lo": 35.68025290629754,
+   "wilson_hi": 45.25286542524631,
+   "ussr_pct": 47.5,
+   "usa_pct": 33.25,
+   "self_end": 25,
+   "opp_self_end": 28,
+   "mean_turn": 7.825,
+   "sec_per_game": 43.77974999999999
+  },
+  "h_Nmatch_s1": {
+   "group": "h_Nmatch_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 177,
+   "draws": 1,
+   "score_pct": 44.375,
+   "wilson_lo": 39.58253307971831,
+   "wilson_hi": 49.274484127028096,
+   "ussr_pct": 47.75,
+   "usa_pct": 41.0,
+   "self_end": 18,
+   "opp_self_end": 18,
+   "mean_turn": 7.865,
+   "sec_per_game": 43.218500000000006
+  },
+  "h_Nmatch_s2": {
+   "group": "h_Nmatch_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 167,
+   "draws": 3,
+   "score_pct": 42.125,
+   "wilson_lo": 37.38355647630184,
+   "wilson_hi": 47.016267613143135,
+   "ussr_pct": 45.75,
+   "usa_pct": 38.5,
+   "self_end": 24,
+   "opp_self_end": 11,
+   "mean_turn": 7.935,
+   "sec_per_game": 44.416000000000004
+  },
+  "h_Nmatch_s3": {
+   "group": "h_Nmatch_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 189,
+   "draws": 1,
+   "score_pct": 47.375,
+   "wilson_lo": 42.529993577417734,
+   "wilson_hi": 52.26994778573059,
+   "ussr_pct": 55.00000000000001,
+   "usa_pct": 39.75,
+   "self_end": 29,
+   "opp_self_end": 32,
+   "mean_turn": 7.76,
+   "sec_per_game": 42.74
+  },
+  "h_Nmatch_s4": {
+   "group": "h_Nmatch_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 188,
+   "draws": 3,
+   "score_pct": 47.375,
+   "wilson_lo": 42.529993577417734,
+   "wilson_hi": 52.26994778573059,
+   "ussr_pct": 46.0,
+   "usa_pct": 48.75,
+   "self_end": 27,
+   "opp_self_end": 15,
+   "mean_turn": 7.86,
+   "sec_per_game": 43.573
+  },
+  "h_Nplus_s0": {
+   "group": "h_Nplus_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 217,
+   "draws": 6,
+   "score_pct": 55.0,
+   "wilson_lo": 50.10000980193108,
+   "wilson_hi": 59.804863792072126,
+   "ussr_pct": 56.00000000000001,
+   "usa_pct": 54.0,
+   "self_end": 22,
+   "opp_self_end": 16,
+   "mean_turn": 8.045,
+   "sec_per_game": 203.88449999999997
+  },
+  "h_Nplus_s1": {
+   "group": "h_Nplus_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 235,
+   "draws": 2,
+   "score_pct": 59.0,
+   "wilson_lo": 54.11663599855962,
+   "wilson_hi": 63.71213647064611,
+   "ussr_pct": 55.25,
+   "usa_pct": 62.74999999999999,
+   "self_end": 23,
+   "opp_self_end": 21,
+   "mean_turn": 7.97,
+   "sec_per_game": 219.50525
+  },
+  "h_Nplus_s2": {
+   "group": "h_Nplus_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 218,
+   "draws": 4,
+   "score_pct": 55.0,
+   "wilson_lo": 50.10000980193108,
+   "wilson_hi": 59.804863792072126,
+   "ussr_pct": 55.50000000000001,
+   "usa_pct": 54.50000000000001,
+   "self_end": 15,
+   "opp_self_end": 11,
+   "mean_turn": 8.1,
+   "sec_per_game": 215.47025000000002
+  },
+  "h_Nplus_s3": {
+   "group": "h_Nplus_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 221,
+   "draws": 8,
+   "score_pct": 56.25,
+   "wilson_lo": 51.351791119805135,
+   "wilson_hi": 61.029300872698855,
+   "ussr_pct": 60.25,
+   "usa_pct": 52.25,
+   "self_end": 18,
+   "opp_self_end": 29,
+   "mean_turn": 8.07,
+   "sec_per_game": 226.55849999999998
+  },
+  "h_Nplus_s4": {
+   "group": "h_Nplus_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 224,
+   "draws": 2,
+   "score_pct": 56.25,
+   "wilson_lo": 51.351791119805135,
+   "wilson_hi": 61.029300872698855,
+   "ussr_pct": 54.0,
+   "usa_pct": 58.5,
+   "self_end": 19,
+   "opp_self_end": 18,
+   "mean_turn": 8.3375,
+   "sec_per_game": 223.61175000000003
+  },
+  "h_V2mix_s0": {
+   "group": "h_V2mix_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 217,
+   "draws": 4,
+   "score_pct": 54.75,
+   "wilson_lo": 49.85002204356925,
+   "wilson_hi": 59.55960787073378,
+   "ussr_pct": 57.99999999999999,
+   "usa_pct": 51.5,
+   "self_end": 13,
+   "opp_self_end": 23,
+   "mean_turn": 8.1575,
+   "sec_per_game": 203.03275000000002
+  },
+  "h_V2mix_s1": {
+   "group": "h_V2mix_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 216,
+   "draws": 5,
+   "score_pct": 54.625,
+   "wilson_lo": 49.72507407313984,
+   "wilson_hi": 59.43693400131311,
+   "ussr_pct": 52.75,
+   "usa_pct": 56.49999999999999,
+   "self_end": 12,
+   "opp_self_end": 25,
+   "mean_turn": 8.16,
+   "sec_per_game": 219.812
+  },
+  "h_V2mix_s2": {
+   "group": "h_V2mix_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 205,
+   "draws": 7,
+   "score_pct": 52.125,
+   "wilson_lo": 47.23251156988519,
+   "wilson_hi": 56.97705970756617,
+   "ussr_pct": 52.25,
+   "usa_pct": 52.0,
+   "self_end": 11,
+   "opp_self_end": 20,
+   "mean_turn": 8.31,
+   "sec_per_game": 203.97299999999998
+  },
+  "h_V2mix_s3": {
+   "group": "h_V2mix_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 212,
+   "draws": 3,
+   "score_pct": 53.375,
+   "wilson_lo": 48.47727285113827,
+   "wilson_hi": 58.208516824813884,
+   "ussr_pct": 53.75,
+   "usa_pct": 53.0,
+   "self_end": 15,
+   "opp_self_end": 18,
+   "mean_turn": 8.2775,
+   "sec_per_game": 213.65974999999997
+  },
+  "h_V2mix_s4": {
+   "group": "h_V2mix_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 199,
+   "draws": 6,
+   "score_pct": 50.5,
+   "wilson_lo": 45.61884685810796,
+   "wilson_hi": 55.37164050129236,
+   "ussr_pct": 53.25,
+   "usa_pct": 47.75,
+   "self_end": 16,
+   "opp_self_end": 26,
+   "mean_turn": 8.3575,
+   "sec_per_game": 201.019
+  },
+  "h_V2mixf_s0": {
+   "group": "h_V2mixf_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 213,
+   "draws": 2,
+   "score_pct": 53.5,
+   "wilson_lo": 48.60191592087707,
+   "wilson_hi": 58.33149559492517,
+   "ussr_pct": 57.25,
+   "usa_pct": 49.75,
+   "self_end": 10,
+   "opp_self_end": 23,
+   "mean_turn": 8.0125,
+   "sec_per_game": 44.02049999999999
+  },
+  "h_V2mixf_s1": {
+   "group": "h_V2mixf_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 187,
+   "draws": 4,
+   "score_pct": 47.25,
+   "wilson_lo": 42.40683265333157,
+   "wilson_hi": 52.14548686996666,
+   "ussr_pct": 50.74999999999999,
+   "usa_pct": 43.75,
+   "self_end": 14,
+   "opp_self_end": 23,
+   "mean_turn": 8.2425,
+   "sec_per_game": 45.75525
+  },
+  "h_V2mixf_s2": {
+   "group": "h_V2mixf_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 205,
+   "draws": 3,
+   "score_pct": 51.625,
+   "wilson_lo": 46.73545526163811,
+   "wilson_hi": 56.48362865641293,
+   "ussr_pct": 56.99999999999999,
+   "usa_pct": 46.25,
+   "self_end": 12,
+   "opp_self_end": 30,
+   "mean_turn": 7.9775,
+   "sec_per_game": 44.3875
+  },
+  "h_V2mixf_s3": {
+   "group": "h_V2mixf_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 204,
+   "draws": 3,
+   "score_pct": 51.375,
+   "wilson_lo": 46.48710855908922,
+   "wilson_hi": 56.236731679261666,
+   "ussr_pct": 56.00000000000001,
+   "usa_pct": 46.75,
+   "self_end": 16,
+   "opp_self_end": 26,
+   "mean_turn": 8.1325,
+   "sec_per_game": 45.40175
+  },
+  "h_V2mixf_s4": {
+   "group": "h_V2mixf_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 177,
+   "draws": 2,
+   "score_pct": 44.5,
+   "wilson_lo": 39.70499227484684,
+   "wilson_hi": 49.39964677174965,
+   "ussr_pct": 44.25,
+   "usa_pct": 44.75,
+   "self_end": 7,
+   "opp_self_end": 24,
+   "mean_turn": 8.1575,
+   "sec_per_game": 44.196999999999996
+  },
+  "h_V2only_s0": {
+   "group": "h_V2only_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 173,
+   "draws": 4,
+   "score_pct": 43.75,
+   "wilson_lo": 38.97069912730114,
+   "wilson_hi": 48.64820888019487,
+   "ussr_pct": 37.25,
+   "usa_pct": 50.24999999999999,
+   "self_end": 11,
+   "opp_self_end": 30,
+   "mean_turn": 8.09,
+   "sec_per_game": 43.269749999999995
+  },
+  "h_V2only_s1": {
+   "group": "h_V2only_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 139,
+   "draws": 5,
+   "score_pct": 35.375,
+   "wilson_lo": 30.848686495303856,
+   "wilson_hi": 40.1795582422368,
+   "ussr_pct": 33.75,
+   "usa_pct": 37.0,
+   "self_end": 14,
+   "opp_self_end": 19,
+   "mean_turn": 7.955,
+   "sec_per_game": 42.5295
+  },
+  "h_V2only_s2": {
+   "group": "h_V2only_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 151,
+   "draws": 4,
+   "score_pct": 38.25,
+   "wilson_lo": 33.62038597931757,
+   "wilson_hi": 43.10316107477493,
+   "ussr_pct": 37.75,
+   "usa_pct": 38.75,
+   "self_end": 7,
+   "opp_self_end": 26,
+   "mean_turn": 8.145,
+   "sec_per_game": 43.724
+  },
+  "h_V2only_s3": {
+   "group": "h_V2only_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 119,
+   "draws": 2,
+   "score_pct": 30.0,
+   "wilson_lo": 25.716692552893388,
+   "wilson_hi": 34.663813071093834,
+   "ussr_pct": 27.500000000000004,
+   "usa_pct": 32.5,
+   "self_end": 7,
+   "opp_self_end": 21,
+   "mean_turn": 7.695,
+   "sec_per_game": 41.161
+  },
+  "h_V2only_s4": {
+   "group": "h_V2only_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 146,
+   "draws": 3,
+   "score_pct": 36.875,
+   "wilson_lo": 32.29257299404859,
+   "wilson_hi": 41.70713382169303,
+   "ussr_pct": 38.0,
+   "usa_pct": 35.75,
+   "self_end": 11,
+   "opp_self_end": 18,
+   "mean_turn": 7.805,
+   "sec_per_game": 41.641000000000005
+  },
+  "r1:a_N_s0": {
+   "group": "r1:a_N_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 274,
+   "draws": 0,
+   "score_pct": 68.5,
+   "wilson_lo": 63.790047625657564,
+   "wilson_hi": 72.85798467215427,
+   "ussr_pct": 67.0,
+   "usa_pct": 70.0,
+   "self_end": 120,
+   "opp_self_end": 32,
+   "mean_turn": 5.9275,
+   "sec_per_game": 210.4695
+  },
+  "r1:a_N_s1": {
+   "group": "r1:a_N_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 268,
+   "draws": 0,
+   "score_pct": 67.0,
+   "wilson_lo": 62.249320077076966,
+   "wilson_hi": 71.4272501425339,
+   "ussr_pct": 70.5,
+   "usa_pct": 63.5,
+   "self_end": 126,
+   "opp_self_end": 28,
+   "mean_turn": 5.995,
+   "sec_per_game": 219.628
+  },
+  "r1:a_N_s2": {
+   "group": "r1:a_N_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 269,
+   "draws": 0,
+   "score_pct": 67.25,
+   "wilson_lo": 62.50574069613036,
+   "wilson_hi": 71.66607320318064,
+   "ussr_pct": 62.5,
+   "usa_pct": 72.0,
+   "self_end": 127,
+   "opp_self_end": 32,
+   "mean_turn": 5.8375,
+   "sec_per_game": 205.09599999999998
+  },
+  "r1:a_N_s3": {
+   "group": "r1:a_N_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 292,
+   "draws": 0,
+   "score_pct": 73.0,
+   "wilson_lo": 68.44562579830315,
+   "wilson_hi": 77.11679273411154,
+   "ussr_pct": 71.5,
+   "usa_pct": 74.5,
+   "self_end": 102,
+   "opp_self_end": 38,
+   "mean_turn": 6.01,
+   "sec_per_game": 219.63725
+  },
+  "r1:a_N_s4": {
+   "group": "r1:a_N_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 272,
+   "draws": 0,
+   "score_pct": 68.0,
+   "wilson_lo": 63.27588055173099,
+   "wilson_hi": 72.38166438668053,
+   "ussr_pct": 70.0,
+   "usa_pct": 66.0,
+   "self_end": 121,
+   "opp_self_end": 41,
+   "mean_turn": 5.77,
+   "sec_per_game": 199.22775000000001
+  },
+  "r1:a_S_s0": {
+   "group": "r1:a_S_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 241,
+   "draws": 1,
+   "score_pct": 60.375,
+   "wilson_lo": 55.50478716640663,
+   "wilson_hi": 65.04782554115,
+   "ussr_pct": 53.5,
+   "usa_pct": 67.25,
+   "self_end": 150,
+   "opp_self_end": 26,
+   "mean_turn": 5.76,
+   "sec_per_game": 193.3005
+  },
+  "r1:a_S_s1": {
+   "group": "r1:a_S_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 191,
+   "draws": 1,
+   "score_pct": 47.875,
+   "wilson_lo": 43.02294029243383,
+   "wilson_hi": 52.76748843011482,
+   "ussr_pct": 40.5,
+   "usa_pct": 55.25,
+   "self_end": 188,
+   "opp_self_end": 10,
+   "mean_turn": 6.075,
+   "sec_per_game": 234.24125
+  },
+  "r1:a_S_s2": {
+   "group": "r1:a_S_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 220,
+   "draws": 0,
+   "score_pct": 55.0,
+   "wilson_lo": 50.10000980193108,
+   "wilson_hi": 59.804863792072126,
+   "ussr_pct": 52.5,
+   "usa_pct": 57.49999999999999,
+   "self_end": 162,
+   "opp_self_end": 14,
+   "mean_turn": 6.12,
+   "sec_per_game": 225.66699999999997
+  },
+  "r1:a_S_s3": {
+   "group": "r1:a_S_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 208,
+   "draws": 0,
+   "score_pct": 52.0,
+   "wilson_lo": 47.108202109892275,
+   "wilson_hi": 56.853747327709016,
+   "ussr_pct": 48.5,
+   "usa_pct": 55.50000000000001,
+   "self_end": 169,
+   "opp_self_end": 10,
+   "mean_turn": 6.0725,
+   "sec_per_game": 234.43675
+  },
+  "r1:a_S_s4": {
+   "group": "r1:a_S_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 204,
+   "draws": 0,
+   "score_pct": 51.0,
+   "wilson_lo": 46.11481516482723,
+   "wilson_hi": 55.866159553973404,
+   "ussr_pct": 44.0,
+   "usa_pct": 57.99999999999999,
+   "self_end": 186,
+   "opp_self_end": 12,
+   "mean_turn": 5.6525,
+   "sec_per_game": 174.813
+  },
+  "r1:b_N_s0": {
+   "group": "r1:b_N_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 380,
+   "draws": 2,
+   "score_pct": 95.25,
+   "wilson_lo": 92.70078923649578,
+   "wilson_hi": 96.93831678923314,
+   "ussr_pct": 93.75,
+   "usa_pct": 96.75,
+   "self_end": 9,
+   "opp_self_end": 43,
+   "mean_turn": 7.045,
+   "sec_per_game": 320.18125
+  },
+  "r1:b_N_s1": {
+   "group": "r1:b_N_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 383,
+   "draws": 0,
+   "score_pct": 95.75,
+   "wilson_lo": 93.29974034029175,
+   "wilson_hi": 97.32985304483749,
+   "ussr_pct": 94.5,
+   "usa_pct": 97.0,
+   "self_end": 11,
+   "opp_self_end": 35,
+   "mean_turn": 7.1875,
+   "sec_per_game": 339.40925000000004
+  },
+  "r1:b_N_s2": {
+   "group": "r1:b_N_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 373,
+   "draws": 0,
+   "score_pct": 93.25,
+   "wilson_lo": 90.35727207806045,
+   "wilson_hi": 95.31988451006718,
+   "ussr_pct": 92.5,
+   "usa_pct": 94.0,
+   "self_end": 16,
+   "opp_self_end": 43,
+   "mean_turn": 6.72,
+   "sec_per_game": 293.73375
+  },
+  "r1:b_N_s3": {
+   "group": "r1:b_N_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 384,
+   "draws": 1,
+   "score_pct": 96.125,
+   "wilson_lo": 93.75340002844693,
+   "wilson_hi": 97.61905887623253,
+   "ussr_pct": 95.5,
+   "usa_pct": 96.75,
+   "self_end": 9,
+   "opp_self_end": 41,
+   "mean_turn": 6.85,
+   "sec_per_game": 306.80800000000005
+  },
+  "r1:b_N_s4": {
+   "group": "r1:b_N_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 377,
+   "draws": 0,
+   "score_pct": 94.25,
+   "wilson_lo": 91.51985747985071,
+   "wilson_hi": 96.13827382707755,
+   "ussr_pct": 94.0,
+   "usa_pct": 94.5,
+   "self_end": 10,
+   "opp_self_end": 57,
+   "mean_turn": 6.8575,
+   "sec_per_game": 307.17924999999997
+  },
+  "r1:b_S_s0": {
+   "group": "r1:b_S_s0",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 362,
+   "draws": 0,
+   "score_pct": 90.5,
+   "wilson_lo": 87.22909782843385,
+   "wilson_hi": 93.00037828299203,
+   "ussr_pct": 92.0,
+   "usa_pct": 89.0,
+   "self_end": 16,
+   "opp_self_end": 28,
+   "mean_turn": 7.33,
+   "sec_per_game": 316.906
+  },
+  "r1:b_S_s1": {
+   "group": "r1:b_S_s1",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 327,
+   "draws": 4,
+   "score_pct": 82.25,
+   "wilson_lo": 78.20396924303856,
+   "wilson_hi": 85.68246543828204,
+   "ussr_pct": 88.0,
+   "usa_pct": 76.5,
+   "self_end": 26,
+   "opp_self_end": 16,
+   "mean_turn": 7.51,
+   "sec_per_game": 363.8345
+  },
+  "r1:b_S_s2": {
+   "group": "r1:b_S_s2",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 338,
+   "draws": 4,
+   "score_pct": 85.0,
+   "wilson_lo": 81.16856255682137,
+   "wilson_hi": 88.16555260120097,
+   "ussr_pct": 86.5,
+   "usa_pct": 83.5,
+   "self_end": 15,
+   "opp_self_end": 25,
+   "mean_turn": 7.87,
+   "sec_per_game": 387.057
+  },
+  "r1:b_S_s3": {
+   "group": "r1:b_S_s3",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 329,
+   "draws": 2,
+   "score_pct": 82.5,
+   "wilson_lo": 78.47204162241496,
+   "wilson_hi": 85.9096367386058,
+   "ussr_pct": 88.0,
+   "usa_pct": 77.0,
+   "self_end": 25,
+   "opp_self_end": 25,
+   "mean_turn": 7.5925,
+   "sec_per_game": 368.58349999999996
+  },
+  "r1:b_S_s4": {
+   "group": "r1:b_S_s4",
+   "n": 400,
+   "errors": 0,
+   "aborted": 0,
+   "wins": 342,
+   "draws": 3,
+   "score_pct": 85.875,
+   "wilson_lo": 82.11977050337069,
+   "wilson_hi": 88.94769753360224,
+   "ussr_pct": 88.25,
+   "usa_pct": 83.5,
+   "self_end": 17,
+   "opp_self_end": 29,
+   "mean_turn": 7.48,
+   "sec_per_game": 349.83525000000003
+  }
+ }
+}

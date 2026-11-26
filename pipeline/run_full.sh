@@ -2,7 +2,7 @@
 # APPML v2 full pipeline on the rules-fixed engine: the planned full-scale blocks (launch one block at a time).
 # Round 1 itself was run with posS / posN below, run_round1_train.sh (training) and agent/run_games_r1.py with
 # plans from agent/mkplan.py (games); see the top-level README.
-# Engine = TS_ENV_DIR (ts-env dd93090, default ../third_party/ts-env); SafeGreedy v2 = APPML_SG_DIR (default
+# Engine = TS_ENV_DIR (ts-env dd93090 or a descendant, pinned 544e59a; default ../third_party/ts-env); SafeGreedy v2 = APPML_SG_DIR (default
 # ./safe_greedy). Every entry script asserts twilight.__file__ is under TS_ENV_DIR and writes the engine HEAD into
 # its run.json / <out>.run.json.
 # Environment: PY (python with numpy + torch, default `python`), APPML_DATA (default ../runs/data),
@@ -19,7 +19,7 @@ CK=${APPML_CKPT_OUT:-$H/../runs/checkpoints}
 mkdir -p "$D" "$CK"
 W=${WORKERS:-12}
 NPOOL=${NPOOL:-Nm}       # pool N = Nm (eps moves and safe_random restricted by SafeGreedy's safety); N = unrestricted
-SG=safe_greedy_static    # completer / scorer / mask opponent / evaluation opponent (coordinator 2026-11-25)
+SG=safe_greedy_static    # completer / scorer / mask opponent / evaluation opponent
 AG="--rules safe --prune 10 --k 4 --completer $SG --scorer $SG --mask-opponent $SG"
 cd $H
 

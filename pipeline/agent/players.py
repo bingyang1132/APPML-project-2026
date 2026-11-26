@@ -39,7 +39,7 @@ from twilight.decisions import DecisionType
 from twilight.observe import observe
 
 
-SG_NAME = 'safe_greedy_static'  # coordinator 2026-11-25: the static SafeGreedy everywhere (speed); punish on
+SG_NAME = 'safe_greedy_static'  # 2026-11-25: the static SafeGreedy everywhere (speed); punish on
 
 
 def _sg_class():
@@ -147,4 +147,5 @@ POOLS = {
 #: seat-policy index stored in meta columns 5 / 6 (S keeps gen_positions.py's POL_INDEX 0-4)
 POL_INDEX = {'greedy': 0, 'eps10': 1, 'eps30': 2, 'safe_random': 3, 'value_greedy': 4,
              'safe_greedy': 5, 'sg_eps10': 6, 'sg_eps30': 7, 'sg_eps10_m': 8, 'sg_eps30_m': 9, 'safe_random_m': 10,
-             'safe_greedy_static': 11, 'random': 12, 'safe_greedy_nopunish': 13, 'safe_greedy_static_nopunish': 14}
+             'safe_greedy_static': 11, 'random': 12, 'safe_greedy_nopunish': 13, 'safe_greedy_static_nopunish': 14,
+             'v_eps10_m': 15, 'v_eps30_m': 16}  # 15/16: round-2 self-play (datagen/gen_positions2.py --pool selfplay)

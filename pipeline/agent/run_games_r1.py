@@ -123,6 +123,9 @@ def main():
     ap.add_argument('--out-dir', required=True)
     ap.add_argument('--workers', type=int, default=12)
     ap.add_argument('--resume', action='store_true')
+    ap.add_argument('--interleave', action='store_true',
+                    help='queue seed-major across groups (seed i of every group before seed i+1), so a run stopped '
+                         'early leaves every group with the same seeds (round 2)')
     ap.add_argument('--max-steps', type=int, default=3000)
     ap.add_argument('--max-seconds', type=float, default=3600)
     ap.add_argument('--prune', type=int, default=10)
@@ -160,6 +163,8 @@ def main():
         logs[g['name']] = open(out / f"{g['name']}.log.jsonl", 'a' if args.resume else 'w')
         jobs += [(gi, g['seed'] + i, s) for i in range(g['games']) for s in ('USSR', 'USA')
                  if (g['seed'] + i, s) not in done]
+    if args.interleave:
+        jobs.sort(key=lambda j: (j[1] - plan[j[0]]['seed'], j[0], j[2]))
     print(f'{len(jobs)} games to play in {len(plan)} groups, {args.workers} workers', flush=True)
     err = open(out / 'errors.jsonl', 'a')
     left = {g['name']: sum(1 for j in jobs if j[0] == gi) for gi, g in enumerate(plan)}

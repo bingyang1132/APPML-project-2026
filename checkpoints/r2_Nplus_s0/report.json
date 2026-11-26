@@ -1,0 +1,1367 @@
+{
+ "files": [
+  "positions/Nm/pos_5000000.npz",
+  "positions/Nm/pos_5000500.npz",
+  "positions/Nm/pos_5001000.npz",
+  "positions/Nm/pos_5001500.npz",
+  "positions/Nm/pos_5002000.npz",
+  "positions/Nm/pos_5002500.npz",
+  "positions/Nm/pos_5003000.npz",
+  "positions/Nm/pos_5003500.npz",
+  "positions/Nm/pos_5004000.npz",
+  "positions/Nm/pos_5004500.npz",
+  "positions/Nm/pos_5005000.npz",
+  "positions/Nm/pos_5005500.npz",
+  "positions/Nm/pos_5006000.npz",
+  "positions/Nm/pos_5006500.npz",
+  "positions/Nm/pos_5007000.npz",
+  "positions/Nm/pos_5007500.npz",
+  "positions/Nm/pos_5008000.npz",
+  "positions/Nm/pos_5008500.npz",
+  "positions/Nm/pos_5009000.npz",
+  "positions/Nm/pos_5009500.npz",
+  "positions/Nm/pos_5010000.npz",
+  "positions/Nm/pos_5010500.npz",
+  "positions/Nm/pos_5011000.npz",
+  "positions/Nm/pos_5011500.npz",
+  "positions/Nm/pos_5012000.npz",
+  "positions/Nm/pos_5012500.npz",
+  "positions/Nm/pos_5013000.npz",
+  "positions/Nm/pos_5013500.npz",
+  "positions/Nm/pos_5014000.npz",
+  "positions/Nm/pos_5014500.npz",
+  "positions/Nm/pos_5015000.npz",
+  "positions/Nm/pos_5015500.npz",
+  "positions/Nm/pos_5016000.npz",
+  "positions/Nm/pos_5016500.npz",
+  "positions/Nm/pos_5017000.npz",
+  "positions/Nm/pos_5017500.npz",
+  "positions/Nm/pos_5018000.npz",
+  "positions/Nm/pos_5018500.npz",
+  "positions/Nm/pos_5019000.npz",
+  "positions/Nm/pos_5019500.npz",
+  "positions/Nm/pos_5020000.npz",
+  "positions/Nm/pos_5020500.npz",
+  "positions/Nm/pos_5021000.npz",
+  "positions/Nm/pos_5021500.npz",
+  "positions/Nm/pos_5022000.npz",
+  "positions/Nm/pos_5022500.npz",
+  "positions/Nm/pos_5023000.npz",
+  "positions/Nm/pos_5023500.npz",
+  "positions/Nm/pos_5024000.npz",
+  "positions/Nm/pos_5024500.npz",
+  "positions/Nm/pos_5025000.npz",
+  "positions/Nm/pos_5025500.npz",
+  "positions/Nm/pos_5026000.npz",
+  "positions/Nm/pos_5026500.npz",
+  "positions/Nm/pos_5027000.npz",
+  "positions/Nm/pos_5027500.npz",
+  "positions/Nm/pos_5028000.npz",
+  "positions/Nm/pos_5028500.npz",
+  "positions/Nm/pos_5029000.npz",
+  "positions/Nm/pos_5029500.npz",
+  "positions/Nm/pos_5030000.npz",
+  "positions/Nm/pos_5030500.npz",
+  "positions/Nm/pos_5031000.npz",
+  "positions/Nm/pos_5031500.npz",
+  "positions/Nm/pos_5032000.npz",
+  "positions/Nm/pos_5032500.npz",
+  "positions/Nm/pos_5033000.npz",
+  "positions/Nm/pos_5033500.npz",
+  "positions/Nm/pos_5034000.npz",
+  "positions/Nm/pos_5034500.npz",
+  "positions/Nm/pos_5035000.npz",
+  "positions/Nm/pos_5035500.npz",
+  "positions/Nm/pos_5036000.npz",
+  "positions/Nm/pos_5036500.npz",
+  "positions/Nm/pos_5037000.npz",
+  "positions/Nm/pos_5037500.npz",
+  "positions/Nm/pos_5038000.npz",
+  "positions/Nm/pos_5038500.npz",
+  "positions/Nm/pos_5039000.npz",
+  "positions/Nm/pos_5039500.npz",
+  "positions/Nm/pos_5040000.npz",
+  "positions/Nm/pos_5040500.npz",
+  "positions/Nm/pos_5041000.npz",
+  "positions/Nm/pos_5041500.npz",
+  "positions/Nm/pos_5042000.npz",
+  "positions/Nm/pos_5042500.npz",
+  "positions/Nm/pos_5043000.npz",
+  "positions/Nm/pos_5043500.npz",
+  "positions/Nm/pos_5044000.npz",
+  "positions/Nm/pos_5044500.npz",
+  "positions/Nm/pos_5045000.npz",
+  "positions/Nm/pos_5045500.npz",
+  "positions/Nm/pos_5046000.npz",
+  "positions/Nm/pos_5046500.npz",
+  "positions/Nm/pos_5047000.npz",
+  "positions/Nm/pos_5047500.npz",
+  "positions/Nm/pos_5048000.npz",
+  "positions/Nm/pos_5048500.npz",
+  "positions/Nm/pos_5049000.npz",
+  "positions/Nm/pos_5049500.npz",
+  "positions/Nm/pos_5050000.npz",
+  "positions/Nm/pos_5050500.npz",
+  "positions/Nm/pos_5051000.npz",
+  "positions/Nm/pos_5051500.npz",
+  "positions/Nm/pos_5052000.npz",
+  "positions/Nm/pos_5052500.npz",
+  "positions/Nm/pos_5053000.npz",
+  "positions/Nm/pos_5053500.npz",
+  "positions/Nm/pos_5054000.npz",
+  "positions/Nm/pos_5054500.npz",
+  "positions/Nm/pos_5055000.npz",
+  "positions/Nm/pos_5055500.npz",
+  "positions/Nm/pos_5056000.npz",
+  "positions/Nm/pos_5056500.npz",
+  "positions/Nm/pos_5057000.npz",
+  "positions/Nm/pos_5057500.npz",
+  "positions/Nm/pos_5058000.npz",
+  "positions/Nm/pos_5058500.npz",
+  "positions/Nm/pos_5059000.npz",
+  "positions/Nm/pos_5059500.npz",
+  "positions/Nm/pos_5060000.npz",
+  "positions/Nm/pos_5060500.npz",
+  "positions/Nm/pos_5061000.npz",
+  "positions/Nm/pos_5061500.npz",
+  "positions/Nm/pos_5062000.npz",
+  "positions/Nm/pos_5062500.npz",
+  "positions/Nm/pos_5063000.npz",
+  "positions/Nm/pos_5063500.npz",
+  "positions/Nm/pos_5064000.npz",
+  "positions/Nm/pos_5064500.npz",
+  "positions/Nm/pos_5065000.npz",
+  "positions/Nm/pos_5065500.npz",
+  "positions/Nm/pos_5066000.npz",
+  "positions/Nm/pos_5066500.npz",
+  "positions/Nm/pos_5067000.npz",
+  "positions/Nm/pos_5067500.npz",
+  "positions/Nm/pos_5068000.npz",
+  "positions/Nm/pos_5068500.npz",
+  "positions/Nm/pos_5069000.npz",
+  "positions/Nm/pos_5069500.npz",
+  "positions/Nm/pos_5070000.npz",
+  "positions/Nm/pos_5070500.npz",
+  "positions/Nm/pos_5071000.npz",
+  "positions/Nm/pos_5071500.npz",
+  "positions/Nm/pos_5072000.npz",
+  "positions/Nm/pos_5072500.npz",
+  "positions/Nm/pos_5073000.npz",
+  "positions/Nm/pos_5073500.npz",
+  "positions/Nm/pos_5074000.npz",
+  "positions/Nm/pos_5074500.npz",
+  "positions/Nm/pos_5075000.npz",
+  "positions/Nm/pos_5075500.npz",
+  "positions/Nm/pos_5076000.npz",
+  "positions/Nm/pos_5076500.npz",
+  "positions/Nm/pos_5077000.npz",
+  "positions/Nm/pos_5077500.npz",
+  "positions/Nm/pos_5078000.npz",
+  "positions/Nm/pos_5078500.npz",
+  "positions/Nm/pos_5079000.npz",
+  "positions/Nm/pos_5079500.npz",
+  "positions/Nm/pos_5080000.npz",
+  "positions/Nm/pos_5080500.npz",
+  "positions/Nm/pos_5081000.npz",
+  "positions/Nm/pos_5081500.npz",
+  "positions/Nm/pos_5082000.npz",
+  "positions/Nm/pos_5082500.npz",
+  "positions/Nm/pos_5083000.npz",
+  "positions/Nm/pos_5083500.npz",
+  "positions/Nm/pos_5084000.npz",
+  "positions/Nm/pos_5084500.npz",
+  "positions/Nm/pos_5085000.npz",
+  "positions/Nm/pos_5085500.npz",
+  "positions/Nm/pos_5086000.npz",
+  "positions/Nm/pos_5086500.npz",
+  "positions/Nm/pos_5087000.npz",
+  "positions/Nm/pos_5087500.npz",
+  "positions/Nm/pos_5088000.npz",
+  "positions/Nm/pos_5088500.npz",
+  "positions/Nm/pos_5089000.npz",
+  "positions/Nm/pos_5089500.npz",
+  "positions/Nm/pos_5090000.npz",
+  "positions/Nm/pos_5090500.npz",
+  "positions/Nm/pos_5091000.npz",
+  "positions/Nm/pos_5091500.npz",
+  "positions/Nm/pos_5092000.npz",
+  "positions/Nm/pos_5092500.npz",
+  "positions/Nm/pos_5093000.npz",
+  "positions/Nm/pos_5093500.npz",
+  "positions/Nm/pos_5094000.npz",
+  "positions/Nm/pos_5094500.npz",
+  "positions/Nm/pos_5095000.npz",
+  "positions/Nm/pos_5095500.npz",
+  "positions/Nm/pos_5096000.npz",
+  "positions/Nm/pos_5096500.npz",
+  "positions/Nm/pos_5097000.npz",
+  "positions/Nm/pos_5097500.npz",
+  "positions/Nm/pos_5098000.npz",
+  "positions/Nm/pos_5098500.npz",
+  "positions/Nm/pos_5099000.npz",
+  "positions/Nm/pos_5099500.npz",
+  "positions_r2/Nmp/pos_5200000.npz",
+  "positions_r2/Nmp/pos_5200500.npz",
+  "positions_r2/Nmp/pos_5201000.npz",
+  "positions_r2/Nmp/pos_5201500.npz",
+  "positions_r2/Nmp/pos_5202000.npz",
+  "positions_r2/Nmp/pos_5202500.npz",
+  "positions_r2/Nmp/pos_5203000.npz",
+  "positions_r2/Nmp/pos_5203500.npz",
+  "positions_r2/Nmp/pos_5204000.npz",
+  "positions_r2/Nmp/pos_5204500.npz",
+  "positions_r2/Nmp/pos_5205000.npz",
+  "positions_r2/Nmp/pos_5205500.npz",
+  "positions_r2/Nmp/pos_5206000.npz",
+  "positions_r2/Nmp/pos_5206500.npz",
+  "positions_r2/Nmp/pos_5207000.npz",
+  "positions_r2/Nmp/pos_5207500.npz",
+  "positions_r2/Nmp/pos_5208000.npz",
+  "positions_r2/Nmp/pos_5208500.npz",
+  "positions_r2/Nmp/pos_5209000.npz",
+  "positions_r2/Nmp/pos_5209500.npz",
+  "positions_r2/Nmp/pos_5210000.npz",
+  "positions_r2/Nmp/pos_5210500.npz",
+  "positions_r2/Nmp/pos_5211000.npz",
+  "positions_r2/Nmp/pos_5211500.npz",
+  "positions_r2/Nmp/pos_5212000.npz",
+  "positions_r2/Nmp/pos_5212500.npz",
+  "positions_r2/Nmp/pos_5213000.npz",
+  "positions_r2/Nmp/pos_5213500.npz",
+  "positions_r2/Nmp/pos_5214000.npz",
+  "positions_r2/Nmp/pos_5214500.npz",
+  "positions_r2/Nmp/pos_5215000.npz",
+  "positions_r2/Nmp/pos_5215500.npz",
+  "positions_r2/Nmp/pos_5216000.npz",
+  "positions_r2/Nmp/pos_5216500.npz",
+  "positions_r2/Nmp/pos_5217000.npz",
+  "positions_r2/Nmp/pos_5217500.npz",
+  "positions_r2/Nmp/pos_5218000.npz",
+  "positions_r2/Nmp/pos_5218500.npz",
+  "positions_r2/Nmp/pos_5219000.npz",
+  "positions_r2/Nmp/pos_5219500.npz",
+  "positions_r2/Nmp/pos_5220000.npz",
+  "positions_r2/Nmp/pos_5220500.npz",
+  "positions_r2/Nmp/pos_5221000.npz",
+  "positions_r2/Nmp/pos_5221500.npz",
+  "positions_r2/Nmp/pos_5222000.npz",
+  "positions_r2/Nmp/pos_5222500.npz",
+  "positions_r2/Nmp/pos_5223000.npz",
+  "positions_r2/Nmp/pos_5223500.npz",
+  "positions_r2/Nmp/pos_5224000.npz",
+  "positions_r2/Nmp/pos_5224500.npz",
+  "positions_r2/Nmp/pos_5225000.npz",
+  "positions_r2/Nmp/pos_5225500.npz"
+ ],
+ "positions": 3874084,
+ "train": 3485844,
+ "held_out": 388240,
+ "seeds": {
+  "subset": 0,
+  "init": 0,
+  "order": 0
+ },
+ "train_games": 107878,
+ "epochs": [
+  {
+   "n": 388240,
+   "logloss": 0.4001,
+   "brier": 0.1285,
+   "auc": 0.9032,
+   "base_rate": 0.5,
+   "train_logloss": 0.4152,
+   "epoch": 1
+  },
+  {
+   "n": 388240,
+   "logloss": 0.3868,
+   "brier": 0.1248,
+   "auc": 0.906,
+   "base_rate": 0.5,
+   "train_logloss": 0.3733,
+   "epoch": 2
+  },
+  {
+   "n": 388240,
+   "logloss": 0.3877,
+   "brier": 0.1245,
+   "auc": 0.9063,
+   "base_rate": 0.5,
+   "train_logloss": 0.3491,
+   "epoch": 3
+  }
+ ],
+ "best_logloss": 0.3868,
+ "best_epoch": 2,
+ "by": {
+  "turn1-2": {
+   "n": 117596,
+   "logloss": 0.4678,
+   "brier": 0.1578,
+   "auc": 0.8505,
+   "base_rate": 0.5
+  },
+  "turn3-4": {
+   "n": 92720,
+   "logloss": 0.3723,
+   "brier": 0.1204,
+   "auc": 0.9123,
+   "base_rate": 0.5
+  },
+  "turn5-6": {
+   "n": 76552,
+   "logloss": 0.3615,
+   "brier": 0.114,
+   "auc": 0.9208,
+   "base_rate": 0.5
+  },
+  "turn7-10": {
+   "n": 101372,
+   "logloss": 0.3254,
+   "brier": 0.0988,
+   "auc": 0.9398,
+   "base_rate": 0.5
+  }
+ },
+ "minutes": 0.8,
+ "extra": {
+  "seeds": {
+   "subset": 0,
+   "init": 0,
+   "order": 0
+  },
+  "recipe": {
+   "epochs": 3,
+   "bs": 2048,
+   "lr": 0.001,
+   "hidden": 512,
+   "depth": 2,
+   "dropout": 0.3,
+   "wd": 0.001,
+   "holdout_mod": 10,
+   "keep_terminal": false,
+   "train_games": null,
+   "train_frac": null,
+   "train_positions": null,
+   "include_seeds": "positions_r2/N_plus_seeds.npy",
+   "max_turn": null
+  },
+  "files": [
+   {
+    "path": "positions/Nm/pos_5000000.npz",
+    "bytes": 7548188
+   },
+   {
+    "path": "positions/Nm/pos_5000500.npz",
+    "bytes": 7501629
+   },
+   {
+    "path": "positions/Nm/pos_5001000.npz",
+    "bytes": 7481520
+   },
+   {
+    "path": "positions/Nm/pos_5001500.npz",
+    "bytes": 7118176
+   },
+   {
+    "path": "positions/Nm/pos_5002000.npz",
+    "bytes": 7502288
+   },
+   {
+    "path": "positions/Nm/pos_5002500.npz",
+    "bytes": 7204155
+   },
+   {
+    "path": "positions/Nm/pos_5003000.npz",
+    "bytes": 7509701
+   },
+   {
+    "path": "positions/Nm/pos_5003500.npz",
+    "bytes": 7412548
+   },
+   {
+    "path": "positions/Nm/pos_5004000.npz",
+    "bytes": 7566337
+   },
+   {
+    "path": "positions/Nm/pos_5004500.npz",
+    "bytes": 7556605
+   },
+   {
+    "path": "positions/Nm/pos_5005000.npz",
+    "bytes": 7418918
+   },
+   {
+    "path": "positions/Nm/pos_5005500.npz",
+    "bytes": 7754930
+   },
+   {
+    "path": "positions/Nm/pos_5006000.npz",
+    "bytes": 7382857
+   },
+   {
+    "path": "positions/Nm/pos_5006500.npz",
+    "bytes": 7476260
+   },
+   {
+    "path": "positions/Nm/pos_5007000.npz",
+    "bytes": 7341910
+   },
+   {
+    "path": "positions/Nm/pos_5007500.npz",
+    "bytes": 7591045
+   },
+   {
+    "path": "positions/Nm/pos_5008000.npz",
+    "bytes": 7744684
+   },
+   {
+    "path": "positions/Nm/pos_5008500.npz",
+    "bytes": 7652573
+   },
+   {
+    "path": "positions/Nm/pos_5009000.npz",
+    "bytes": 7383926
+   },
+   {
+    "path": "positions/Nm/pos_5009500.npz",
+    "bytes": 7696890
+   },
+   {
+    "path": "positions/Nm/pos_5010000.npz",
+    "bytes": 7647832
+   },
+   {
+    "path": "positions/Nm/pos_5010500.npz",
+    "bytes": 7348378
+   },
+   {
+    "path": "positions/Nm/pos_5011000.npz",
+    "bytes": 7666469
+   },
+   {
+    "path": "positions/Nm/pos_5011500.npz",
+    "bytes": 7477401
+   },
+   {
+    "path": "positions/Nm/pos_5012000.npz",
+    "bytes": 7470680
+   },
+   {
+    "path": "positions/Nm/pos_5012500.npz",
+    "bytes": 7624089
+   },
+   {
+    "path": "positions/Nm/pos_5013000.npz",
+    "bytes": 7501486
+   },
+   {
+    "path": "positions/Nm/pos_5013500.npz",
+    "bytes": 7493992
+   },
+   {
+    "path": "positions/Nm/pos_5014000.npz",
+    "bytes": 7527916
+   },
+   {
+    "path": "positions/Nm/pos_5014500.npz",
+    "bytes": 7448230
+   },
+   {
+    "path": "positions/Nm/pos_5015000.npz",
+    "bytes": 7549335
+   },
+   {
+    "path": "positions/Nm/pos_5015500.npz",
+    "bytes": 7764461
+   },
+   {
+    "path": "positions/Nm/pos_5016000.npz",
+    "bytes": 7719988
+   },
+   {
+    "path": "positions/Nm/pos_5016500.npz",
+    "bytes": 7522562
+   },
+   {
+    "path": "positions/Nm/pos_5017000.npz",
+    "bytes": 7724761
+   },
+   {
+    "path": "positions/Nm/pos_5017500.npz",
+    "bytes": 7495719
+   },
+   {
+    "path": "positions/Nm/pos_5018000.npz",
+    "bytes": 7515447
+   },
+   {
+    "path": "positions/Nm/pos_5018500.npz",
+    "bytes": 7325967
+   },
+   {
+    "path": "positions/Nm/pos_5019000.npz",
+    "bytes": 7410527
+   },
+   {
+    "path": "positions/Nm/pos_5019500.npz",
+    "bytes": 7251792
+   },
+   {
+    "path": "positions/Nm/pos_5020000.npz",
+    "bytes": 7623858
+   },
+   {
+    "path": "positions/Nm/pos_5020500.npz",
+    "bytes": 7596732
+   },
+   {
+    "path": "positions/Nm/pos_5021000.npz",
+    "bytes": 7528205
+   },
+   {
+    "path": "positions/Nm/pos_5021500.npz",
+    "bytes": 7701859
+   },
+   {
+    "path": "positions/Nm/pos_5022000.npz",
+    "bytes": 7794835
+   },
+   {
+    "path": "positions/Nm/pos_5022500.npz",
+    "bytes": 7649238
+   },
+   {
+    "path": "positions/Nm/pos_5023000.npz",
+    "bytes": 7699288
+   },
+   {
+    "path": "positions/Nm/pos_5023500.npz",
+    "bytes": 7511782
+   },
+   {
+    "path": "positions/Nm/pos_5024000.npz",
+    "bytes": 7468505
+   },
+   {
+    "path": "positions/Nm/pos_5024500.npz",
+    "bytes": 7614215
+   },
+   {
+    "path": "positions/Nm/pos_5025000.npz",
+    "bytes": 7827450
+   },
+   {
+    "path": "positions/Nm/pos_5025500.npz",
+    "bytes": 7499658
+   },
+   {
+    "path": "positions/Nm/pos_5026000.npz",
+    "bytes": 7423410
+   },
+   {
+    "path": "positions/Nm/pos_5026500.npz",
+    "bytes": 7814753
+   },
+   {
+    "path": "positions/Nm/pos_5027000.npz",
+    "bytes": 7478788
+   },
+   {
+    "path": "positions/Nm/pos_5027500.npz",
+    "bytes": 7437854
+   },
+   {
+    "path": "positions/Nm/pos_5028000.npz",
+    "bytes": 7289305
+   },
+   {
+    "path": "positions/Nm/pos_5028500.npz",
+    "bytes": 7609134
+   },
+   {
+    "path": "positions/Nm/pos_5029000.npz",
+    "bytes": 7614198
+   },
+   {
+    "path": "positions/Nm/pos_5029500.npz",
+    "bytes": 7459735
+   },
+   {
+    "path": "positions/Nm/pos_5030000.npz",
+    "bytes": 7513055
+   },
+   {
+    "path": "positions/Nm/pos_5030500.npz",
+    "bytes": 7242188
+   },
+   {
+    "path": "positions/Nm/pos_5031000.npz",
+    "bytes": 7395599
+   },
+   {
+    "path": "positions/Nm/pos_5031500.npz",
+    "bytes": 7496602
+   },
+   {
+    "path": "positions/Nm/pos_5032000.npz",
+    "bytes": 7509827
+   },
+   {
+    "path": "positions/Nm/pos_5032500.npz",
+    "bytes": 7510618
+   },
+   {
+    "path": "positions/Nm/pos_5033000.npz",
+    "bytes": 7519050
+   },
+   {
+    "path": "positions/Nm/pos_5033500.npz",
+    "bytes": 7537091
+   },
+   {
+    "path": "positions/Nm/pos_5034000.npz",
+    "bytes": 7806533
+   },
+   {
+    "path": "positions/Nm/pos_5034500.npz",
+    "bytes": 7544793
+   },
+   {
+    "path": "positions/Nm/pos_5035000.npz",
+    "bytes": 7486343
+   },
+   {
+    "path": "positions/Nm/pos_5035500.npz",
+    "bytes": 7813949
+   },
+   {
+    "path": "positions/Nm/pos_5036000.npz",
+    "bytes": 7505678
+   },
+   {
+    "path": "positions/Nm/pos_5036500.npz",
+    "bytes": 7484934
+   },
+   {
+    "path": "positions/Nm/pos_5037000.npz",
+    "bytes": 7404612
+   },
+   {
+    "path": "positions/Nm/pos_5037500.npz",
+    "bytes": 7469344
+   },
+   {
+    "path": "positions/Nm/pos_5038000.npz",
+    "bytes": 7226173
+   },
+   {
+    "path": "positions/Nm/pos_5038500.npz",
+    "bytes": 7817754
+   },
+   {
+    "path": "positions/Nm/pos_5039000.npz",
+    "bytes": 7663693
+   },
+   {
+    "path": "positions/Nm/pos_5039500.npz",
+    "bytes": 7586965
+   },
+   {
+    "path": "positions/Nm/pos_5040000.npz",
+    "bytes": 7496218
+   },
+   {
+    "path": "positions/Nm/pos_5040500.npz",
+    "bytes": 7623024
+   },
+   {
+    "path": "positions/Nm/pos_5041000.npz",
+    "bytes": 7581446
+   },
+   {
+    "path": "positions/Nm/pos_5041500.npz",
+    "bytes": 7548816
+   },
+   {
+    "path": "positions/Nm/pos_5042000.npz",
+    "bytes": 7623807
+   },
+   {
+    "path": "positions/Nm/pos_5042500.npz",
+    "bytes": 7304965
+   },
+   {
+    "path": "positions/Nm/pos_5043000.npz",
+    "bytes": 7546687
+   },
+   {
+    "path": "positions/Nm/pos_5043500.npz",
+    "bytes": 7596914
+   },
+   {
+    "path": "positions/Nm/pos_5044000.npz",
+    "bytes": 7647274
+   },
+   {
+    "path": "positions/Nm/pos_5044500.npz",
+    "bytes": 7428229
+   },
+   {
+    "path": "positions/Nm/pos_5045000.npz",
+    "bytes": 7474641
+   },
+   {
+    "path": "positions/Nm/pos_5045500.npz",
+    "bytes": 7545547
+   },
+   {
+    "path": "positions/Nm/pos_5046000.npz",
+    "bytes": 7596258
+   },
+   {
+    "path": "positions/Nm/pos_5046500.npz",
+    "bytes": 7471759
+   },
+   {
+    "path": "positions/Nm/pos_5047000.npz",
+    "bytes": 7421178
+   },
+   {
+    "path": "positions/Nm/pos_5047500.npz",
+    "bytes": 7326121
+   },
+   {
+    "path": "positions/Nm/pos_5048000.npz",
+    "bytes": 7336742
+   },
+   {
+    "path": "positions/Nm/pos_5048500.npz",
+    "bytes": 7581506
+   },
+   {
+    "path": "positions/Nm/pos_5049000.npz",
+    "bytes": 7556368
+   },
+   {
+    "path": "positions/Nm/pos_5049500.npz",
+    "bytes": 7453186
+   },
+   {
+    "path": "positions/Nm/pos_5050000.npz",
+    "bytes": 7515122
+   },
+   {
+    "path": "positions/Nm/pos_5050500.npz",
+    "bytes": 7600349
+   },
+   {
+    "path": "positions/Nm/pos_5051000.npz",
+    "bytes": 7383035
+   },
+   {
+    "path": "positions/Nm/pos_5051500.npz",
+    "bytes": 7417757
+   },
+   {
+    "path": "positions/Nm/pos_5052000.npz",
+    "bytes": 7366748
+   },
+   {
+    "path": "positions/Nm/pos_5052500.npz",
+    "bytes": 7642737
+   },
+   {
+    "path": "positions/Nm/pos_5053000.npz",
+    "bytes": 7544765
+   },
+   {
+    "path": "positions/Nm/pos_5053500.npz",
+    "bytes": 7414102
+   },
+   {
+    "path": "positions/Nm/pos_5054000.npz",
+    "bytes": 7764444
+   },
+   {
+    "path": "positions/Nm/pos_5054500.npz",
+    "bytes": 7537137
+   },
+   {
+    "path": "positions/Nm/pos_5055000.npz",
+    "bytes": 7604440
+   },
+   {
+    "path": "positions/Nm/pos_5055500.npz",
+    "bytes": 7632565
+   },
+   {
+    "path": "positions/Nm/pos_5056000.npz",
+    "bytes": 7436710
+   },
+   {
+    "path": "positions/Nm/pos_5056500.npz",
+    "bytes": 7409937
+   },
+   {
+    "path": "positions/Nm/pos_5057000.npz",
+    "bytes": 7653533
+   },
+   {
+    "path": "positions/Nm/pos_5057500.npz",
+    "bytes": 7487368
+   },
+   {
+    "path": "positions/Nm/pos_5058000.npz",
+    "bytes": 7581169
+   },
+   {
+    "path": "positions/Nm/pos_5058500.npz",
+    "bytes": 7532205
+   },
+   {
+    "path": "positions/Nm/pos_5059000.npz",
+    "bytes": 7453204
+   },
+   {
+    "path": "positions/Nm/pos_5059500.npz",
+    "bytes": 7822979
+   },
+   {
+    "path": "positions/Nm/pos_5060000.npz",
+    "bytes": 7547948
+   },
+   {
+    "path": "positions/Nm/pos_5060500.npz",
+    "bytes": 7757224
+   },
+   {
+    "path": "positions/Nm/pos_5061000.npz",
+    "bytes": 7779571
+   },
+   {
+    "path": "positions/Nm/pos_5061500.npz",
+    "bytes": 7446940
+   },
+   {
+    "path": "positions/Nm/pos_5062000.npz",
+    "bytes": 7299203
+   },
+   {
+    "path": "positions/Nm/pos_5062500.npz",
+    "bytes": 7678597
+   },
+   {
+    "path": "positions/Nm/pos_5063000.npz",
+    "bytes": 7630808
+   },
+   {
+    "path": "positions/Nm/pos_5063500.npz",
+    "bytes": 7456063
+   },
+   {
+    "path": "positions/Nm/pos_5064000.npz",
+    "bytes": 7431181
+   },
+   {
+    "path": "positions/Nm/pos_5064500.npz",
+    "bytes": 7547619
+   },
+   {
+    "path": "positions/Nm/pos_5065000.npz",
+    "bytes": 7579669
+   },
+   {
+    "path": "positions/Nm/pos_5065500.npz",
+    "bytes": 7471559
+   },
+   {
+    "path": "positions/Nm/pos_5066000.npz",
+    "bytes": 7274434
+   },
+   {
+    "path": "positions/Nm/pos_5066500.npz",
+    "bytes": 7443349
+   },
+   {
+    "path": "positions/Nm/pos_5067000.npz",
+    "bytes": 7337251
+   },
+   {
+    "path": "positions/Nm/pos_5067500.npz",
+    "bytes": 7539372
+   },
+   {
+    "path": "positions/Nm/pos_5068000.npz",
+    "bytes": 7618333
+   },
+   {
+    "path": "positions/Nm/pos_5068500.npz",
+    "bytes": 7737197
+   },
+   {
+    "path": "positions/Nm/pos_5069000.npz",
+    "bytes": 7665836
+   },
+   {
+    "path": "positions/Nm/pos_5069500.npz",
+    "bytes": 7355452
+   },
+   {
+    "path": "positions/Nm/pos_5070000.npz",
+    "bytes": 7565166
+   },
+   {
+    "path": "positions/Nm/pos_5070500.npz",
+    "bytes": 7391406
+   },
+   {
+    "path": "positions/Nm/pos_5071000.npz",
+    "bytes": 7468861
+   },
+   {
+    "path": "positions/Nm/pos_5071500.npz",
+    "bytes": 7666511
+   },
+   {
+    "path": "positions/Nm/pos_5072000.npz",
+    "bytes": 7652114
+   },
+   {
+    "path": "positions/Nm/pos_5072500.npz",
+    "bytes": 7656819
+   },
+   {
+    "path": "positions/Nm/pos_5073000.npz",
+    "bytes": 7529067
+   },
+   {
+    "path": "positions/Nm/pos_5073500.npz",
+    "bytes": 7327282
+   },
+   {
+    "path": "positions/Nm/pos_5074000.npz",
+    "bytes": 7794004
+   },
+   {
+    "path": "positions/Nm/pos_5074500.npz",
+    "bytes": 7401352
+   },
+   {
+    "path": "positions/Nm/pos_5075000.npz",
+    "bytes": 7463992
+   },
+   {
+    "path": "positions/Nm/pos_5075500.npz",
+    "bytes": 7706988
+   },
+   {
+    "path": "positions/Nm/pos_5076000.npz",
+    "bytes": 7829119
+   },
+   {
+    "path": "positions/Nm/pos_5076500.npz",
+    "bytes": 7162308
+   },
+   {
+    "path": "positions/Nm/pos_5077000.npz",
+    "bytes": 7438813
+   },
+   {
+    "path": "positions/Nm/pos_5077500.npz",
+    "bytes": 7307458
+   },
+   {
+    "path": "positions/Nm/pos_5078000.npz",
+    "bytes": 7560199
+   },
+   {
+    "path": "positions/Nm/pos_5078500.npz",
+    "bytes": 7697002
+   },
+   {
+    "path": "positions/Nm/pos_5079000.npz",
+    "bytes": 7698001
+   },
+   {
+    "path": "positions/Nm/pos_5079500.npz",
+    "bytes": 7556229
+   },
+   {
+    "path": "positions/Nm/pos_5080000.npz",
+    "bytes": 7690175
+   },
+   {
+    "path": "positions/Nm/pos_5080500.npz",
+    "bytes": 7564551
+   },
+   {
+    "path": "positions/Nm/pos_5081000.npz",
+    "bytes": 7740209
+   },
+   {
+    "path": "positions/Nm/pos_5081500.npz",
+    "bytes": 7392800
+   },
+   {
+    "path": "positions/Nm/pos_5082000.npz",
+    "bytes": 7636583
+   },
+   {
+    "path": "positions/Nm/pos_5082500.npz",
+    "bytes": 7670292
+   },
+   {
+    "path": "positions/Nm/pos_5083000.npz",
+    "bytes": 7727212
+   },
+   {
+    "path": "positions/Nm/pos_5083500.npz",
+    "bytes": 7396456
+   },
+   {
+    "path": "positions/Nm/pos_5084000.npz",
+    "bytes": 7387958
+   },
+   {
+    "path": "positions/Nm/pos_5084500.npz",
+    "bytes": 7490710
+   },
+   {
+    "path": "positions/Nm/pos_5085000.npz",
+    "bytes": 7750143
+   },
+   {
+    "path": "positions/Nm/pos_5085500.npz",
+    "bytes": 7643882
+   },
+   {
+    "path": "positions/Nm/pos_5086000.npz",
+    "bytes": 7714119
+   },
+   {
+    "path": "positions/Nm/pos_5086500.npz",
+    "bytes": 7784185
+   },
+   {
+    "path": "positions/Nm/pos_5087000.npz",
+    "bytes": 7587336
+   },
+   {
+    "path": "positions/Nm/pos_5087500.npz",
+    "bytes": 7654796
+   },
+   {
+    "path": "positions/Nm/pos_5088000.npz",
+    "bytes": 7536151
+   },
+   {
+    "path": "positions/Nm/pos_5088500.npz",
+    "bytes": 7825357
+   },
+   {
+    "path": "positions/Nm/pos_5089000.npz",
+    "bytes": 7518361
+   },
+   {
+    "path": "positions/Nm/pos_5089500.npz",
+    "bytes": 7456463
+   },
+   {
+    "path": "positions/Nm/pos_5090000.npz",
+    "bytes": 7679470
+   },
+   {
+    "path": "positions/Nm/pos_5090500.npz",
+    "bytes": 7287692
+   },
+   {
+    "path": "positions/Nm/pos_5091000.npz",
+    "bytes": 7817644
+   },
+   {
+    "path": "positions/Nm/pos_5091500.npz",
+    "bytes": 7566528
+   },
+   {
+    "path": "positions/Nm/pos_5092000.npz",
+    "bytes": 7717383
+   },
+   {
+    "path": "positions/Nm/pos_5092500.npz",
+    "bytes": 7488347
+   },
+   {
+    "path": "positions/Nm/pos_5093000.npz",
+    "bytes": 7500583
+   },
+   {
+    "path": "positions/Nm/pos_5093500.npz",
+    "bytes": 7749694
+   },
+   {
+    "path": "positions/Nm/pos_5094000.npz",
+    "bytes": 7619133
+   },
+   {
+    "path": "positions/Nm/pos_5094500.npz",
+    "bytes": 7718890
+   },
+   {
+    "path": "positions/Nm/pos_5095000.npz",
+    "bytes": 7707442
+   },
+   {
+    "path": "positions/Nm/pos_5095500.npz",
+    "bytes": 7724655
+   },
+   {
+    "path": "positions/Nm/pos_5096000.npz",
+    "bytes": 7514204
+   },
+   {
+    "path": "positions/Nm/pos_5096500.npz",
+    "bytes": 7617322
+   },
+   {
+    "path": "positions/Nm/pos_5097000.npz",
+    "bytes": 7480897
+   },
+   {
+    "path": "positions/Nm/pos_5097500.npz",
+    "bytes": 7650173
+   },
+   {
+    "path": "positions/Nm/pos_5098000.npz",
+    "bytes": 7594547
+   },
+   {
+    "path": "positions/Nm/pos_5098500.npz",
+    "bytes": 7522866
+   },
+   {
+    "path": "positions/Nm/pos_5099000.npz",
+    "bytes": 7693225
+   },
+   {
+    "path": "positions/Nm/pos_5099500.npz",
+    "bytes": 7587314
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5200000.npz",
+    "bytes": 7673561
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5200500.npz",
+    "bytes": 7396890
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5201000.npz",
+    "bytes": 7386908
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5201500.npz",
+    "bytes": 7369640
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5202000.npz",
+    "bytes": 7346216
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5202500.npz",
+    "bytes": 7653916
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5203000.npz",
+    "bytes": 7666658
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5203500.npz",
+    "bytes": 7631473
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5204000.npz",
+    "bytes": 7509446
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5204500.npz",
+    "bytes": 7760043
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5205000.npz",
+    "bytes": 7410932
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5205500.npz",
+    "bytes": 7709304
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5206000.npz",
+    "bytes": 7412573
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5206500.npz",
+    "bytes": 7558421
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5207000.npz",
+    "bytes": 7796385
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5207500.npz",
+    "bytes": 7411826
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5208000.npz",
+    "bytes": 7421613
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5208500.npz",
+    "bytes": 7564808
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5209000.npz",
+    "bytes": 7383921
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5209500.npz",
+    "bytes": 7366552
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5210000.npz",
+    "bytes": 7611212
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5210500.npz",
+    "bytes": 7519351
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5211000.npz",
+    "bytes": 7589700
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5211500.npz",
+    "bytes": 7679151
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5212000.npz",
+    "bytes": 7528149
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5212500.npz",
+    "bytes": 7635151
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5213000.npz",
+    "bytes": 7756361
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5213500.npz",
+    "bytes": 7728932
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5214000.npz",
+    "bytes": 7753554
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5214500.npz",
+    "bytes": 7576730
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5215000.npz",
+    "bytes": 7430458
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5215500.npz",
+    "bytes": 7551931
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5216000.npz",
+    "bytes": 7518942
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5216500.npz",
+    "bytes": 7605253
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5217000.npz",
+    "bytes": 7538797
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5217500.npz",
+    "bytes": 7442825
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5218000.npz",
+    "bytes": 7474087
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5218500.npz",
+    "bytes": 7590950
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5219000.npz",
+    "bytes": 7179603
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5219500.npz",
+    "bytes": 7563594
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5220000.npz",
+    "bytes": 7481604
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5220500.npz",
+    "bytes": 7511394
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5221000.npz",
+    "bytes": 7597967
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5221500.npz",
+    "bytes": 7428795
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5222000.npz",
+    "bytes": 7586267
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5222500.npz",
+    "bytes": 7264921
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5223000.npz",
+    "bytes": 7401465
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5223500.npz",
+    "bytes": 7344451
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5224000.npz",
+    "bytes": 7367094
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5224500.npz",
+    "bytes": 7613384
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5225000.npz",
+    "bytes": 7666818
+   },
+   {
+    "path": "positions_r2/Nmp/pos_5225500.npz",
+    "bytes": 7555783
+   }
+  ],
+  "train_games": 107878,
+  "train_game_seeds_sha256": "63f0b54cfd12f1c38034c30dbc2e75019241a4ecc9caed1ed2b1911c64cec8b1",
+  "script_sha256": "19ea7b3be0967623d3474cf315f142f1e165c5acc50a03e9dac90419a451ca26",
+  "ts_lab_commit": "a80ee633cad83d1e3103cbc9f98226c627ad51ea",
+  "best_epoch": 2,
+  "best_logloss": 0.3868,
+  "created": "2026-11-25 20:38:52"
+ }
+}

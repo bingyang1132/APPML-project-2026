@@ -1,0 +1,101 @@
+{
+ "status": "OK",
+ "target_train_positions": 579400,
+ "selected_games": 20606,
+ "selected_train_positions": 579456,
+ "selected_heldout_positions": 65556,
+ "ranges": [
+  {
+   "host": "eda03",
+   "lo": 6100000,
+   "n": 6000,
+   "done": 6000,
+   "contiguous": 6000
+  },
+  {
+   "host": "eda01",
+   "lo": 6106000,
+   "n": 9000,
+   "done": 9000,
+   "contiguous": 9000
+  },
+  {
+   "host": "eda02",
+   "lo": 6115000,
+   "n": 7000,
+   "done": 7000,
+   "contiguous": 7000
+  }
+ ],
+ "per_host_selected": {
+  "eda03": {
+   "games": 5620,
+   "seeds": [
+    6100000,
+    6105619
+   ]
+  },
+  "eda01": {
+   "games": 8430,
+   "seeds": [
+    6106000,
+    6114429
+   ]
+  },
+  "eda02": {
+   "games": 6556,
+   "seeds": [
+    6115000,
+    6121555
+   ]
+  }
+ },
+ "games": 20606,
+ "aborted": 0,
+ "endings_pct": {
+  "victory_points": 60.13,
+  "final_scoring": 21.13,
+  "defcon": 7.05,
+  "wargames": 5.6,
+  "held_scoring_card": 4.32,
+  "europe_control": 1.32,
+  "draw": 0.46
+ },
+ "seat_count": {
+  "v_eps10_m": 10374,
+  "safe_random_m": 6213,
+  "value_greedy": 16450,
+  "v_eps30_m": 8175
+ },
+ "defcon_loser_seat": {
+  "value_greedy": 575,
+  "v_eps30_m": 357,
+  "v_eps10_m": 427,
+  "safe_random_m": 93
+ },
+ "self_loser_seat": {
+  "value_greedy": 580,
+  "v_eps30_m": 506,
+  "v_eps10_m": 451,
+  "safe_random_m": 806
+ },
+ "defcon_loss_pct_per_seat_game": {
+  "v_eps10_m": 4.12,
+  "safe_random_m": 1.5,
+  "value_greedy": 3.5,
+  "v_eps30_m": 4.37
+ },
+ "self_loss_pct_per_seat_game": {
+  "v_eps10_m": 4.35,
+  "safe_random_m": 12.97,
+  "value_greedy": 3.53,
+  "v_eps30_m": 6.19
+ },
+ "mean_end_turn": 6.797,
+ "ussr_win_pct": 49.92,
+ "cpu_seconds_per_game_by_host": {
+  "eda03": 33.5,
+  "eda01": 24.7,
+  "eda02": 33.3
+ }
+}

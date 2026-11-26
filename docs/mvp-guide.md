@@ -1,8 +1,8 @@
-# MVP guide: what round 1 is, how the pipeline works, what you need to know
+# MVP guide: what rounds 1 and 2 are, how the pipeline works, what you need to know
 
-Written for the team, 2026-11-25. It assumes you have not followed any of the work since the proposal. Read
-sections 1 and 2 first (ten minutes); the rest is reference for whoever picks up a work package in
-[`next-steps.md`](next-steps.md). The game itself is explained at more length in
+Written for the team, 2026-11-25; updated 2026-11-26 after round 2. It assumes you have not followed any of the
+work since the proposal. Read sections 1 and 2 first (ten minutes); the rest is reference for whoever picks up a
+work package in [`next-steps.md`](next-steps.md). Round-2 results: [`results/round2/`](../results/round2/). The game itself is explained at more length in
 [`project-intro.md`](project-intro.md), section 1; its numbers come from the pre-fix engine.
 
 ---
@@ -11,7 +11,7 @@ sections 1 and 2 first (ten minutes); the rest is reference for whoever picks up
 
 | Proposal (October) | Now (round 1) | Why |
 |---|---|---|
-| Engine ts-env `6791b34` | ts-env `dd93090` (rules fix, 2026-11-25) | An audit found rules bugs that change games, scoring and who loses at DEFCON 1 (section 9). Old games do not replay on the new engine |
+| Engine ts-env `6791b34` | ts-env `dd93090` (rules fix, 2026-11-25); since 2026-11-26 pinned at `544e59a` (same rules, fast clone) | An audit found rules bugs that change games, scoring and who loses at DEFCON 1 (section 9). Old games do not replay on the new engine. `544e59a` gives identical games about 11 times faster (section 9) |
 | Opponent: greedy | Opponent: SafeGreedy (`safe_greedy_static`); greedy kept as a second opponent | Greedy loses most of its games by triggering DEFCON 1 itself, so "beats greedy" mostly measured "waits for greedy to blow up" (section 5) |
 | V2 / V3 from ts-eval | New networks trained on new-engine data | V2 / V3 were trained on the old rules |
 | One model per configuration | 5 training seeds per configuration | On pool S the seed-to-seed spread of win rate (up to 12.5 points) is larger than many effects we want to measure; it turned out to be a symptom of that pool's data (section 7) |
@@ -46,20 +46,20 @@ improvement, so the value player is usually stronger than its generator. The pro
 We treat it as a small research project: find the step of the real pipeline that does badly, turn it into a
 question, state hypotheses, test them. The MVP stops when the hypotheses are tested; fixes are proposed, not built.
 
-| | Round 1 (done) | Round 2 (running) | Round 3 (planned) |
+| | Round 1 (done) | Round 2 (done) | Round 3 |
 |---|---|---|---|
-| Generator | greedy family (pool S); SafeGreedy family (pool Nm) | V_N s0 with the safety mask, playing itself (pool V1) | a second-generation V (pool V2) |
-| V trained | V_S, V_N, V_Na (5 seeds each) | second generation: on V1 only, on Nm + V1, and on an Nm subset as large as V1 (control) | V3 |
-| Main measure | conditions a / b / c (vs SafeGreedy / greedy); d (V_Na) and f (V_S vs V_N head to head) | head to head against V_N s0 with the mask (SafeGreedy is nearly beaten: b is 93 to 96%) | head to head against the previous generation |
+| Generator | greedy family (pool S); SafeGreedy family (pool Nm) | V_N s0 with the safety mask, playing itself, with a cheap and with the normal look-ahead (the light and the full self-play pool, about 20,000 games each) | not run: round 2 gave no gain |
+| V trained | V_S, V_N, V_Na (5 seeds each) | second generation: pool Nm + 579k positions from the light pool, from the full pool, or from more SafeGreedy-family games (the control); and two small-data models (579k generator positions alone, 579k pool-Nm positions) | — |
+| Main measure | conditions a / b / c (vs SafeGreedy / greedy); d (V_Na) and f (V_S vs V_N head to head) | head to head against V_N s0 with the mask (SafeGreedy is nearly beaten: b is 93 to 98%); conditions a and b as secondary columns | — |
 
-Round 2 also tests two mechanisms for why pool S makes a weaker V; the control for data volume was already run in
+Round 2 also tested two mechanisms for why pool S makes a weaker V; the control for data volume was already run in
 round 1 (group d):
 
-| Hypothesis | Intervention | If it holds |
-|---|---|---|
-| Label noise | train on pool S without the games that end in a suicide (63.1% of its games, almost all DEFCON 1; `suicide_pct` in `S_stats.json`) | much of the gap to V_N closes |
-| Coverage | train on pool Nm positions from turns 1 to 4 only (pool S's games end on turn 4.5 on average; 64.5% of its positions are from turns 1 to 3) | much of V_N's advantage is lost |
-| Data volume (control) | V_Na: pool Nm subsampled to pool S's number of positions (1.65 M) | V_Na stays close to V_N. **Held (round 1):** V_Na 66.3, V_Na − V_N = −2.4 (−6.2 .. 1.3); volume explains at most about 6 points |
+| Hypothesis | Intervention | If it holds | Result |
+|---|---|---|---|
+| Label noise | train on pool S without the games that end by an immediate loss (63.2% of its games, almost all DEFCON 1; `self_inflicted_pct` in `S_stats.json`) | much of the gap to V_N closes | **did not hold:** +1.7 (−4.6 .. +8.2) in condition a |
+| Coverage | train on pool Nm positions from turns 1 to 4 only (pool S's games end on turn 4.5 on average; 64.5% of its positions are from turns 1 to 3) | much of V_N's advantage is lost | **held:** −11.7 (−15.8 .. −7.5) in condition a |
+| Data volume (control) | V_Na: pool Nm subsampled to pool S's number of positions (1.65 M) | V_Na stays close to V_N | **held (round 1):** V_Na 66.3, V_Na − V_N = −2.4 (−6.2 .. 1.3); volume explains at most about 6 points |
 
 What round 1 found (numbers in the README): the stronger generator gave the stronger V in all three conditions,
 and V_S loses to V_N head to head (42.4%); the gap is not a data-volume effect (V_Na, trained on as many positions
@@ -70,6 +70,15 @@ symptom of bad data rather than a separate problem; and V_S looks like a normal 
 0.738, ECE 0.014 to 0.017 on its own held-out games) while playing worst, which is why the problem is easy to miss.
 Offline metrics computed on pool-Nm held-out positions do rank the four training recipes correctly; on pool-S
 held-out positions they rank them backwards; inside a recipe no offline metric predicts strength.
+
+What round 2 found (numbers in `results/round2/`): the value player's own self-play data did **not** make a
+stronger V. Head to head against the first-generation value player, the model whose extra data came from the
+generator with the normal look-ahead scores 49.6, 6.6 points below the model whose extra data came from more
+SafeGreedy-family games (56.3; −11.0 .. −2.3), and no second-generation model beats the first generation
+retrained with another seed (52.8). Against SafeGreedy without the mask the generator data helps a little (+3.8);
+with the mask everything is at about 96%. Of the two mechanisms, coverage holds (turns 1 to 4 only: −11.7) and
+label noise does not (+1.7). A 7-player cross-play table fits a single strength scale, and a two-ply search
+player is not stronger than the one-step value player (0.525 [0.477, 0.571]).
 
 Secondary and out of scope: ranking losses (pointwise vs RankNet / ListNet / LambdaRank, the advisor's "time
 permitting" suggestion) are an add-on if time is left; hybrid rules + V players are an optimisation and outside the
@@ -253,7 +262,9 @@ rerandomized by independent code, and requires:
 
 Acceptance run on `dd93090` (`results/round1/leak_test_summary.json`): 320 positions × 5 worlds, 0 failures of
 (1) and (2); the peeking agent differed on 209 positions (dice alone 191, hidden cards alone 88); 7 tests passed in
-21 minutes on 12 cores. Re-run the small version (README step 5) after any change to the player or the engine.
+21 minutes on 12 cores. The small version (README step 5) gives the same result on `544e59a`. Re-run it after any
+change to the player or the engine. The search player has its own reduced leak test (122 positions × 2 worlds, 0
+failures; `results/search_opponent/`).
 
 Every number in the README is from fair play.
 
@@ -285,13 +296,24 @@ Consequences: games recorded on `6791b34` (tag `pre-rules-fix-6791b34`) do not r
 ts-eval decision dataset and every older win rate (including the proposal's table) belong to the old rules. The
 remaining known deviations are listed in `third_party/ts-env/docs/known_gaps.md` (mostly missing optional "may / up to" passes and rulings taken where the rulebook is silent).
 
+### The fast engine (ts-env `544e59a`)
+
+On `dd93090`, `Game.clone()` replayed the whole game, and that replay was 84% of the value player's CPU time.
+Three later commits let a clone restart from the latest turn or action-round checkpoint and speed up observe /
+encode without changing their arithmetic. Value-player games are about 11 times faster, and no difference in any
+game has been found: 3,998 recorded games replayed, 2,000 SafeGreedy games on both engines, 2,800 data-generation
+games with byte-identical shards, a 300-game clone differential test, 300 games of observation digests, and the
+ts-env tests (822 passed). Round 2 switched engines between games on 2026-11-25 at 23:18; every game row records
+its engine. Merged into ts-env main on 2026-11-26; the submodule is pinned there. Details:
+[`results/engine/`](../results/engine/). Wall-clock times are not comparable across the switch.
+
 ---
 
 ## 10. File map and cost
 
 | File | What it does |
 |---|---|
-| `pipeline/tsenv2.py` | Import first: selects the engine (`$TS_ENV_DIR`), checks it contains `dd93090`, registers SafeGreedy and the mixtures in `twilight.baselines.AGENTS` |
+| `pipeline/tsenv2.py` | Import first: selects the engine (`$TS_ENV_DIR`), checks it contains `dd93090` (the pinned `544e59a` does), registers SafeGreedy and the mixtures in `twilight.baselines.AGENTS` |
 | `pipeline/common.py` | `load_model(name_or_path)` for any value function (MLP, ensemble, LightGBM, sklearn, linear); `.predict(X)` → P(win). Add new model kinds here |
 | `pipeline/agent/value_agent2.py` | The value player and a one-model game runner (`--value M --opponent X --games N`) |
 | `pipeline/agent/run_games_r1.py`, `agent/mkplan.py` | Batch runner for many (model, rules, opponent) groups in one worker pool, and its plan builder; round 1 used these |
@@ -304,13 +326,25 @@ remaining known deviations are listed in `third_party/ts-env/docs/known_gaps.md`
 | `pipeline/analysis/analyze_r1.py` | Game tables, configuration comparisons (two-level bootstrap, Welch), seed spread against game noise (Cochran's Q), the e and f tables, offline-metric and cross-opponent correlations (labelled Q1 / Q2 in its output, the old numbering) |
 | `pipeline/analysis/endings_r1.py` | How the games end per configuration (own and opponent immediate losses, other losses, wins by VP); `results/round1/endings.md` |
 | `pipeline/run_full.sh`, `run_round1_train.sh` | Full-scale commands (pools, 5-seed training, decision sets, replay gates, games) |
+| `pipeline/datagen/gen_positions2.py --pool selfplay` | Round 2's self-play pools: the value player in every seat of the pool-Nm seat mix (`--mix Vm`) |
+| `pipeline/datagen/r2_v1f_cut.py`, `r2_nplus.py`, `r2_subsets.py` | Round 2's data selections: the cut of the full self-play pool, the extra SafeGreedy positions, the mechanism and small-data subsets |
+| `pipeline/train/train_value2.py` | also `--shard-list`, `--train-positions`, `--include-seeds`, `--max-turn` (round 2's selections) |
+| `pipeline/agent/mkplan_r2.py`, `agent/run_queue.py` | Round 2's game plans, and a priority queue over several plans in one worker pool (resizable while it runs; every row records its engine) |
+| `pipeline/agent/audit_engine.py`, `agent/audit_remote.py` | In-run engine audits: replay games on the reference engine `dd93090` (`TS_ENV_REF_DIR`) and compare step by step |
+| `pipeline/analysis/analyze_r2_final.py`, `analysis/cross_r2.py` | Every round-2 table (`results/round2/r2_final.*`) and the cross-play / Bradley–Terry table (`cross.*`); `analyze_r2.py` holds shared statistics |
+| `pipeline/run_round2_train.sh`, `run_round2_v1f.sh`, `run_round2_fast.sh` | Round 2's training, the full self-play pool and its models, and the game queue on the fast engine |
+| `pipeline/search/` | The search-based evaluation opponent: player, linear evaluation, runner, analysis, tests (`results/search_opponent/`) |
+| `pipeline/remote/` | Scripts that ran round 2's games on two CPU nodes (sync, launch, collect, cross-machine checks). Syntax-checked in this layout, not re-run |
 
 Environment variables: `TS_ENV_DIR` (engine, default `third_party/ts-env`), `APPML_CKPT` (where bare checkpoint
 names such as `r1_N_s0` are looked up, default `checkpoints/`), `APPML_DATA` / `APPML_CKPT_OUT` (outputs of the
 shell scripts, default `runs/`), `LEAK_DIR` / `LEAK_VALUE` (leak test), `APPML_DEVICE` (torch device for
-inference, default cpu). Worker pools use the `spawn` start method; keep it (fork deadlocks with torch).
+inference, default cpu), `TS_ENV_REF_DIR` (a ts-env checkout at `dd93090`, only for the engine audits),
+`APPML_NODE_DIR` (working directory on a CPU node, `pipeline/remote/`). Worker pools use the `spawn` start method;
+keep it (fork deadlocks with torch).
 
-Cost of the round-1 steps (CPU numbers on a loaded 128-core server):
+Cost of the round-1 steps (CPU numbers on a loaded 128-core server, old engine `dd93090`; the fast engine
+`544e59a` makes value-player games about 11 times cheaper, see the second table):
 
 | Step | Cost |
 |---|---|
@@ -322,6 +356,15 @@ Cost of the round-1 steps (CPU numbers on a loaded 128-core server):
 | One game, condition b (vs SafeGreedy, safety mask) | about 5.5 CPU-minutes |
 | 400 games per model in a + b + c | about 67 core-hours per model; round 1 (10 models) about 6 hours on 120 workers |
 | Leak test, full | about 4 core-hours (21 min on 12 cores) |
+
+On the fast engine (mean CPU seconds per game, measured 2026-11-26):
+
+| Game | CPU per game |
+|---|---|
+| Condition c / a / b | 8 to 9 / 16 to 17 / 27 to 29 s |
+| Value player against value player, both with the mask (head to head) | 52 to 63 s |
+| Self-play game for a pool, normal look-ahead | 25 to 42 s |
+| Search player (two-ply) against the value player | about 3.4 minutes |
 
 Quick-start measurements (README, steps 1 to 5; 4 workers):
 
@@ -337,6 +380,11 @@ Measured on 2026-11-25 from a fresh clone (submodule initialised from GitHub), P
 | 4 | `gen_positions2.py` (200 games) / `train_value2.py` (CPU, 2 epochs) / `eval_offline_r1.py` | 64 s / 11 s / 6 s | 6,892 positions; held-out AUC 0.729 (small model) vs 0.904 (r1_N_s0) on the same 676 positions |
 | 5 | `test_no_leak.py --positions 12 --rerand 2` | 105 s | fair_fail 0, feat_fail 0, peek_differs 10 |
 
+Re-run on 2026-11-26 with the submodule at `544e59a` (same machine, 4 workers): step 1 2 s, step 2 26 passed,
+step 3 12 s with all 4 games identical action for action to the stored round-1 games, step 5 15 s with the same
+summary (fair_fail 0, feat_fail 0, peek_differs 10). Step 4 was not re-run; its shards are covered by the
+data-generation check in `results/engine/`.
+
 ---
 
 ## 11. Glossary (additions to project-intro section 8)
@@ -347,11 +395,15 @@ Measured on 2026-11-25 from a fresh clone (submodule initialised from GitHub), P
 | Configuration | a training recipe + pool; V_S (pool S), V_N (pool Nm), V_Na (pool Nm subsampled to S's size), N_sub (80% of pool Nm's games) |
 | Fair look-ahead | simulations that re-deal hidden cards and reseed dice (section 8) |
 | Game noise | the standard error of one model's score from its own 400 games (seed pairs as units), averaged over models; the sd across models expected if all were equally strong |
-| Generator | the player (seat mix) whose games make a training pool; greedy family for S, SafeGreedy family for Nm, V_N s0 with the safety mask for V1 |
+| First-generation value player | V_N s0 with the safety mask: the generator of round 2 and its head-to-head opponent |
+| Generator | the player (seat mix) whose games make a training pool; greedy family for S, SafeGreedy family for Nm, the first-generation value player for the two self-play pools |
+| Head to head | round 2's main measure: a model with the mask against the first-generation value player with the mask, 400 games |
 | Phasing player | the side whose action round it is; loses if DEFCON reaches 1 during it |
 | Policy improvement | choosing, at each decision, the option the value of the current policy rates best; here, the value player built on V of its generator's games |
 | Pool S / N / Nm | training-game seat mixes (section 6); N = Nm without the restriction on random moves |
-| Pool V1 / V2, V2 / V3 | round 2 / 3: pool V1 is generated by V_N s0 with the safety mask playing itself; V2 is the V trained on it (second generation), which generates pool V2 for V3. Not the ts-eval V1 to V3 of the proposal |
+| Pool V1 / V2, V2 / V3 | round 2 / 3: pool V1 is generated by V_N s0 with the safety mask playing itself; V2 is the V trained on it (second generation), which generates pool V2 for V3. Not the ts-eval V1 to V3 of the proposal. Round 2 made two such pools (light and full look-ahead, `results/round2/` names table); round 3 was not run |
+| Same-generation baseline | V_N s1 to s4 with the mask: the first generation retrained with other seeds, the reference for "is the second generation stronger" |
+| Search player | our own two-ply search with V or a hand-written linear evaluation at the leaves; evaluation only (`results/search_opponent/`) |
 | Seed | game seed, look-ahead samples, training seed or data set (section 7); "5 seeds" = 5 training seeds |
 | SafeGreedy | `safe_greedy_static`, the evaluation opponent (section 5) |
 | Score | win 1, draw 0.5, loss 0; "win rate" in this repo means mean score |
