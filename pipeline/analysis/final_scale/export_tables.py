@@ -213,7 +213,7 @@ def main():
          'strong-heuristic pool; only the size differs from the standard MLP 512x2. Predictions: each metric was '
          'converted to Elo by a least-squares line fitted on the 30 standard-size networks without the weak-heuristic '
          'recipes; predicted and measured values are differences to the standard-size networks of the same data '
-         '(recipe "Strong full"). The predictions were written to a timestamped, hashed appendix before any game of '
+         '(recipe "Strong full"). The predictions were frozen in a timestamped record, whose SHA-256 fingerprint was logged, before any game of '
          'these networks was analysed (`prereg/`). Measured: network-level Bradley-Terry on all 67,500 games, '
          'two-level 95% interval (single-seed networks: game noise only). Rule B (pre-registered): a prediction is '
          'right when the measured interval excludes 0 on the predicted side, wrong when it excludes 0 on the other '

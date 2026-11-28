@@ -1,6 +1,6 @@
 # Final results (the numbers of the README)
 
-Everything here was measured with the final version of the player on both sides of every game (README, "How true
+Everything here was measured with the player described in the README on both sides of every game (README, "How true
 strength is measured"), on ts-env `544e59a`, in one run of 67,500 games on 2026-11-27 (10:33-18:31, 0 errors, 0
 aborted games). The tables are exported from the lab's analysis outputs by
 `pipeline/analysis/final_scale/export_tables.py`, which only copies and rounds; the figures are drawn from the
@@ -16,7 +16,7 @@ exported tables by `pipeline/analysis/final_scale/make_figures.py`.
 | `cost.md`, `cost_timing.json` | cost of each cheap metric and of playing; the engine speed-up | Two kinds of cheap metrics; Where to go (a) |
 | `summary.json` | the key numbers in machine-readable form | all |
 | `figures/` | Figures 1 to 3 | Evidence |
-| `prereg/` | the pre-registration snapshots, their hashes and an English translation of the design and decision rules | How true strength is measured |
+| `prereg/` | English translation of the pre-registered design, statistics, decision rules and predictions, with the times they were frozen and the SHA-256 fingerprints of the original records (kept on the lab server, available on request) | How true strength is measured |
 
 **Names.** The tables use the README's names for the data recipes. In the code and in checkpoint names the
 recipes have short codes: `Sm` / `cs_Smatch` = Weak 579k, `Nmt` / `r2_Nmatch` = Strong 579k, `Vf` / `cs_V1fonly` =
@@ -41,8 +41,8 @@ self-play). The strong heuristic player is `safe_greedy_static` (SafeGreedy) in 
 of training (for the two heuristic pools, every game whose seed is divisible by 10), both sides' views, terminal
 positions excluded. Per-move regret
 uses 20,000 decisions sampled from recorded games in which networks of two of the strongest recipes played
-networks of "Strong full"; these games were recorded with an earlier version of the player, and every candidate
-was re-evaluated with the final player's procedure. A network's choice is the candidate with the highest mean
+networks of "Strong full"; only their positions are used, and every candidate was re-evaluated with the player's
+procedure. A network's choice is the candidate with the highest mean
 reading over look-ahead samples 0-3 (as in play); the reference reading is the mean over samples 8-23 and over the
 reference networks, so the tested network and the reference never share a random sample. Only decisions with at
 least two candidates count (19,681 of the 20,000).

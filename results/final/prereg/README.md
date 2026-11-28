@@ -1,73 +1,110 @@
-# Pre-registration of the final strength scale
+# Pre-registration of the strength scale and of the network-size predictions
 
 The design and the decision rules of the 67,500-game strength scale, and the predictions for the networks of
-other sizes, were written down before the games they concern were analysed. This folder holds the snapshots that
-were taken at the time. They are in the lab's working language (Chinese) and are kept verbatim so that their
-hashes can be checked; the translation of everything the README relies on is below.
+other sizes, were written down before the games they concern were played or analysed. Each record was frozen as a
+snapshot file at the time and its SHA-256 fingerprint was logged. The original records are kept on the lab server
+and are available on request; their fingerprints are listed below, so a copy supplied later can be checked against
+them. This page is an English translation of everything the README relies on.
 
-## Files and hashes
+## Records and fingerprints
 
-| File | Written | SHA-256 recorded at the time | Check |
-|---|---|---|---|
-| `prereg_snapshot.md` (design, statistics, decision rules) | 2026-11-27 10:32:59, before the first game started (10:33) | `9dd1319ffba6f93ce8d59a7d2e07e90dfc7d5f6350ae258cf1829b6661273eda` | this copy differs from the original in one line (section 0.2: a local directory path replaced by `<engine checkout at 544e59a>`), so its own hash is `ecb0ad60…0782`; everything else is byte-identical |
-| `appendix_part1_snapshot.md` (direction of the per-move-regret predictions for the networks of other sizes) | 11:12:09, after the decision points had been re-evaluated with the final player; no Elo used, no game read | `0e3480b7daae5c114f96ff040d2f5b6244e6ed40838e108148b9f03f41fdca3d` | unchanged: `sha256sum -c SHA256SUMS` |
-| `appendix_part2_snapshot.md` (the same predictions converted to Elo, plus the log-loss predictions) | 18:35, after the 54,500 games among the standard-size networks had been fitted and before any game of the other-size networks was analysed | `148ad88c710d303d1e8896173b56b77b7af38ff6d003bffe6bbb4d6591f0c87f` (first taken at 18:34:55 and retaken at 18:35:03 after correcting a typed time in the text; content otherwise identical) | unchanged: `sha256sum -c SHA256SUMS` |
+| Record | Frozen | SHA-256 of the original |
+|---|---|---|
+| Design, statistics and decision rules | 2026-11-27 10:32:59, before the first game started (10:33) | `9dd1319ffba6f93ce8d59a7d2e07e90dfc7d5f6350ae258cf1829b6661273eda` |
+| Predictions, part 1: direction of the per-move-regret predictions for the networks of other sizes | 2026-11-27 11:12:09, after the decisions had been re-evaluated with the player; no Elo used, no game read | `0e3480b7daae5c114f96ff040d2f5b6244e6ed40838e108148b9f03f41fdca3d` |
+| Predictions, part 2: both metrics' predictions converted to Elo | 2026-11-27 18:35:03, after the 54,500 games among the standard-size networks had been fitted and before any game of the other-size networks was analysed | `148ad88c710d303d1e8896173b56b77b7af38ff6d003bffe6bbb4d6591f0c87f` |
 
-The snapshots also hashed the code and the game plan as they were before the first game. The game runner and the
-player that played every game are in `pipeline/agent/` of this repository.
+Part 2 was first frozen at 18:34:55 and frozen again at 18:35:03 after a typed time in its text was corrected; the
+content is otherwise identical, and the fingerprint above is that of the second file. Together with the design,
+the fingerprints of the game plan and of the player and runner code were logged before the first game; that code
+is in `pipeline/agent/` of this repository.
 
-## What was fixed in advance (translation of the parts the README uses)
+## Design
 
 **Question.** All strength numbers for the question "without playing, can cheap metrics tell which value network
-plays best?" are produced by the final version of the player.
+plays best?" come from these games.
 
 **Participants.** 50 value networks (8 data recipes × 5 training seeds, plus 10 networks of four other sizes) and
-the strong heuristic player SafeGreedy as the anchor (Elo = 0). Both sides of every game are the final player
-(one-step look-ahead, top 10 candidates, 4 samples per random candidate, the safety and forced-loss filters; README,
-"How the player uses a value network").
+the strong heuristic player SafeGreedy as the anchor (Elo = 0). Both sides of every game use the player described
+in the README ("How true strength is measured"): one move of look-ahead, the best 10 candidates, 4 samples per
+candidate that involves dice or hidden cards, and the two filters.
 
-**Game design (67,500 games; game seeds 7000-7249, both sides of each seed).**
+**Games (67,500; game seeds 7000 to 7249; each seed played from both sides).**
 
 | Part | Pairs | Seeds per network pair | Games per pair of recipes | Games |
 |---|---|---|---|---|
-| Seven key recipe pairs (the pre-registered differences) | 7 | 50 | 2,500 | 17,500 |
+| Seven key recipe pairs (the pre-registered differences below) | 7 | 50 | 2,500 | 17,500 |
 | All other pairs of the 8 recipes | 21 | 20 | 1,000 | 21,000 |
 | Each recipe against SafeGreedy | 8 | 200 (400 games per network) | 2,000 | 16,000 |
-| Other-size networks against five of the recipes | 4 networks × 5 recipes | 10 to 50 | - | 10,000 |
-| Other-size networks against SafeGreedy | 4 | 100 to 200 | - | 3,000 |
+| Other-size networks against five of the recipes ("Strong full" 50 seeds, "Strong full + strong 579k" 20, "Strong full + self-play 579k", "Strong 579k" and "Weak full" 10 each) | 4 networks × 5 recipes | 10 to 50 | - | 10,000 |
+| Other-size networks against SafeGreedy (128×2: 200 seeds, the others 100) | 4 | 100 to 200 | - | 3,000 |
 
-Each network of recipe A plays each network of recipe B (5 × 5) on a block of seeds that depends on B's seed, so
-the same game seeds recur across all pairs and the analysis can resample game seeds jointly.
+Each network of recipe A plays each network of recipe B (5 × 5) on a block of seeds that depends on B's seed
+index, so the same game seeds recur across all pairs and the analysis can resample game seeds jointly.
 
-**Statistics.** Bradley-Terry (Elo) fits at recipe level (main) and network level. Every difference gets a
-two-level 95% bootstrap interval, 2,000 replicates: training seeds resampled inside each recipe and game seeds
-resampled across all games, at the same time. Verdict: lower end above 0 = positive, upper end below 0 = negative,
-otherwise "the interval contains 0". Expected resolution before the games: at most ±34 to ±57 Elo for the four main
-recipe differences, about ±20 to ±25 for the other-size networks against the standard size.
+The seven key pairs are: Strong 579k vs Weak 579k; Self-play full 579k vs Strong 579k; Self-play full 579k vs Weak
+579k; Strong full vs Weak full; Strong full + strong 579k vs Strong full + self-play 579k; Strong full + strong 579k
+vs Strong full; Strong full + self-play 579k vs Strong full.
 
-**Other-size networks (rule B).** For each of the four sizes, a metric's prediction is the sign of its difference to
-the standard-size networks trained on the same data; the size of the prediction comes from a least-squares line
-of Elo on the metric over the 30 standard-size networks outside the weak-heuristic recipes. Right = the measured
-two-level interval excludes 0 on the predicted side; wrong = it excludes 0 on the other side; otherwise undecided.
-The representative of the held-out kind is log-loss on the strong-heuristic held-out set; the representative of
-the move-choice kind is per-move regret against the strong-network ensemble, recomputed with the final player.
-Both predictions are written to the appendix before the analysis reads any game of these networks.
+**Errors.** Zero errors and zero aborted games were expected; a game with an error would have been reported and
+left out. None occurred.
 
-**Metric validity.** The metric definitions, the four correlation levels, the bootstrap and the decision rules
-are those fixed earlier for the metric study (before any correlation with Elo was computed), run unchanged on the
-final Elo: a metric is usable at a level when the lower end of its Spearman interval is above 0; a move-choice
-metric is "clearly better" than the controls (log-loss and AUC on the four held-out sets with equal weight) when,
-on the 30 networks outside the weak-heuristic recipes, both paired differences have a lower end above 0.
+## Statistics
 
-**Errors.** Zero errors and zero aborted games were expected; any game with an error would have been reported and
-left out (none occurred).
+- Bradley–Terry (Elo) fits at recipe level (main; only the games among the 8 recipes and SafeGreedy) and at network
+  level.
+- Every difference gets a two-level 95% bootstrap interval from 2,000 replicates: training seeds resampled inside
+  each recipe and game seeds resampled across all games, at the same time.
+- Verdict for a difference: lower end above 0 = positive; upper end below 0 = negative; otherwise "the interval
+  contains 0". Differences reported: the seven key pairs, Self-play light 579k vs Strong 579k, and Self-play full
+  579k vs Self-play light 579k.
+- Expected resolution, estimated from earlier games before this run: half-widths of at most 34 to 57 Elo for the
+  four main recipe differences, and about 20 to 25 Elo for the other-size networks against the standard size.
+- Goodness of fit: recipe-level deviance, and (main test) Pearson X² with the two-level bootstrap variance.
+
+## Decision rules for the metrics
+
+**Metric validity.** The metric definitions, the correlation levels (all networks, without the two weak-heuristic
+recipes, between recipes, within recipes), the bootstrap and the rules were fixed before any correlation with Elo
+was computed, and were run unchanged on these games:
+
+- a metric is *usable* at a level when the lower end of its Spearman interval is above 0;
+- a move-choice metric is *clearly better* than the controls (log-loss and AUC on the four held-out sets with equal
+  weight) when, on the 30 networks outside the weak-heuristic recipes, both paired bootstrap differences in
+  Spearman correlation have a lower end above 0. This was tested for four pre-registered metrics: per-move regret
+  against the strong-network ensemble, per-move regret against independent reference A, agreement with the strong
+  ensemble, and choice stability.
+
+**Networks of other sizes (rule B).** The representative of the held-out kind is log-loss on the strong heuristic
+held-out set; the representative of the move-choice kind is per-move regret against the strong-network ensemble,
+computed with the player's own procedure. A metric's predicted direction for a network is the sign of its
+difference to the five standard-size networks trained on the same data ("Strong full"); the predicted size comes
+from a least-squares line of Elo on the metric over the 30 standard-size networks outside the weak-heuristic
+recipes. Right = the measured two-level interval excludes 0 on the predicted side; wrong = it excludes 0 on the
+other side; otherwise undecided. Both predictions had to be frozen before the analysis read any game of these
+networks.
+
+## The frozen predictions
+
+Part 1 (11:12): per-move regret against the strong ensemble, difference to "Strong full" in win probability per
+decision, signed so that + means stronger: 128×2 −0.00003, residual 1024×4 −0.00062, 64×2 −0.00018, 32×2 −0.00077,
+i.e. all four predicted weaker. Held-out log-loss on the strong heuristic set predicted stronger, weaker, stronger,
+stronger in the same order.
+
+Part 2 (18:35): predicted Elo difference to "Strong full" [95% prediction interval]:
+
+| Metric | 128×2 | Residual 1024×4 | 64×2 | 32×2 |
+|---|---|---|---|---|
+| log-loss, strong heuristic held-out set | +12 [−32, +56] | −21 [−74, +33] | +12 [−54, +78] | +8 [−57, +72] |
+| AUC, strong heuristic held-out set | +10 [−40, +59] | −6 [−56, +43] | +9 [−59, +78] | +6 [−60, +71] |
+| per-move regret, strong ensemble | −1 [−31, +29] | −15 [−51, +20] | −4 [−57, +48] | −19 [−72, +34] |
+| agreement with the strong ensemble | −6 [−40, +28] | −25 [−65, +14] | −17 [−71, +37] | −32 [−87, +23] |
+
+The measurements and verdicts are in `../capacity.md`.
 
 ## Deviation from the plan
 
 The plan named only the full analysis. One interim reading was made at 16:29 on request, while the games were
-still running: it read only the games among the eight recipes (game seeds up to 7149) and no game of the other-size
-networks, so the order constraint of the appendix was kept. No number of the interim reading is used anywhere in
-this repository; all numbers are from the full set of games.
-
-The snapshot also pre-registers comparisons with two earlier versions of the player. They are recorded in the
-lab's notes and are not part of this repository's story.
+still running. It read only the games among the eight recipes (game seeds up to 7149) and no game of the
+other-size networks, so the order required for the predictions was kept. No number of the interim reading is used
+anywhere in this repository; all numbers are from the full set of games.

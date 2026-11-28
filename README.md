@@ -100,8 +100,10 @@ replays the analysis with a different sample of games and a different sample of 
 covers both the luck of the games and the luck of training. We call two recipes different only when the interval
 of their difference excludes 0.
 
-**Pre-registration.** The game design, the statistics and every decision rule were written down, and their
-SHA-256 fingerprint recorded, before the first game was played ([`results/final/prereg/`](results/final/prereg/)).
+**Pre-registration.** The game design, the statistics and every decision rule were written down, and the
+record's SHA-256 fingerprint logged, before the first game was played. The record is kept on the lab server and is
+available on request; its fingerprint and an English translation are in
+[`results/final/prereg/`](results/final/prereg/).
 
 | Data recipe | Elo [95%] | Elo of the 5 seeds | sd over seeds (Elo) |
 |---|---|---|---|

@@ -162,8 +162,9 @@ of section 5 had been fixed earlier, before any correlation with Elo was compute
 predictions of section 6.4 were added in two hashed parts: the direction given by per-move regret at 11:12 (no Elo
 used, no game read), and the Elo calibration of both metrics at 18:35, after the standard-size networks had been
 fitted and before any game of the other-size networks was analysed. One deviation: an interim reading of the
-standard-size games was made while the games were running; none of its numbers is used. Snapshots, hashes and a
-translation: `results/final/prereg/`.
+standard-size games was made while the games were running; none of its numbers is used. The original records
+are kept on the lab server and are available on request; their SHA-256 fingerprints and an English translation are
+in `results/final/prereg/`.
 
 ### 3.5 Result: the strength scale
 
