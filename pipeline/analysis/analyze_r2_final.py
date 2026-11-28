@@ -13,7 +13,7 @@ unpaired (two-level bootstrap and Welch only), marked 'cross-machine'.
 
     python analysis/analyze_r2_final.py --out-dir <dir>        # from <repo>/pipeline; game files under $APPML_DATA
 
-The tables of results/round2/ (r2_final.md / .json) were produced by this script; the game files are not in the
+The tables of history/results/round2/ (r2_final.md / .json) were produced by this script; the game files are not in the
 repository.
 """
 from __future__ import annotations

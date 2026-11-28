@@ -1,0 +1,14 @@
+# The capacity nets on the final scale (lines copied from the original job files; all on the full pool Nm).
+# small net, 3 epochs = MLP 128x2 (5 seeds), the regularised recipe of the standard 512x2 nets
+best_s0 --arch mlp --hidden 128 --depth 2 --dropout 0.3 --wd 1e-3 --epochs 3 --seed 0
+best_s1 --arch mlp --hidden 128 --depth 2 --dropout 0.3 --wd 1e-3 --epochs 3 --seed 1
+best_s2 --arch mlp --hidden 128 --depth 2 --dropout 0.3 --wd 1e-3 --epochs 3 --seed 2
+best_s3 --arch mlp --hidden 128 --depth 2 --dropout 0.3 --wd 1e-3 --epochs 3 --seed 3
+best_s4 --arch mlp --hidden 128 --depth 2 --dropout 0.3 --wd 1e-3 --epochs 3 --seed 4
+# MLP 64x2 and 32x2, one seed each
+mlp64x2_s0 --arch mlp --hidden 64 --depth 2 --seed 0
+mlp32x2_s0 --arch mlp --hidden 32 --depth 2 --seed 0
+# residual MLP 1024x4, three seeds
+res1024x4_s0 --arch resmlp --hidden 1024 --depth 4 --seed 0
+res1024x4_s1 --arch resmlp --hidden 1024 --depth 4 --seed 1
+res1024x4_s2 --arch resmlp --hidden 1024 --depth 4 --seed 2

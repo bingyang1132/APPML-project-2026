@@ -309,7 +309,7 @@ Files: `cross.md` (all 21 pairs with predicted values and residuals, source file
 - 37,800 evaluation games (plus 22,000 games generated for the full self-play pool) with 0 exceptions and 0
   aborted games.
 - The engine switch in the middle of the round changed no game (section 10 and the
-  [engine page](../engine/)): 809 round-2 games sampled after the switch were replayed on the old engine and
+  [engine page](../../../results/engine/)): 809 round-2 games sampled after the switch were replayed on the old engine and
   matched step for step, and a separate check replayed 3,998 recorded games, 2,000 SafeGreedy games and 2,800
   data-generation games with identical results.
 - The two self-play pools have the same DEFCON-loss rate for the value seat (3.5% vs 3.3%).
@@ -353,7 +353,7 @@ Files: `cross.md` (all 21 pairs with predicted values and residuals, source file
 
 - **Engine.** On 2026-11-25 at 23:18 the running jobs were stopped between games and resumed on the fast engine
   (ts-env `544e59a`, now ts-env main; same results, about 11 times faster for the value player). Every game row
-  records its engine commit. See the [engine page](../engine/).
+  records its engine commit. See the [engine page](../../../results/engine/).
 - **Machines.** Value-network outputs on the CPU nodes and the main server differ by 1 to 2 ulp. The value player
   often has exact ties between options; when the set of tied options changes, the game diverges. So games are
   only statistically equivalent across machines. Rules used: every remote block splits its seeds between the two

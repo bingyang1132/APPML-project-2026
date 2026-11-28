@@ -1,6 +1,6 @@
 #!/bin/bash
 # SafeGreedy v2 validation on the fixed engine (ts-env dd93090 or a descendant = TS_ENV_DIR, default ../../third_party/ts-env).
-# Results of the original run: <repo>/results/round1/safe_greedy_validation/summary.txt
+# Results of the original run: <repo>/history/results/round1/safe_greedy_validation/summary.txt
 # 400 games per pairing (200 seeds x both sides, seeds 5000-5199), 1000-game self-play (seeds 8000-8499), 12 workers.
 set -e
 cd "$(dirname "$0")"

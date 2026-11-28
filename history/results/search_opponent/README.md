@@ -71,7 +71,7 @@ for V.
 
 The engine was switched to the fast engine during these runs (2026-11-25, 23:15). Audit: 30 games played before
 the switch were replayed on the fast engine and 64 games played after it were replayed on the old engine; all 94
-were identical step for step, including the search values of 12,643 decisions ([engine page](../engine/)).
+were identical step for step, including the search values of 12,643 decisions ([engine page](../../../results/engine/)).
 
 ## Budget scan (against the one-step value player with the mask, seeds 7000 to 7049, both sides)
 

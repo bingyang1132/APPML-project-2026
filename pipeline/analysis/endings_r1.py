@@ -8,7 +8,7 @@ final scoring, and the mean final turn. e groups are split into the full-data V_
 
     python pipeline/analysis/endings_r1.py <games dir> [--min-n 400] > endings.md
 
-Round 1 used --min-n 200 (results/round1/endings.md).
+Round 1 used --min-n 200 (history/results/round1/endings.md).
 """
 import argparse, glob, json, statistics as st
 from collections import defaultdict

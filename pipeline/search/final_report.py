@@ -1,4 +1,4 @@
-"""Numbers of the search-opponent write-up (results/round2/): every group, seed-range filtered, a/b halves merged.
+"""Numbers of the search-opponent write-up (history/results/round2/): every group, seed-range filtered, a/b halves merged.
 
     python search/final_report.py [--json <out.json>]      # from <repo>/pipeline; game files under $APPML_DATA/search
 

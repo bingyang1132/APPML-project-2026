@@ -1,0 +1,6 @@
+{
+ "r1_N_s0|cpu1_rows_per_s": 7590.009810403796,
+ "r1_N_s0|gpu_rows_per_s": 618846.731144157,
+ "cap_best_s0|cpu1_rows_per_s": 18246.470842232815,
+ "cap_best_s0|gpu_rows_per_s": 705086.5905568503
+}

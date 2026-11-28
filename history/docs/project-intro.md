@@ -184,7 +184,7 @@ python tools/viz.py --open --agents greedy safe_random
 
 ts-eval asks how to make this game *evaluable*: how to score a single decision when no ground truth exists, and
 how to train a language model on that score. The full story is in the technical report,
-[`third_party/ts-eval/report/ts_eval_report.md`](../third_party/ts-eval/report/ts_eval_report.md). The parts
+[`third_party/ts-eval/report/ts_eval_report.md`](../../third_party/ts-eval/report/ts_eval_report.md). The parts
 that matter for us:
 
 **Three oracles, two rejected.** To score a decision you need a value for every legal option.

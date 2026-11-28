@@ -305,7 +305,7 @@ game has been found: 3,998 recorded games replayed, 2,000 SafeGreedy games on bo
 games with byte-identical shards, a 300-game clone differential test, 300 games of observation digests, and the
 ts-env tests (822 passed). Round 2 switched engines between games on 2026-11-25 at 23:18; every game row records
 its engine. Merged into ts-env main on 2026-11-26; the submodule is pinned there. Details:
-[`results/engine/`](../results/engine/). Wall-clock times are not comparable across the switch.
+[`results/engine/`](../../results/engine/). Wall-clock times are not comparable across the switch.
 
 ---
 
