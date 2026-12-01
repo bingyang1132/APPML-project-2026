@@ -13,6 +13,11 @@ exported tables by `pipeline/analysis/final_scale/make_figures.py`.
 | `metric_validity.md` | Spearman correlation of 21 cheap metrics with Elo at four levels, the noise ceiling, the pre-registered confirmatory test, the post-hoc comparison with the best held-out metric | Evidence (i) to (iii) |
 | `network_metrics.csv` | every metric and the Elo of each of the 40 standard-size networks (the input of the correlations and the figures) | same |
 | `capacity.md` | predictions for the networks of other sizes, written before their games were analysed, the measurements, the pre-registered verdicts, the direct scores | Evidence (iv) |
+| `played_out_judge.md` | per-move regret and four other move-level metrics against the played-out judge: Spearman correlations at all levels, the network-size verdicts and Elo predictions, the training-length variants, the noise of the judge, and the same with 8 or 16 playouts | Evidence (v), Why |
+| `played_out_judge_networks.csv` | every network's played-out-judge metrics and network-reference regret next to its Elo (73 networks: the 50, independent reference B and the follow-up networks; only differences in the played-out-judge regret are meaningful) | same |
+| `training_length.md` | per-epoch train / held-out log-loss of the networks trained on the data of "Strong full", and the games of the training-length variants against "Strong full" | Evidence (vi) |
+| `reference_bias.md` | per-move regret of the other-size networks under six references, the decisions where two ensembles choose differently, and how often two networks make the same choice | Why |
+| `followup_summary.json` | the key numbers of the three follow-up tables in machine-readable form | Evidence (v), (vi) |
 | `cost.md`, `cost_timing.json` | cost of each cheap metric and of playing; the engine speed-up | Two kinds of cheap metrics; Where to go (a) |
 | `summary.json` | the key numbers in machine-readable form | all |
 | `figures/` | Figures 1 to 3 | Evidence |
@@ -46,6 +51,13 @@ procedure. A network's choice is the candidate with the highest mean
 reading over look-ahead samples 0-3 (as in play); the reference reading is the mean over samples 8-23 and over the
 reference networks, so the tested network and the reference never share a random sample. Only decisions with at
 least two candidates count (19,681 of the 20,000).
+
+**The follow-up** (2026-11-28; `played_out_judge.md`, `training_length.md`, `reference_bias.md`,
+`played_out_judge_networks.csv`, `followup_summary.json`) was run after the tables above, with its analysis fixed in
+advance (`prereg/`). Its tables are exported by `pipeline/analysis/why_deeper/export_followup.py` from the outputs
+of the scripts next to it (`pipeline/run_why_deeper.sh` runs them in order). It adds new games only for the
+training-length variants (4,000 games against "Strong full", 0 errors); the played-out judge uses the same 19,681
+decisions as per-move regret, and Elo comes from the final scale.
 
 **Strength numbers come from these games only.** The earlier rounds of the project (`history/`) used earlier
 versions of the player and are not comparable.

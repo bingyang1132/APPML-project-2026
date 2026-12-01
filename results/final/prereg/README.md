@@ -108,3 +108,52 @@ The plan named only the full analysis. One interim reading was made at 16:29 on 
 still running. It read only the games among the eight recipes (game seeds up to 7149) and no game of the
 other-size networks, so the order required for the predictions was kept. No number of the interim reading is used
 anywhere in this repository; all numbers are from the full set of games.
+
+## Follow-up: the played-out judge and the training-length variants (2026-11-28)
+
+The follow-up behind evidence (v) and (vi) of the README was pre-registered in the same way. Its record was frozen
+after the playouts, the export of the networks' look-ahead inputs and the games of the training-length variants
+had been started, but before any of their results was read. A short addition was frozen eight minutes later; by
+then only the results that use existing data (the other references and the agreement rates of
+`../reference_bias.md`) had been read, no playout and no new game.
+
+| Record | Frozen | SHA-256 of the original |
+|---|---|---|
+| Questions, the judge, the metrics, the decision rules, the new games | 2026-11-28 00:58 | `120420d763326500513424449ed27d3b2b5a9385676150d6499fa97cf424b2df` |
+| Addition: structure of the networks' move-level errors; which side the network reference takes where two ensembles choose differently | 2026-11-28 01:06 | `29863603c901426b66777a7e9b8d8df41d1c6711934c38c286fe539786bca61c` |
+
+**The judge.** The 19,681 decisions of per-move regret (choice pool of at least two candidates). Every candidate of
+the choice pool is played out, none is pre-selected by any network. Playout r: re-deal what the mover cannot see
+from the mover's point of view (the same method the player uses for its own samples, seeded by the decision and r
+but not by the candidate), reseed the dice, play the candidate, then the strong heuristic player plays both sides to
+the end. 32 playouts per candidate, the same seeds for every candidate of a decision. The judge value is the mover's
+mean result. Value-player playouts were measured at 114 to 339 CPU-seconds each and ruled out.
+
+**Metrics.** Two main metrics: per-move regret against the judge (judge maximum minus the judge value of the
+network's choice, the choice made on look-ahead samples 0 to 3 as in play) and the move-value-difference error (the
+mean squared difference between the network's and the judge's values of the candidates, each centred on its mean
+over the decision). Reported but not used for the verdict: the candidate rank correlation with the judge, the share
+of clearly separated candidate pairs ordered right, and the advantage of the move actually played against the
+actual game result.
+
+**Statistics.** Spearman correlation with the final-scale Elo between recipes, within recipes and over all 40
+standard-size networks, with 1,000 joint bootstrap replicates (decisions resampled by game, Elo draws, networks),
+exactly as for the original metrics. Network size: the metric difference of each other-size network to the five
+"Strong full" networks, with an interval from resampling the decisions by game. Right = that interval excludes 0 on
+the side of the measured difference; wrong = on the other side; otherwise undecided; the residual network, whose
+measured interval contains 0, is reported only.
+
+**Decision rule for the answer.** "Holds, and is reliable everywhere tested" if a main metric is usable between and
+within recipes (lower ends above 0) and judges at least two of the three smaller networks right and none wrong;
+"partly" if only some levels or cases hold; "does not hold" if it is not usable within recipes or judges a size
+backwards. Per-move regret against the judge met the first rule.
+
+**New games.** Each training-length variant against the five "Strong full" networks on the grid of the other-size
+networks of the final scale (500 games per network): the 512×2 trained for 1 epoch (3 seeds, two of them newly
+trained with the unchanged training script), the 128×2 trained for 6 epochs, and the 2048×2 trained for 1 epoch with
+dropout 0.5, 2,500 games. Reading rule: if the 1-epoch 512×2 is clearly stronger than "Strong full" and cannot be
+told apart from the 128×2, the size effect is a training-length effect; if it cannot be told apart from "Strong
+full" and is clearly weaker than the 128×2, it is not; any other outcome is described as it is (it came out clearly
+stronger than both). Added after these games had been read (and
+marked so in `../training_length.md`): two more seeds of the 2048×2 and a second standard 512×2 as a control, 1,500
+games.
