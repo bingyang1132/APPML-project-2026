@@ -2,8 +2,9 @@
 
 Bingyang Liu, Aditi Ajith Pujar, Daniel Dubose, Nicholas Watanabe
 
-Type II project (type of analysis). Report draft, 2026-11-28; the final report is due 2026-12-07. Every number is
-from `results/final/` of this repository; the file is named where a number first appears.
+Type II project (type of analysis). Report draft, updated 2026-12-01 with the follow-up (sections 4.2, 6.5, 6.6);
+the final report is due 2026-12-07. Every number is from `results/final/` of this repository; the file is named
+where a number first appears.
 
 ## 1. Introduction
 
@@ -84,6 +85,11 @@ On the data of "Strong full" we also trained networks of four other sizes with t
 MLP 128×2 (5 seeds), MLP 64×2 (1 seed), MLP 32×2 (1 seed), and a residual network with four hidden layers of
 1,024 units, layer normalisation and residual connections (3 seeds). The training script for these reproduces the
 standard network exactly when given the standard size and seed 0. That makes 10 more networks.
+
+*Training-length variants* (follow-up, not among the 50 and not on the Elo scale): with the same script and data,
+the standard 512×2 trained for 1 epoch (3 seeds), an MLP 2048×2 with dropout 0.5 trained for 1 epoch (3 seeds),
+and the 128×2 trained for 6 epochs (1 seed), plus a second standard 512×2 as a control. Their strength was
+measured in separate games against the five "Strong full" networks (section 6.6).
 
 ## 3. How true strength is measured
 
@@ -222,7 +228,16 @@ and the reference's readings of the candidates; and four other references: the s
 network's whole recipe, the five 128×2 networks (independent reference A; they had not played when the reference
 was defined), five networks of a recipe that is not on the scale (independent reference B), and the population of
 all other recipes' networks. A further pre-registered metric without a reference, choice stability (how often the
-network makes the same choice on different look-ahead samples), is reported in `metric_validity.md`.
+network makes the same choice on different look-ahead samples), is reported in `metric_validity.md`. All these
+references are made of networks; we call the main one the *network reference*.
+
+*The played-out judge* (follow-up, pre-registered separately; `played_out_judge.md`, `prereg/`). The reference can
+also be the game itself. Every candidate of the 19,681 decisions was played to the end of the game 32 times: re-deal
+what the mover cannot see, reseed the dice, play the candidate, and let SafeGreedy play both sides to the end. All
+candidates of a decision share the same 32 deals and dice. A candidate's judge value is the mover's mean result,
+and per-move regret against the judge is computed exactly as above. Playout noise raises the judge's maximum
+equally for every network, so only differences between networks are meaningful. Two further metrics against the
+judge were fixed as main metrics with it (the move-value-difference error, section 7) and three as exploratory.
 
 ### 4.3 Cost
 
@@ -230,6 +245,7 @@ network makes the same choice on different look-ahead samples), is reported in `
 |---|---|---|
 | held-out metrics | none | about 1 GPU-second (about 640,000 positions at about 620,000 per second) |
 | per-move regret | rebuilding the 20,000 decisions and scoring them with the reference: about 10 core-hours | about 1 CPU core-minute (about 450,000 positions at 7,600 per second on one core) |
+| per-move regret, played-out judge | 4,276,512 playouts, about 253 core-hours | under a minute |
 | playing, 2,000 games | none | about 31 core-hours (55 CPU-seconds per game) |
 
 Per network, per-move regret is about 2,000 times cheaper than a 2,000-game comparison, and held-out metrics are
@@ -264,9 +280,15 @@ their lower ends above 0.
 
 ### 6.1 Answer
 
-No. For the 50 networks and the player studied here, cheap metrics cannot reliably pick out the strongest network.
-Each kind works only within a limited range, fails outside it, and both underestimate how large the differences in
-strength are.
+Accuracy metrics cannot; per-move regret can, provided its reference is the game played out and not other networks.
+Held-out log-loss, AUC, Brier score and calibration error depend on the held-out set between recipes and carry no
+signal within a recipe (6.2). Per-move regret with the network reference works between and, weakly, within recipes
+(6.3) but judges networks of other sizes backwards (6.4). Per-move regret with the played-out judge works at both
+levels and gets the other sizes and training lengths right (6.5, 6.6), at a one-time cost of about 253 core-hours.
+Each cheap metric therefore has a range of validity (section 8, table), and the evidence for the played-out judge
+has limits: three of the variants are single networks, its within-recipe interval only just excludes 0, it
+overestimates the gaps, it is defined by SafeGreedy finishing the game, and everything was measured in one game,
+with fully connected networks and a one-move look-ahead.
 
 ### 6.2 Kind 1 depends on the held-out set and is blind within a recipe
 
@@ -284,7 +306,7 @@ the networks trained on the weak heuristic player's games predict its games best
 metric's interval contains 0; `metric_validity.md`). The five "Strong full" networks, for example, have AUC between
 0.9040 and 0.9045 and Elo between 615 and 659 (Figure 2).
 
-### 6.3 Per-move regret works at both levels, for networks of one size
+### 6.3 Per-move regret with the network reference works at both levels, for networks of one size
 
 | Metric | between recipes | within recipes | same-recipe pairs ordered right |
 |---|---|---|---|
@@ -301,7 +323,7 @@ regret against independent reference A. Choice stability, the fourth pre-registe
 reversed). Compared after the fact with the best held-out metric (log-loss on the strong heuristic games), regret
 is ahead within recipes by +0.46 [+0.02, +0.78] and level with it between recipes (−0.02 [−0.05, +0.07]).
 
-### 6.4 When the network size changes, per-move regret gets the direction wrong
+### 6.4 When the network size changes, per-move regret with the network reference gets the direction wrong
 
 Prediction procedure (pre-registered): fit Elo against the metric by least squares on the 30 standard-size
 networks outside the weak-heuristic recipes, apply the line to the other-size networks, and report the difference
@@ -322,32 +344,88 @@ log-loss predicted the right direction but about a third of the size. Both predi
 is not (Figure 3). Both metrics underestimate all four (`capacity.md`). The 64×2 and 32×2 networks have one seed
 each, so their intervals contain only game noise.
 
+### 6.5 With the played-out judge, per-move regret also gets the network size right
+
+| Metric (`played_out_judge.md`) | between recipes | within recipes |
+|---|---|---|
+| per-move regret, played-out judge (main) | +0.98 [+0.81, +0.98] | +0.58 [+0.03, +0.74] |
+| move-value-difference error, played-out judge (main) | −0.02 [−0.19, +0.17] | +0.20 [−0.21, +0.52] |
+| per-move regret, network reference (same decisions and bootstrap) | +0.95 [+0.90, +1.00] | +0.57 [+0.04, +0.85] |
+
+These intervals come from the follow-up's joint bootstrap (decisions resampled by game), so the network-reference
+row differs slightly from section 6.3. Within recipes the two regrets are level (paired difference +0.01
+[−0.42, +0.23]). For the other sizes the follow-up used a stricter rule, fixed before any judge value was read: a
+verdict counts only when the interval of the metric's own difference to "Strong full" excludes 0.
+
+| Network | Measured [95%] | Played-out judge: predicted Elo, verdict | Network reference: predicted Elo, verdict |
+|---|---|---|---|
+| 128×2 (5 seeds) | +24 [+2, +46] | +58, right | −1, undecided |
+| 64×2 (1 seed) | +42 [+18, +66] | +62, right | −4, wrong |
+| 32×2 (1 seed) | +46 [+23, +69] | +62, right | −19, wrong |
+| residual 1024×4 (3 seeds) | +25 [−1, +52] | +41, not judged | −15, not judged |
+
+By the pre-registered rule for the follow-up's answer (a main metric usable at both levels, at least two of the
+three smaller networks right and none wrong), per-move regret against the judge holds. It overestimates the gaps
+(+58 against +24 for the 128×2), and with 16 playouts per candidate its within-recipe interval already contains 0
+(+0.49 [−0.20, +0.68]).
+
+### 6.6 The smaller networks were stronger because the standard network is over-trained
+
+The standard 512×2 keeps its second epoch because its held-out log-loss rises in the third (0.389 to 0.392 at the
+kept epoch). Trained for 1 epoch it reaches 0.383, as low as the 128×2 after 3 epochs (`training_length.md`). Games
+of the variants against the five "Strong full" networks (500 per network, the grid of the other-size networks; Elo
+from the head-to-head score, on which the 128×2 measures +17):
+
+| Network | Seeds | Elo vs "Strong full" [95%] | Played-out judge predicted | Network reference predicted |
+|---|---|---|---|---|
+| 128×2, 3 epochs | 5 | +17 [+5, +30] | +58 | −1 |
+| 512×2, 1 epoch | 3 | +57 [+39, +75] | +63 | +11 |
+| 2048×2, 1 epoch | 3 (2 added after the first games were read) | +68 [+52, +86] | +70 | +15 |
+| 128×2, 6 epochs | 1 | −16 [−43, +13] | +25 | −14 |
+| second standard 512×2 (control) | 1 | −8 [−36, +22] | | |
+
+The 1-epoch 512×2 beats the 128×2 by +40 [+19, +61]; the 6-epoch 128×2 is 33 Elo [−62, −4] below the 3-epoch one;
+the 1-epoch 2048×2 and 512×2 are level (+11 [−11, +35]). The size effect of section 6.4 is a training-length effect.
+The played-out judge gets both 1-epoch networks right and the 6-epoch 128×2's loss against the 3-epoch one
+(predicted −33, measured −33); the 6-epoch network's own interval against "Strong full" contains 0, so it is not
+judged. Held-out log-loss points the same way for these comparisons. The network reference gets the two 1-epoch
+networks right, so its failure in 6.4 is specific to the narrower networks.
+
 ## 7. Discussion: why the two kinds behave this way
 
-This section is a reading of the evidence, not a tested claim; section 9 lists the two questions it leaves.
+This section is a reading of the evidence; the parts about the reference and about training length were tested in
+the follow-up (6.5, 6.6, `reference_bias.md`), the rest was not. Section 9 lists what it leaves open.
 
 Kind 1 measures how accurate the win probability is on average, over many positions from many games. Most of that
 accuracy is about telling apart positions that differ a lot. The player uses only the order of a few candidates
 inside one position, whose resulting positions are nearly the same, and the differences that decide are small:
 the strongest networks lose about 0.004 win probability per decision against the reference. A network can be
 accurate on average and still order these near-ties badly, and which positions the held-out set contains decides
-which errors count. That fits section 6.2.
+which errors count. That fits section 6.2. Accuracy fails even move by move: the move-value-difference error (how
+well a network predicts the judge's differences between the candidates of a decision) has no signal between
+recipes (6.5). The judge's gap between its two best candidates is typically 0.016 win probability, measured with a
+standard error of 0.069, so that error mostly reflects how spread out a network's readings are. What tracks playing
+is whether the network picks the right candidate.
 
-Kind 2 measures the order directly, which is why it tracks playing within a network size. But it measures
-agreement with a reference, not with the truth: a network that orders candidates the way the reference does scores
-well. All networks of the main reference have the standard size, so a network of another size that orders
-candidates differently, and in games better, is scored as worse; that fits section 6.4. Read after the fact, the
-population reference, which includes the 128×2 networks, predicts all four other-size networks to be stronger
-(+15, +42, +38, +18; `capacity.md`). This is consistent with the reading but is not independent evidence for it.
+Kind 2 measures that choice directly, which is why it tracks playing within a network size. With the network
+reference, though, it measures agreement with other networks, not with the game, and all networks of the main
+reference have the standard size. On the 21% of decisions where the five 128×2 networks and the five "Strong full"
+networks choose differently, the network reference prefers the 128×2 choice 38% of the time and the played-out
+judge 52% [50%, 54%], about even (`reference_bias.md`). The sizes learn nearly the same function (a 128×2 and a
+512×2 on the same data choose the same candidate at 64.5% of the decisions, two seeds of the 512×2 at 65.4%), and
+the real difference between them, which is how over-trained they are (6.6), is small enough for the reference's
+lean towards its own members' choices to outweigh it; that fits 6.4. The played-out judge and a reference of
+residual networks have no such lean and get the direction right.
 
-Both kinds turn metric differences into Elo through a line fitted on networks that differ in their data. Networks
-that differ in size need not lie on that line, which would explain why both underestimate them.
+Every metric here turns differences into Elo through a line fitted on networks that differ in their data. Networks
+that differ in size or training length need not lie on that line: kind 1 and the network reference underestimate
+their gaps, the played-out judge overestimates them, so only the direction of such a prediction can be trusted.
 
 ## 8. Where to go
 
-Where no cheap metric is valid, the only way to compare networks is to play them, so the speed of evaluation is
-the bottleneck. Fields without a good cheap metric are in the same position, and there making evaluation itself
-faster becomes a research direction.
+A cheap metric can be trusted only inside the range where it has been checked against games, and setting or
+re-checking that range takes games, so the speed of playing stays the bottleneck. Fields without a good cheap metric
+are in the same position, and there making evaluation itself faster becomes a research direction.
 
 **(a) Make playing cheaper.** Three engine changes make copying a game state, which the player does about 22 times
 per decision, cheap; no rule and no random draw changes. On 15 recorded games replayed on both engines, a game
@@ -357,31 +435,28 @@ taken about 3.6 days (extrapolated, not measured).
 
 **(b) Use each cheap metric only within its range.**
 
-| Comparison | Kind 1 (held-out) | Kind 2 (per-move regret) |
-|---|---|---|
-| recipes of one network size | yes, if the held-out set comes from the right games (here, the strong heuristic player's) | yes |
-| networks of one recipe | no | yes (ρ = +0.57) |
-| networks of different sizes | direction only, gap underestimated | no |
+| Comparison | Kind 1 (held-out) | Per-move regret, network reference | Per-move regret, played-out judge |
+|---|---|---|---|
+| recipes of one network size | yes, if the held-out set comes from the right games (here, the strong heuristic player's) | yes | yes |
+| networks of one recipe | no | weakly (ρ = +0.57) | weakly (ρ = +0.58, lower end +0.03) |
+| networks of different size or training length | direction only, gap underestimated | wrong for the narrower networks | direction right, gap overestimated |
 
-Everything outside these ranges has to be played.
+Everything outside these ranges has to be played. The judge's one-time cost (about 253 core-hours) equals about
+eight 2,000-game comparisons.
 
 **(c) Train on what kind 2 measures.** A ranking loss over the candidates of a decision (for example a pairwise
 loss in the style of RankNet; Burges et al., 2005) instead of a loss on each position's result.
 
 ## 9. Open Questions
 
-Being worked on:
-
-- Move-level accuracy against real outcomes: does a network predict how much a move changes the win probability,
-  measured by games played on from that point, and does this accuracy track playing strength at both levels and
-  across sizes?
-- Why networks of different size, trained on the same data, play differently enough that per-move regret fails
-  across sizes: incomplete training or overfitting, a reference that favours networks like itself, different
-  learned functions, or smoother readings of smaller networks that order near-ties better.
-
-Possible next steps:
-
-- Does a ranking loss make a stronger player?
+- Does a different training objective (a ranking loss, or training on the positions that follow each candidate)
+  make accuracy metrics valid again, and does it make a stronger player?
+- Does the played-out judge depend on who finishes the game? Playouts by the value player itself (114 to 339
+  CPU-seconds each) were not run.
+- How can the within-recipe signal be made reliable (more playouts, better-chosen decisions)?
+- Do the size and training-length results hold with more seeds (64×2, 32×2 and the 6-epoch 128×2 are single
+  networks) and on other data?
+- Why does the network reference lean against the narrower networks but not against the 1-epoch 512×2?
 - How should a held-out set be chosen so that it is known in advance to be trustworthy?
 - How large is the noise of the evaluation itself (differences between candidates against the sampling error of
   the look-ahead), and what does reducing it gain? Not yet measured for the player used here.
@@ -415,4 +490,5 @@ Possible next steps:
 
 ## Appendix B. Reproducing
 
-See the README, section "Reproducing", and `pipeline/run_final_scale.sh`.
+See the README, section "Reproducing", `pipeline/run_final_scale.sh` and, for the follow-up,
+`pipeline/run_why_deeper.sh`.

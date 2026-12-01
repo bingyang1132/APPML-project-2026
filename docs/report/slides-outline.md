@@ -1,5 +1,10 @@
 # Slide outline: Same AUC, Different Player (presentation 2026-12-03)
 
+**Superseded in part.** This outline was written before the follow-up (README, evidence v and vi). Slide 8's
+answer, slide 13's range table and slide 14's "in progress" items are replaced by the README's final Answer and
+its range table: accuracy metrics cannot pick the strongest network; per-move regret can,
+provided its judge is the game played out rather than other networks. The rest of the outline stands.
+
 One point per slide. "Shows" lists the figure or table and the numbers on it; every number is in `results/final/`.
 14 slides for a talk of about 12 minutes.
 
