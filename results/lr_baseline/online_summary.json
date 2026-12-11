@@ -1,0 +1,61 @@
+{
+ "a": {
+  "opponent": "safe_greedy_static",
+  "rules": "none",
+  "games": 200,
+  "valid_games": 200,
+  "aborted_or_error": 0,
+  "score_pct": 73.5,
+  "ci95_pct": [
+   67.5,
+   79.5
+  ],
+  "ci_method": "bootstrap over game seeds (a seed = both sides), 2000 resamples",
+  "score_by_side_pct": {
+   "USSR": 76.0,
+   "USA": 71.0
+  },
+  "wins": 147,
+  "draws": 0,
+  "losses": 53,
+  "own_immediate_losses": 45,
+  "opponent_immediate_losses": 18,
+  "mean_final_turn": 6.29,
+  "game_end_reasons": {
+   "victory_points": 112,
+   "defcon": 47,
+   "held_scoring_card": 16,
+   "wargames": 4,
+   "final_scoring": 20,
+   "europe_control": 1
+  }
+ },
+ "c": {
+  "opponent": "greedy",
+  "rules": "none",
+  "games": 200,
+  "valid_games": 200,
+  "aborted_or_error": 0,
+  "score_pct": 99.5,
+  "ci95_pct": [
+   98.5,
+   100.0
+  ],
+  "ci_method": "bootstrap over game seeds (a seed = both sides), 2000 resamples",
+  "score_by_side_pct": {
+   "USSR": 100.0,
+   "USA": 99.0
+  },
+  "wins": 199,
+  "draws": 0,
+  "losses": 1,
+  "own_immediate_losses": 1,
+  "opponent_immediate_losses": 134,
+  "mean_final_turn": 3.5,
+  "game_end_reasons": {
+   "defcon": 134,
+   "victory_points": 65,
+   "held_scoring_card": 1
+  }
+ }
+}

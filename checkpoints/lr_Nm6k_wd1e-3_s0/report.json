@@ -1,0 +1,404 @@
+{
+ "files": [
+  "runs/data/positions/Nm_6k\\pos_5000000.npz",
+  "runs/data/positions/Nm_6k\\pos_5000100.npz",
+  "runs/data/positions/Nm_6k\\pos_5000200.npz",
+  "runs/data/positions/Nm_6k\\pos_5000300.npz",
+  "runs/data/positions/Nm_6k\\pos_5000400.npz",
+  "runs/data/positions/Nm_6k\\pos_5000500.npz",
+  "runs/data/positions/Nm_6k\\pos_5000600.npz",
+  "runs/data/positions/Nm_6k\\pos_5000700.npz",
+  "runs/data/positions/Nm_6k\\pos_5000800.npz",
+  "runs/data/positions/Nm_6k\\pos_5000900.npz",
+  "runs/data/positions/Nm_6k\\pos_5001000.npz",
+  "runs/data/positions/Nm_6k\\pos_5001100.npz",
+  "runs/data/positions/Nm_6k\\pos_5001200.npz",
+  "runs/data/positions/Nm_6k\\pos_5001300.npz",
+  "runs/data/positions/Nm_6k\\pos_5001400.npz",
+  "runs/data/positions/Nm_6k\\pos_5001500.npz",
+  "runs/data/positions/Nm_6k\\pos_5001600.npz",
+  "runs/data/positions/Nm_6k\\pos_5001700.npz",
+  "runs/data/positions/Nm_6k\\pos_5001800.npz",
+  "runs/data/positions/Nm_6k\\pos_5001900.npz",
+  "runs/data/positions/Nm_6k\\pos_5002000.npz",
+  "runs/data/positions/Nm_6k\\pos_5002100.npz",
+  "runs/data/positions/Nm_6k\\pos_5002200.npz",
+  "runs/data/positions/Nm_6k\\pos_5002300.npz",
+  "runs/data/positions/Nm_6k\\pos_5002400.npz",
+  "runs/data/positions/Nm_6k\\pos_5002500.npz",
+  "runs/data/positions/Nm_6k\\pos_5002600.npz",
+  "runs/data/positions/Nm_6k\\pos_5002700.npz",
+  "runs/data/positions/Nm_6k\\pos_5002800.npz",
+  "runs/data/positions/Nm_6k\\pos_5002900.npz",
+  "runs/data/positions/Nm_6k\\pos_5003000.npz",
+  "runs/data/positions/Nm_6k\\pos_5003100.npz",
+  "runs/data/positions/Nm_6k\\pos_5003200.npz",
+  "runs/data/positions/Nm_6k\\pos_5003300.npz",
+  "runs/data/positions/Nm_6k\\pos_5003400.npz",
+  "runs/data/positions/Nm_6k\\pos_5003500.npz",
+  "runs/data/positions/Nm_6k\\pos_5003600.npz",
+  "runs/data/positions/Nm_6k\\pos_5003700.npz",
+  "runs/data/positions/Nm_6k\\pos_5003800.npz",
+  "runs/data/positions/Nm_6k\\pos_5003900.npz",
+  "runs/data/positions/Nm_6k\\pos_5004000.npz",
+  "runs/data/positions/Nm_6k\\pos_5004100.npz",
+  "runs/data/positions/Nm_6k\\pos_5004200.npz",
+  "runs/data/positions/Nm_6k\\pos_5004300.npz",
+  "runs/data/positions/Nm_6k\\pos_5004400.npz",
+  "runs/data/positions/Nm_6k\\pos_5004500.npz",
+  "runs/data/positions/Nm_6k\\pos_5004600.npz",
+  "runs/data/positions/Nm_6k\\pos_5004700.npz",
+  "runs/data/positions/Nm_6k\\pos_5004800.npz",
+  "runs/data/positions/Nm_6k\\pos_5004900.npz",
+  "runs/data/positions/Nm_6k\\pos_5005000.npz",
+  "runs/data/positions/Nm_6k\\pos_5005100.npz",
+  "runs/data/positions/Nm_6k\\pos_5005200.npz",
+  "runs/data/positions/Nm_6k\\pos_5005300.npz",
+  "runs/data/positions/Nm_6k\\pos_5005400.npz",
+  "runs/data/positions/Nm_6k\\pos_5005500.npz",
+  "runs/data/positions/Nm_6k\\pos_5005600.npz",
+  "runs/data/positions/Nm_6k\\pos_5005700.npz",
+  "runs/data/positions/Nm_6k\\pos_5005800.npz",
+  "runs/data/positions/Nm_6k\\pos_5005900.npz"
+ ],
+ "positions": 191924,
+ "train": 172442,
+ "held_out": 19482,
+ "seeds": {
+  "subset": 0,
+  "init": 0,
+  "order": 0
+ },
+ "train_games": 5395,
+ "epochs": [
+  {
+   "n": 19482,
+   "logloss": 0.4873,
+   "brier": 0.1625,
+   "auc": 0.8424,
+   "base_rate": 0.5,
+   "train_logloss": 0.5803,
+   "epoch": 1
+  },
+  {
+   "n": 19482,
+   "logloss": 0.4788,
+   "brier": 0.1602,
+   "auc": 0.8461,
+   "base_rate": 0.5,
+   "train_logloss": 0.4633,
+   "epoch": 2
+  },
+  {
+   "n": 19482,
+   "logloss": 0.4779,
+   "brier": 0.1601,
+   "auc": 0.8463,
+   "base_rate": 0.5,
+   "train_logloss": 0.4529,
+   "epoch": 3
+  }
+ ],
+ "best_logloss": 0.4779,
+ "best_epoch": 3,
+ "by": {
+  "turn1-2": {
+   "n": 5852,
+   "logloss": 0.5417,
+   "brier": 0.1838,
+   "auc": 0.7965,
+   "base_rate": 0.5
+  },
+  "turn3-4": {
+   "n": 4620,
+   "logloss": 0.4455,
+   "brier": 0.1477,
+   "auc": 0.8693,
+   "base_rate": 0.5
+  },
+  "turn5-6": {
+   "n": 3856,
+   "logloss": 0.4241,
+   "brier": 0.1407,
+   "auc": 0.8821,
+   "base_rate": 0.5
+  },
+  "turn7-10": {
+   "n": 5154,
+   "logloss": 0.4746,
+   "brier": 0.1589,
+   "auc": 0.8506,
+   "base_rate": 0.5
+  }
+ },
+ "minutes": 0.1,
+ "extra": {
+  "seeds": {
+   "subset": 0,
+   "init": 0,
+   "order": 0
+  },
+  "recipe": {
+   "epochs": 3,
+   "bs": 2048,
+   "lr": 0.001,
+   "hidden": 512,
+   "depth": 0,
+   "dropout": 0.3,
+   "wd": 0.001,
+   "holdout_mod": 10,
+   "keep_terminal": false,
+   "train_games": null,
+   "train_frac": null
+  },
+  "files": [
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000000.npz",
+    "bytes": 1486579
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000100.npz",
+    "bytes": 1548296
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000200.npz",
+    "bytes": 1498414
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000300.npz",
+    "bytes": 1599112
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000400.npz",
+    "bytes": 1419903
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000500.npz",
+    "bytes": 1437451
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000600.npz",
+    "bytes": 1533468
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000700.npz",
+    "bytes": 1501753
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000800.npz",
+    "bytes": 1521160
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5000900.npz",
+    "bytes": 1512006
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001000.npz",
+    "bytes": 1474129
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001100.npz",
+    "bytes": 1383707
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001200.npz",
+    "bytes": 1628851
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001300.npz",
+    "bytes": 1477608
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001400.npz",
+    "bytes": 1521617
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001500.npz",
+    "bytes": 1333533
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001600.npz",
+    "bytes": 1455373
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001700.npz",
+    "bytes": 1441640
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001800.npz",
+    "bytes": 1484365
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5001900.npz",
+    "bytes": 1407357
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002000.npz",
+    "bytes": 1468426
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002100.npz",
+    "bytes": 1498104
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002200.npz",
+    "bytes": 1465133
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002300.npz",
+    "bytes": 1444248
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002400.npz",
+    "bytes": 1630694
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002500.npz",
+    "bytes": 1377651
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002600.npz",
+    "bytes": 1463417
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002700.npz",
+    "bytes": 1415371
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002800.npz",
+    "bytes": 1583580
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5002900.npz",
+    "bytes": 1368277
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003000.npz",
+    "bytes": 1523767
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003100.npz",
+    "bytes": 1448824
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003200.npz",
+    "bytes": 1532002
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003300.npz",
+    "bytes": 1557030
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003400.npz",
+    "bytes": 1452427
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003500.npz",
+    "bytes": 1419961
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003600.npz",
+    "bytes": 1575341
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003700.npz",
+    "bytes": 1476441
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003800.npz",
+    "bytes": 1489449
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5003900.npz",
+    "bytes": 1455575
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004000.npz",
+    "bytes": 1499484
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004100.npz",
+    "bytes": 1529285
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004200.npz",
+    "bytes": 1481014
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004300.npz",
+    "bytes": 1513936
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004400.npz",
+    "bytes": 1546691
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004500.npz",
+    "bytes": 1563358
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004600.npz",
+    "bytes": 1488155
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004700.npz",
+    "bytes": 1535189
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004800.npz",
+    "bytes": 1506266
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5004900.npz",
+    "bytes": 1467737
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005000.npz",
+    "bytes": 1422906
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005100.npz",
+    "bytes": 1462480
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005200.npz",
+    "bytes": 1496168
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005300.npz",
+    "bytes": 1514231
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005400.npz",
+    "bytes": 1527184
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005500.npz",
+    "bytes": 1529115
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005600.npz",
+    "bytes": 1595418
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005700.npz",
+    "bytes": 1540923
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005800.npz",
+    "bytes": 1600802
+   },
+   {
+    "path": "runs/data/positions/Nm_6k\\pos_5005900.npz",
+    "bytes": 1493057
+   }
+  ],
+  "train_games": 5395,
+  "train_game_seeds_sha256": "c3afbf5599b72755574d1044478e1ec56137a537ce92f591ae748120a9ac1b43",
+  "script_sha256": "0e7c0d203b052cf140e0c60f029cc30dc3dd90c946c813dc6629e1a03fd4e9e0",
+  "code_commit": "1332440997b7bcdf679e2d71c1a33ff72dcc8307",
+  "best_epoch": 3,
+  "best_logloss": 0.4779,
+  "created": "2026-11-25 16:38:04"
+ }
+}

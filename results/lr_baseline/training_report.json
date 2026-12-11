@@ -1,0 +1,73 @@
+{
+ "positions": 191924,
+ "train": 172442,
+ "held_out": 19482,
+ "seeds": {
+  "subset": 0,
+  "init": 0,
+  "order": 0
+ },
+ "train_games": 5395,
+ "epochs": [
+  {
+   "n": 19482,
+   "logloss": 0.4873,
+   "brier": 0.1625,
+   "auc": 0.8424,
+   "base_rate": 0.5,
+   "train_logloss": 0.5803,
+   "epoch": 1
+  },
+  {
+   "n": 19482,
+   "logloss": 0.4788,
+   "brier": 0.1602,
+   "auc": 0.8461,
+   "base_rate": 0.5,
+   "train_logloss": 0.4633,
+   "epoch": 2
+  },
+  {
+   "n": 19482,
+   "logloss": 0.4779,
+   "brier": 0.1601,
+   "auc": 0.8463,
+   "base_rate": 0.5,
+   "train_logloss": 0.4529,
+   "epoch": 3
+  }
+ ],
+ "best_logloss": 0.4779,
+ "best_epoch": 3,
+ "by": {
+  "turn1-2": {
+   "n": 5852,
+   "logloss": 0.5417,
+   "brier": 0.1838,
+   "auc": 0.7965,
+   "base_rate": 0.5
+  },
+  "turn3-4": {
+   "n": 4620,
+   "logloss": 0.4455,
+   "brier": 0.1477,
+   "auc": 0.8693,
+   "base_rate": 0.5
+  },
+  "turn5-6": {
+   "n": 3856,
+   "logloss": 0.4241,
+   "brier": 0.1407,
+   "auc": 0.8821,
+   "base_rate": 0.5
+  },
+  "turn7-10": {
+   "n": 5154,
+   "logloss": 0.4746,
+   "brier": 0.1589,
+   "auc": 0.8506,
+   "base_rate": 0.5
+  }
+ },
+ "minutes": 0.1
+}
